@@ -838,7 +838,10 @@ const TOOLS=[
 {n:"sprite-stacking",c:"3D创作",m:["3D","图像"],d:"MIT 的 Agent 技能(1.1k★)：把一张四视图像素素材(顶/侧/正/背)按体积切成几十层薄片再逐层抬起，得到一个能用鼠标转的假 3D 精灵。自带切片 CLI 和单页查看器——转台、切片扫描、爆炸视图、开车漫游、风吹、雨雪、昼夜光；能导出 16 方向雪碧图直接进 Godot/Unity。有生图模型就让 Agent 画四视图，没有就由它写 Python 自己画",u:"https://github.com/danielwh2/sprite-stacking",r:4,re:"像素四视图转3D",why:"四视图切层后精灵能转起来",f:1,q:"开源免费",g:"https://github.com/danielwh2/sprite-stacking",diff:2,zh:3,hot:2},
 {n:"Open Artifact",c:"办公效率",m:["办公","写作"],d:"Apache-2.0 的产物编辑台(725★，前身 baoyu-design)：让 Claude Code／Codex／Cursor 写出一叠纯文件——幻灯片、UI 设计稿、白板、表格、看板、文档、短片，本地起一个页面就能像真编辑器那样改标题、拖便签、留批注，再把批注发回给 Agent 接着改；最后导出 PDF／PPTX／PNG／HTML。全在本机跑，不要账号、不绑定模型厂商，中文文档齐全",u:"https://github.com/JimLiu/open-artifact",r:4,re:"产物可改可批注",why:"Agent 交的稿能在本地改再回传",f:1,q:"开源免费",g:"https://github.com/JimLiu/open-artifact",diff:2,zh:1,hot:2},
 {n:"Orcanva",c:"设计工具",m:["图像"],d:"MIT 开源的在线设计台(148★)，冲封面和缩略图这类活去的：任意尺寸画布(YouTube 缩略图／方形／Story／4K)、40 款字体、几千图标贴纸，抠图、擦掉物体、放大都在浏览器里直接做；支持多人实时协作、批注和版本历史，导出 PNG／JPG／WebP／PDF。官网免费用，也能自己部署一套",u:"https://www.orcanva.app",r:3,re:"开源Canva做封面",why:"开源 Canva，缩略图在线免费做",f:1,q:"永久免费",g:"https://github.com/TheOrcDev/orcanva",diff:1,zh:2,hot:1},
-{n:"净影 CleanFrame",c:"视频编辑",m:["视频"],d:"Apache-2.0 的视频清理工作台(213★)：框一下就能用视频修复擦掉台标水印，硬字幕也能无痕抹掉而不是打黑条；另带 31 语种翻译配音并烧回画面。docker compose 起本地服务，素材不出内网。⚠️擦除实际跑火山引擎 LAS、翻译走对象存储，自部署要自备凭证(等于要花钱)，不想折腾就用它的托管站",u:"https://erasevid.com",r:3,re:"水印硬字幕擦除",why:"硬字幕水印能无痕擦除",f:1,q:"开源免费(自部署需火山引擎凭证)",g:"https://github.com/xuliang2024/video-watermark-remover",diff:2,zh:1,hot:1}
+{n:"净影 CleanFrame",c:"视频编辑",m:["视频"],d:"Apache-2.0 的视频清理工作台(213★)：框一下就能用视频修复擦掉台标水印，硬字幕也能无痕抹掉而不是打黑条；另带 31 语种翻译配音并烧回画面。docker compose 起本地服务，素材不出内网。⚠️擦除实际跑火山引擎 LAS、翻译走对象存储，自部署要自备凭证(等于要花钱)，不想折腾就用它的托管站",u:"https://erasevid.com",r:3,re:"水印硬字幕擦除",why:"硬字幕水印能无痕擦除",f:1,q:"开源免费(自部署需火山引擎凭证)",g:"https://github.com/xuliang2024/video-watermark-remover",diff:2,zh:1,hot:1},
+{n:"OmniVoice",c:"音频生成",m:["音频"],d:"k2-fsa 开源的 600+ 语言零样本 TTS(Apache-2.0，17.5k★)：一段参考音频就能跨语种克隆音色，也能用「女声／老年／四川话」这类文字指令直接设计声音，笑声等副语言符号和拼音注音都能控；推理 RTF 0.025，比实时快约 40 倍，官方有在线试听页和 Colab",u:"https://zhu-han.github.io/omnivoice/",r:4,re:"多语种克隆强",why:"600+语言零样本克隆，40倍实时",f:1,v:1,q:"开源免费",g:"https://github.com/k2-fsa/OmniVoice",diff:3,zh:1,hot:2},
+{n:"MOSS-TTS",c:"音频生成",m:["音频"],d:"复旦 OpenMOSS 开源的语音模型家族(Apache-2.0，4.4k★)：Local 1.7B 与 Delay 8B 两套权重，另有个 0.1B 的 Nano 版四核 CPU 就能跑；主打长文朗读、对话合成、声音设计、音效与实时流式，支持拼音／音素级读音纠正，官网可直接听样例",u:"https://www.moss-ai.com/models/moss-tts",r:4,re:"长文与音色设计",why:"1.7B开源，按拼音改多音字读音",f:1,v:1,q:"开源免费",g:"https://github.com/OpenMOSS/MOSS-TTS",diff:3,zh:1,hot:2},
+{n:"腾讯混元Hy3D 3.6",c:"3D创作",m:["3D"],d:"腾讯 11 月 27 日发布的原生 3D 大模型：这代没堆参数，力气全花在高模和 PBR 贴图上——表面平顺不起泥塑感、护甲分件边界清楚、面部与衣褶稳到能当雕刻底稿，贴图随形体长；入口以腾讯云 TokenHub API 为主，文生 3D 与图生 3D 都支持，生成失败不扣积分",u:"https://3d.hunyuan.tencent.com/",r:4,re:"高模+PBR可用",why:"高模带干净拓扑与PBR，能进管线",f:1,q:"新用户100积分(专业版一次20积分)",diff:1,zh:1,hot:2}
 ];
 
 // ===== 已停服工具归档 =====
@@ -1081,7 +1084,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 426 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 429 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1510,6 +1513,9 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://github.com/JimLiu/open-artifact" target="_blank" rel="noopener">Open Artifact</a> — Agent 交的稿能在本地改再回传 <span class="nb-cat">办公效率</span></li>
       <li><a href="https://www.orcanva.app" target="_blank" rel="noopener">Orcanva</a> — 开源 Canva，缩略图在线免费做 <span class="nb-cat">设计工具</span></li>
       <li><a href="https://erasevid.com" target="_blank" rel="noopener">净影 CleanFrame</a> — 硬字幕水印能无痕擦除 <span class="nb-cat">视频编辑</span></li>
+      <li><a href="https://zhu-han.github.io/omnivoice/" target="_blank" rel="noopener">OmniVoice</a> — 600+语言零样本克隆，40倍实时 <span class="nb-cat">音频生成</span></li>
+      <li><a href="https://www.moss-ai.com/models/moss-tts" target="_blank" rel="noopener">MOSS-TTS</a> — 1.7B开源，按拼音改多音字读音 <span class="nb-cat">音频生成</span></li>
+      <li><a href="https://3d.hunyuan.tencent.com/" target="_blank" rel="noopener">腾讯混元Hy3D 3.6</a> — 高模带干净拓扑与PBR，能进管线 <span class="nb-cat">3D创作</span></li>
     </ul>
   </section>
 </noscript>
@@ -1519,7 +1525,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 426,
+ "numberOfItems": 429,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4076,6 +4082,24 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 426,
    "name": "净影 CleanFrame",
    "url": "https://erasevid.com"
+  },
+  {
+   "@type": "ListItem",
+   "position": 427,
+   "name": "OmniVoice",
+   "url": "https://zhu-han.github.io/omnivoice/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 428,
+   "name": "MOSS-TTS",
+   "url": "https://www.moss-ai.com/models/moss-tts"
+  },
+  {
+   "@type": "ListItem",
+   "position": 429,
+   "name": "腾讯混元Hy3D 3.6",
+   "url": "https://3d.hunyuan.tencent.com/"
   }
  ]
 }
