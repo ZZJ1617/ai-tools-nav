@@ -236,7 +236,7 @@ const DEALS=[
    how:"Google AI Studio 建 API Key 直接用；⚠️ EEA/瑞士/英国用户只能用付费服务；免费层的内容会被用于改进 Google 产品",until:"长期",url:"https://ai.google.dev/",
    src:"Google AI Studio 官方限速文档",checked:"2026-11-25"},
   {n:"OpenAI API 新账号赠金",cat:"API额度",what:"新注册账号送 5 美元 API 额度，注册后 3 个月内有效",
-   how:"platform.openai.com 注册 → 绑定支付方式（不扣费）→ 额度自动到账；⚠️ 不能用于 Codex 相关消耗",until:"2026-11-25 起 3 个月",url:"https://platform.openai.com/",
+   how:"platform.openai.com 注册 → 绑定支付方式（不扣费）→ 额度自动到账；⚠️ 不能用于 Codex 相关消耗",until:"2027-02-25（自 2026-11-25 起 3 个月）",url:"https://platform.openai.com/",
    src:"OpenAI 官方 + 多方汇总一致",checked:"2026-11-25"},
   {n:"百川智能 开放平台",cat:"API额度",what:"大陆手机号注册即送 80 元体验金（约 1000 万 Tokens），有效期 3 个月",
    how:"百川开放平台用大陆手机号注册 → 创建 API Key → Base URL 填 https://api.baichuan-ai.com/v1 调用",until:"注册后 3 个月",url:"https://platform.baichuan-ai.com/prices",
@@ -263,7 +263,13 @@ const DEALS=[
 {n:"腾讯云 ADP 智能体开发平台 体验版",cat:"长期免费",what:"智能体/Agent 开发平台的免费档：0 元/月，每月 15,000 PU（模型调用、知识库、插件都折算成 PU），1 人 10 个应用、64MB 知识库存储、基础工作流与技能插件，注册即用不用绑卡",
    how:"注册腾讯云 → 打开智能体开发平台 ADP（adp.tencent.com）→ 直接用体验版搭 Agent 原型，接混元/DeepSeek 等模型和知识库；PU 用完再考虑进阶版 188 元/月，先把原型跑通再掏钱",
    until:"长期（体验版 0 元/月，套餐规则随官方调整）",url:"https://adp.tencent.com/pricing/home",
-   src:"腾讯云 ADP 官方定价页 + 计费概述文档（2026-12-01 实读：体验版 0.00 元/月、每月 15,000 PU、1 人 10 个应用）",checked:"2026-12-01"}
+   src:"腾讯云 ADP 官方定价页 + 计费概述文档（2026-12-01 实读：体验版 0.00 元/月、每月 15,000 PU、1 人 10 个应用）",checked:"2026-12-01"},
+  {n:"天翼AI开放平台 Xing4.1-Preview 10亿Tokens",cat:"限时活动",what:"中国电信星辰大模型开放平台发券：Xing4.1-Preview（285B 总参 / 17B 激活 MoE，100 万上下文）10 亿 Tokens 资源包，每账号限领一张，领了要在 10 天内核销，过期作废；同款模型在硅基流动也有 0 元通道",
+   how:"注册 console.teleai.com.cn → 进「券中心」点立即免费领取 → 10 日内到资源包页完成核销 → 模型广场开通 Xing4.1-Preview，拿 API Key 走 OpenAI 兼容接口调用；先把「免费额度用尽即停」打开，免得超了按量扣钱",until:"2026-12-15 23:59（活动期 2026-11-27 起；领券后 10 日内须核销）",url:"https://console.teleai.com.cn/model-service-web/coupon",
+   src:"天翼AI开放平台官方领券页（2026-12-02 复读：活动时间 2026.11.27 00:00–2026.12.15 23:59，每账号仅一次，10 日内核销）",checked:"2026-12-02"},
+  {n:"面壁 ModelBest 视觉/OCR 模型限时免费",cat:"限时活动",what:"MiniCPM-V-4.7-1B 与 35B-A3B（256K 上下文，看图/看视频）、MiniCPM-OCR-1.0 和 OCR-Jev（文档解析、关键信息抽取、OCR 打分）四款模型输入输出单价都写「限时免费」，调用不扣积分",
+   how:"platform.modelbest.cn 注册登录 → 控制台 API Keys 建 Key → 按 OpenAI/Anthropic 兼容格式调（模型名如 MiniCPM-V-4.7-35B-A3B、MiniCPM-OCR-1.0）；想自己部署就去首页「本地部署」拿 OpenBMB 开源权重",until:"官方未公布（平台称价格变动提前一周发公告）",url:"https://platform.modelbest.cn/console/docs/models",
+   src:"ModelBest 官方模型价格表（2026-12-02 复读：4 款模型输入/输出单价栏均为「限时免费」）",checked:"2026-12-02"}
 
 ];
 
