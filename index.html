@@ -843,7 +843,12 @@ const TOOLS=[
 {n:"OmniVoice",c:"音频生成",m:["音频"],d:"k2-fsa 开源的 600+ 语言零样本 TTS(Apache-2.0，17.5k★)：一段参考音频就能跨语种克隆音色，也能用「女声／老年／四川话」这类文字指令直接设计声音，笑声等副语言符号和拼音注音都能控；推理 RTF 0.025，比实时快约 40 倍，官方有在线试听页和 Colab",u:"https://zhu-han.github.io/omnivoice/",r:4,re:"多语种克隆强",why:"600+语言零样本克隆，40倍实时",f:1,v:1,q:"开源免费",g:"https://github.com/k2-fsa/OmniVoice",diff:3,zh:1,hot:2},
 {n:"MOSS-TTS",c:"音频生成",m:["音频"],d:"复旦 OpenMOSS 开源的语音模型家族(Apache-2.0，4.4k★)：Local 1.7B 与 Delay 8B 两套权重，另有个 0.1B 的 Nano 版四核 CPU 就能跑；主打长文朗读、对话合成、声音设计、音效与实时流式，支持拼音／音素级读音纠正，官网可直接听样例",u:"https://www.moss-ai.com/models/moss-tts",r:4,re:"长文与音色设计",why:"1.7B开源，按拼音改多音字读音",f:1,v:1,q:"开源免费",g:"https://github.com/OpenMOSS/MOSS-TTS",diff:3,zh:1,hot:2},
 {n:"腾讯混元Hy3D 3.6",c:"3D创作",m:["3D"],d:"腾讯 11 月 27 日发布的原生 3D 大模型：这代没堆参数，力气全花在高模和 PBR 贴图上——表面平顺不起泥塑感、护甲分件边界清楚、面部与衣褶稳到能当雕刻底稿，贴图随形体长；入口以腾讯云 TokenHub API 为主，文生 3D 与图生 3D 都支持，生成失败不扣积分",u:"https://3d.hunyuan.tencent.com/",r:4,re:"高模+PBR可用",why:"高模带干净拓扑与PBR，能进管线",f:1,q:"新用户100积分(专业版一次20积分)",diff:1,zh:1,hot:2}
-];
+,
+{n:"CLI-Anything",c:"Agent",m:["Agent"],d:"港大开源(69K★)：把任意软件包成带 REPL 和 JSON 输出的 CLI，Agent 就能直接操作 CAD、3D、剪辑这类桌面软件，已有 18 个应用的真实演示",u:"https://hkuds.github.io/CLI-Anything/",r:4,re:"Apache2.0·69K★",why:"一条命令给任意软件生成 Agent 接口",f:1,v:1,q:"开源免费(Apache-2.0)",g:"https://github.com/HKUDS/CLI-Anything",diff:2,zh:2,hot:3},
+{n:"T3 Code",c:"Agent",m:["Agent"],d:"把本机的 Claude Code、Codex、Cursor 收进同一个界面：桌前开线程，走开后在手机上批准下一步，每条线程独立 worktree，一键提 PR",u:"https://t3.codes",r:4,re:"MIT·85K★",why:"手机上就能批准 Coding Agent 的命令",f:1,v:1,q:"开源免费(MIT)",g:"https://github.com/pingdotgg/t3code",diff:2,zh:3,hot:3},
+{n:"Superpowers",c:"Agent",m:["Agent"],d:"给编程 Agent 装一套开发方法论(331K★)：先问清需求、写出规格计划，再走 TDD、子代理执行和代码审查，14 种宿主一键安装",u:"https://github.com/obra/superpowers",r:4,re:"MIT·331K★",why:"强制 Agent 先写规格再动代码",f:1,v:1,q:"开源免费(MIT)",g:"https://github.com/obra/superpowers",diff:2,zh:3,hot:3},
+{n:"Tripo Agentic Canvas",c:"3D创作",m:["3D"],d:"节点式 3D 画布加一个 Agent：从一句话、一张参考图或现有资产起步，自动串起生成、减面、贴图、绑定到导出，整套流程能复用",u:"https://www.tripo3d.ai/zh/features/3d-agentic-canvas",r:4,re:"节点式3D工作流",why:"3D全流程串成可复用节点画布",f:1,v:1,q:"免费版每月200积分(约13个模型)",diff:2,zh:1,hot:2},
+{n:"Breeze TTS 2",c:"音频生成",m:["音频"],d:"3B 开源中英双语 TTS：几句参考音就能克隆音色，也能只用一段文字描述来设计声音，H100 上首字延迟不到 40ms、12G 显卡起跑",u:"https://breezeblue.ai/breeze-tts-2",r:4,re:"开源TTS榜首",why:"开源TTS榜第一，中英双语40ms延迟",f:1,v:1,q:"开源免费(代码Apache-2.0，权重限研究非商用)",g:"https://github.com/breezeblue-ai/breeze-tts",diff:3,zh:1,hot:2}];
 
 // ===== 已停服工具归档 =====
 const ARCHIVED=[
@@ -1085,7 +1090,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 429 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 434 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1517,6 +1522,11 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://zhu-han.github.io/omnivoice/" target="_blank" rel="noopener">OmniVoice</a> — 600+语言零样本克隆，40倍实时 <span class="nb-cat">音频生成</span></li>
       <li><a href="https://www.moss-ai.com/models/moss-tts" target="_blank" rel="noopener">MOSS-TTS</a> — 1.7B开源，按拼音改多音字读音 <span class="nb-cat">音频生成</span></li>
       <li><a href="https://3d.hunyuan.tencent.com/" target="_blank" rel="noopener">腾讯混元Hy3D 3.6</a> — 高模带干净拓扑与PBR，能进管线 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://hkuds.github.io/CLI-Anything/" target="_blank" rel="noopener">CLI-Anything</a> — 一条命令给任意软件生成 Agent 接口 <span class="nb-cat">Agent</span></li>
+      <li><a href="https://t3.codes" target="_blank" rel="noopener">T3 Code</a> — 手机上就能批准 Coding Agent 的命令 <span class="nb-cat">Agent</span></li>
+      <li><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">Superpowers</a> — 强制 Agent 先写规格再动代码 <span class="nb-cat">Agent</span></li>
+      <li><a href="https://www.tripo3d.ai/zh/features/3d-agentic-canvas" target="_blank" rel="noopener">Tripo Agentic Canvas</a> — 3D全流程串成可复用节点画布 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://breezeblue.ai/breeze-tts-2" target="_blank" rel="noopener">Breeze TTS 2</a> — 开源TTS榜第一，中英双语40ms延迟 <span class="nb-cat">音频生成</span></li>
     </ul>
   </section>
 </noscript>
@@ -1526,7 +1536,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 429,
+ "numberOfItems": 434,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4101,6 +4111,36 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 429,
    "name": "腾讯混元Hy3D 3.6",
    "url": "https://3d.hunyuan.tencent.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 430,
+   "name": "CLI-Anything",
+   "url": "https://hkuds.github.io/CLI-Anything/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 431,
+   "name": "T3 Code",
+   "url": "https://t3.codes"
+  },
+  {
+   "@type": "ListItem",
+   "position": 432,
+   "name": "Superpowers",
+   "url": "https://github.com/obra/superpowers"
+  },
+  {
+   "@type": "ListItem",
+   "position": 433,
+   "name": "Tripo Agentic Canvas",
+   "url": "https://www.tripo3d.ai/zh/features/3d-agentic-canvas"
+  },
+  {
+   "@type": "ListItem",
+   "position": 434,
+   "name": "Breeze TTS 2",
+   "url": "https://breezeblue.ai/breeze-tts-2"
   }
  ]
 }
