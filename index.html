@@ -847,7 +847,11 @@ const TOOLS=[
 {n:"T3 Code",c:"Agent",m:["Agent"],d:"把本机的 Claude Code、Codex、Cursor 收进同一个界面：桌前开线程，走开后在手机上批准下一步，每条线程独立 worktree，一键提 PR",u:"https://t3.codes",r:4,re:"MIT·85K★",why:"手机上就能批准 Coding Agent 的命令",f:1,v:1,q:"开源免费(MIT)",g:"https://github.com/pingdotgg/t3code",diff:2,zh:3,hot:3},
 {n:"Superpowers",c:"Agent",m:["Agent"],d:"给编程 Agent 装一套开发方法论(331K★)：先问清需求、写出规格计划，再走 TDD、子代理执行和代码审查，14 种宿主一键安装",u:"https://github.com/obra/superpowers",r:4,re:"MIT·331K★",why:"强制 Agent 先写规格再动代码",f:1,v:1,q:"开源免费(MIT)",g:"https://github.com/obra/superpowers",diff:2,zh:3,hot:3},
 {n:"Tripo Agentic Canvas",c:"3D创作",m:["3D"],d:"节点式 3D 画布加一个 Agent：从一句话、一张参考图或现有资产起步，自动串起生成、减面、贴图、绑定到导出，整套流程能复用",u:"https://www.tripo3d.ai/zh/features/3d-agentic-canvas",r:4,re:"节点式3D工作流",why:"3D全流程串成可复用节点画布",f:1,v:1,q:"免费版每月200积分(约13个模型)",diff:2,zh:1,hot:2},
-{n:"Breeze TTS 2",c:"音频生成",m:["音频"],d:"3B 开源中英双语 TTS：几句参考音就能克隆音色，也能只用一段文字描述来设计声音，H100 上首字延迟不到 40ms、12G 显卡起跑",u:"https://breezeblue.ai/breeze-tts-2",r:4,re:"开源TTS榜首",why:"开源TTS榜第一，中英双语40ms延迟",f:1,v:1,q:"开源免费(代码Apache-2.0，权重限研究非商用)",g:"https://github.com/breezeblue-ai/breeze-tts",diff:3,zh:1,hot:2}];
+{n:"Breeze TTS 2",c:"音频生成",m:["音频"],d:"3B 开源中英双语 TTS：几句参考音就能克隆音色，也能只用一段文字描述来设计声音，H100 上首字延迟不到 40ms、12G 显卡起跑",u:"https://breezeblue.ai/breeze-tts-2",r:4,re:"开源TTS榜首",why:"开源TTS榜第一，中英双语40ms延迟",f:1,v:1,q:"开源免费(代码Apache-2.0，权重限研究非商用)",g:"https://github.com/breezeblue-ai/breeze-tts",diff:3,zh:1,hot:2},
+{n:"Ming-Image 0.2 Design",c:"设计工具",m:["图像"],d:"蚂蚁开源 6B 设计生图模型：UI、海报、信息图、电商主图这类文字密集的版面能一次出图，配套 Layer 版可把成图拆成独立可编辑的透明图层，还有图转可编辑 PPT 的官方玩法",u:"https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",r:5,re:"开源生图榜首",why:"开源权重设计类第一，成图可拆层",f:1,q:"开源免费(MIT 权重，需自备显卡)",g:"https://github.com/inclusionAI/Ming-Image",diff:3,zh:1,hot:2},
+{n:"Three-Live",c:"3D创作",m:["3D"],d:"谷歌开源的 AI 原生 3D 运行时：把 AI 写出的 Three.js 代码在设备上即时编译成 Android Filament、iOS/visionOS RealityKit 和 WebXR 原生应用，带在线 3D/XR 编辑器可直接试",u:"https://google.github.io/three-live/",r:4,re:"Apache2·545★",why:"AI 写的 Three.js 直出原生 AR/XR",f:1,q:"开源免费(Apache-2.0)",g:"https://github.com/google/three-live",diff:3,zh:3,hot:2},
+{n:"Lyra 2.0",c:"3D创作",m:["3D"],d:"英伟达开源的生成式 3D 世界模型：给一张照片就能生成可以前后走动、回头看的场景，还能放入机器人做实时渲染与仿真，结果可导出高斯溅射或网格",u:"https://nv-tlabs.github.io/Project-Lyra/",r:4,re:"Apache2·2.9k★",why:"一张照片变可漫游 3D 世界",f:1,q:"开源免费(Apache-2.0)",g:"https://github.com/nv-tlabs/lyra",diff:3,zh:3,hot:2},
+{n:"Beacon",c:"工作流Agent",m:["Agent"],d:"开源编程 Agent 记忆层：把 Claude Code、Cursor、Codex、OpenCode 等 20+ 运行器的会话沉淀成可复用经验，一个 Agent 踩过的坑另一个直接继承，MIT 3.6k★",u:"https://beacon.sh/",r:4,re:"MIT·3.6k★",why:"20+ 编程 Agent 共用一份记忆",f:1,q:"开源免费(MIT)",g:"https://github.com/Asymptote-Labs/agent-beacon",diff:2,zh:3,hot:3}];
 
 // ===== 已停服工具归档 =====
 const ARCHIVED=[
@@ -1089,7 +1093,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 434 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 438 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1526,6 +1530,10 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">Superpowers</a> — 强制 Agent 先写规格再动代码 <span class="nb-cat">Agent</span></li>
       <li><a href="https://www.tripo3d.ai/zh/features/3d-agentic-canvas" target="_blank" rel="noopener">Tripo Agentic Canvas</a> — 3D全流程串成可复用节点画布 <span class="nb-cat">3D创作</span></li>
       <li><a href="https://breezeblue.ai/breeze-tts-2" target="_blank" rel="noopener">Breeze TTS 2</a> — 开源TTS榜第一，中英双语40ms延迟 <span class="nb-cat">音频生成</span></li>
+      <li><a href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design" target="_blank" rel="noopener">Ming-Image 0.2 Design</a> — 开源权重设计类第一，成图可拆层 <span class="nb-cat">设计工具</span></li>
+      <li><a href="https://google.github.io/three-live/" target="_blank" rel="noopener">Three-Live</a> — AI 写的 Three.js 直出原生 AR/XR <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://nv-tlabs.github.io/Project-Lyra/" target="_blank" rel="noopener">Lyra 2.0</a> — 一张照片变可漫游 3D 世界 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://beacon.sh/" target="_blank" rel="noopener">Beacon</a> — 20+ 编程 Agent 共用一份记忆 <span class="nb-cat">工作流Agent</span></li>
     </ul>
   </section>
 </noscript>
@@ -1535,7 +1543,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 434,
+ "numberOfItems": 438,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4140,6 +4148,30 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 434,
    "name": "Breeze TTS 2",
    "url": "https://breezeblue.ai/breeze-tts-2"
+  },
+  {
+   "@type": "ListItem",
+   "position": 435,
+   "name": "Ming-Image 0.2 Design",
+   "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+  },
+  {
+   "@type": "ListItem",
+   "position": 436,
+   "name": "Three-Live",
+   "url": "https://google.github.io/three-live/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 437,
+   "name": "Lyra 2.0",
+   "url": "https://nv-tlabs.github.io/Project-Lyra/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 438,
+   "name": "Beacon",
+   "url": "https://beacon.sh/"
   }
  ]
 }
