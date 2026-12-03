@@ -850,7 +850,10 @@ const TOOLS=[
 {n:"Ming-Image 0.2 Design",c:"设计工具",m:["图像"],d:"蚂蚁开源 6B 设计生图模型：UI、海报、信息图、电商主图这类文字密集的版面能一次出图，配套 Layer 版可把成图拆成独立可编辑的透明图层，还有图转可编辑 PPT 的官方玩法",u:"https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",r:5,re:"开源生图榜首",why:"开源权重设计类第一，成图可拆层",f:1,q:"开源免费(MIT 权重，需自备显卡)",g:"https://github.com/inclusionAI/Ming-Image",diff:3,zh:1,hot:2},
 {n:"Three-Live",c:"3D创作",m:["3D"],d:"谷歌开源的 AI 原生 3D 运行时：把 AI 写出的 Three.js 代码在设备上即时编译成 Android Filament、iOS/visionOS RealityKit 和 WebXR 原生应用，带在线 3D/XR 编辑器可直接试",u:"https://google.github.io/three-live/",r:4,re:"Apache2·545★",why:"AI 写的 Three.js 直出原生 AR/XR",f:1,q:"开源免费(Apache-2.0)",g:"https://github.com/google/three-live",diff:3,zh:3,hot:2},
 {n:"Lyra 2.0",c:"3D创作",m:["3D"],d:"英伟达开源的生成式 3D 世界模型：给一张照片就能生成可以前后走动、回头看的场景，还能放入机器人做实时渲染与仿真，结果可导出高斯溅射或网格",u:"https://nv-tlabs.github.io/Project-Lyra/",r:4,re:"Apache2·2.9k★",why:"一张照片变可漫游 3D 世界",f:1,q:"开源免费(Apache-2.0)",g:"https://github.com/nv-tlabs/lyra",diff:3,zh:3,hot:2},
-{n:"Beacon",c:"工作流Agent",m:["Agent"],d:"开源编程 Agent 记忆层：把 Claude Code、Cursor、Codex、OpenCode 等 20+ 运行器的会话沉淀成可复用经验，一个 Agent 踩过的坑另一个直接继承，MIT 3.6k★",u:"https://beacon.sh/",r:4,re:"MIT·3.6k★",why:"20+ 编程 Agent 共用一份记忆",f:1,q:"开源免费(MIT)",g:"https://github.com/Asymptote-Labs/agent-beacon",diff:2,zh:3,hot:3}];
+{n:"Beacon",c:"工作流Agent",m:["Agent"],d:"开源编程 Agent 记忆层：把 Claude Code、Cursor、Codex、OpenCode 等 20+ 运行器的会话沉淀成可复用经验，一个 Agent 踩过的坑另一个直接继承，MIT 3.6k★",u:"https://beacon.sh/",r:4,re:"MIT·3.6k★",why:"20+ 编程 Agent 共用一份记忆",f:1,q:"开源免费(MIT)",g:"https://github.com/Asymptote-Labs/agent-beacon",diff:2,zh:3,hot:3},
+{n:"WanGP",c:"视频生成",m:["视频","图像"],d:"给「显存不够」的人做的本地生成台：一个窗口跑 Minimax H3、LTX 2.5、Wan 2.2、Qwen-Image、Krea 2、Hunyuan 这些开放模型，出视频、图片、音频和 3D，插件一键装",u:"https://github.com/deepbeepmeep/WanGP",r:4,re:"12.5K★·低显存",why:"低显存也能跑最新开放视频模型",f:1,v:1,q:"开源免费(代码开源，模型各按自身许可)",g:"https://github.com/deepbeepmeep/WanGP",diff:3,zh:2,hot:2},
+{n:"last30days",c:"工作流Agent",m:["Agent","写作"],d:"给一个话题，并行去 Reddit、X、YouTube、TikTok、HN、Polymarket 搜近 30 天讨论，按真实点赞/播放/下注金额打分，再合成一份带引用的简报；四个源免 key 直接就能跑",u:"https://github.com/mvanhorn/last30days-skill",r:5,re:"MIT·80K★",why:"按真实互动量给话题排序，不带编辑口味",f:1,v:1,q:"开源免费(MIT，部分来源需自备 key)",g:"https://github.com/mvanhorn/last30days-skill",diff:1,zh:1,hot:3},
+{n:"Pinky",c:"工作流Agent",m:["Agent"],d:"让 Claude Code、Codex、Cursor 通过 MCP 操作一台真 iPhone 或安卓机：支付、发消息、删照片这类动作会卡在网关等你点头，每步都有录屏可回查，电脑不在身边时手机端自己也能跑任务",u:"https://github.com/DIYgod/pinky",r:3,re:"Apache2·3K★",why:"Agent 操作真手机，危险步骤卡网关",f:1,v:1,q:"开源免费(Apache-2.0)",g:"https://github.com/DIYgod/pinky",diff:2,zh:1,hot:2}];
 
 // ===== 已停服工具归档 =====
 const ARCHIVED=[
@@ -1092,7 +1095,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 438 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 441 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1533,6 +1536,9 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://google.github.io/three-live/" target="_blank" rel="noopener">Three-Live</a> — AI 写的 Three.js 直出原生 AR/XR <span class="nb-cat">3D创作</span></li>
       <li><a href="https://nv-tlabs.github.io/Project-Lyra/" target="_blank" rel="noopener">Lyra 2.0</a> — 一张照片变可漫游 3D 世界 <span class="nb-cat">3D创作</span></li>
       <li><a href="https://beacon.sh/" target="_blank" rel="noopener">Beacon</a> — 20+ 编程 Agent 共用一份记忆 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://github.com/deepbeepmeep/WanGP" target="_blank" rel="noopener">WanGP</a> — 低显存也能跑最新开放视频模型 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">last30days</a> — 按真实互动量给话题排序，不带编辑口味 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://github.com/DIYgod/pinky" target="_blank" rel="noopener">Pinky</a> — Agent 操作真手机，危险步骤卡网关 <span class="nb-cat">工作流Agent</span></li>
     </ul>
   </section>
 </noscript>
@@ -1542,7 +1548,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 438,
+ "numberOfItems": 441,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4171,6 +4177,24 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 438,
    "name": "Beacon",
    "url": "https://beacon.sh/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 439,
+   "name": "WanGP",
+   "url": "https://github.com/deepbeepmeep/WanGP"
+  },
+  {
+   "@type": "ListItem",
+   "position": 440,
+   "name": "last30days",
+   "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+   "@type": "ListItem",
+   "position": 441,
+   "name": "Pinky",
+   "url": "https://github.com/DIYgod/pinky"
   }
  ]
 }
