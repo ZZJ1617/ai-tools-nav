@@ -112,7 +112,7 @@ const DEALS=[
 {n:"阿里云百炼",cat:"API额度",what:"新用户每个模型送 100 万 Token，开通起 90 天有效（华北2 北京地域部分新模型同享）；双11 大额 Token 礼包已于 11-30 结束，基础新人额度照常发",
    how:"注册阿里云 → 开通百炼 → 控制台里逐个开通模型，每个模型各自独立额度，额度不能跨模型合并；顺手把「免费额度用尽即停」打开，避免超额转按量扣钱",
    until:"注册后 90 天",url:"https://help.aliyun.com/zh/model-studio/new-free-quota",src:"阿里云官方帮助中心新人免费额度文档（2026-12-01 复读：每个模型独立免费额度，通常 100 万 Token）",checked:"2026-12-01"},
-{n:"智谱 BigModel + 免费 Flash 家族",cat:"API额度",what:"新用户注册送 2000 万 Tokens；另有一批 Flash 模型直接免费：GLM-4.7-Flash / GLM-4.6V-Flash 文本免费，CogView-3-Flash 生图、CogVideoX-Flash 生视频也标 0 元",
+{n:"智谱 BigModel + 免费 Flash 家族",cat:"API额度",what:"新用户注册送 2000 万 Tokens；另有一批 Flash 模型直接免费：GLM-4.7-Flash / GLM-4.6V-Flash 文本免费，CogView-3-Flash 生图、CogVideoX-Flash 生视频也标 0 元；Z.AI 海外站（z.ai）同款 Flash 档一样免费，只是入口不同",
    how:"手机号注册开放平台 → 控制台创建 API Key → 免费额度直接可用；Flash 系列不用额度，模型名直接调（如 glm-4.7-flash、cogview-3-flash、cogvideox-flash），生图生视频也能白跑",
    until:"额度用完为止；Flash 系列标「免费」（官方保留调整权）",url:"https://bigmodel.cn/pricing",src:"智谱官方定价页（2026-11-20 复读：Flash/CogView/CogVideoX 单价栏为「免费」）",checked:"2026-11-20"},
 {n:"OpenRouter 免费模型",cat:"API额度",what:"当前 13 个 :free 路由（含 baidu/ernie-5.5-flash-preview:free、google/gemma-4-31b-it:free、nvidia/nemotron-3-ultra-550b-a55b:free），按量 0 元",
@@ -226,9 +226,6 @@ const DEALS=[
    until:"2026-12-31 23:59（Hy4 flash）；DeepSeek V4.1 Flash 国际版免到 2026-12-14",
    url:"https://hunyuan.tencent.com/research/hy4-flash",
    src:"腾讯混元 2026-11-30 官宣延期（凤凰网科技 11-30 16:58 稿）；腾讯 AI 官方 X @TencentAI_News 2026-12-01 公告国际版 DeepSeek V4.1 Flash 12-01–12-14 限免（香港经济日报 2026-12-03 报道）",checked:"2026-12-03"},
-  {n:"Z.AI 智谱 GLM Flash 档",cat:"长期免费",what:"GLM 系列 Flash 档（GLM-4.7-Flash / 4.5-Flash / 4.6V-Flash）输入输出全免，其余 GLM 模型收费",
-   how:"注册 Z.AI（智谱海外站；国内用 bigmodel.cn 同理）→ 建 API Key → 模型名填 glm-4.7-flash 调用；具体免费范围以官方定价页标注为准",until:"长期",url:"https://z.ai/",
-   src:"智谱 Z.AI 定价页 + 第三方模型库一致",checked:"2026-11-25"},
   {n:"xAI Grok API 充 5 送 150",cat:"限时活动",what:"充值 5 美元并开启数据共享，每月送 150 美元 API 额度；注意早前「注册送 25 美元」活动已结束",
    how:"注册 xAI 控制台 → 绑卡充值 5 美元 → 设置里开启数据共享（请求与响应会被用于训练）→ 每月 150 美元额度自动到账",until:"活动期内（官方未公布截止）",url:"https://console.x.ai/",
    src:"xAI 官方活动 + 多方实测一致",checked:"2026-11-25"},
@@ -269,7 +266,10 @@ const DEALS=[
    src:"天翼AI开放平台官方领券页（2026-12-02 复读：活动时间 2026.11.27 00:00–2026.12.15 23:59，每账号仅一次，10 日内核销）",checked:"2026-12-02"},
   {n:"面壁 ModelBest 视觉/OCR 模型限时免费",cat:"限时活动",what:"MiniCPM-V-4.7-1B 与 35B-A3B（256K 上下文，看图/看视频）、MiniCPM-OCR-1.0 和 OCR-Jev（文档解析、关键信息抽取、OCR 打分）四款模型输入输出单价都写「限时免费」，调用不扣积分",
    how:"platform.modelbest.cn 注册登录 → 控制台 API Keys 建 Key → 按 OpenAI/Anthropic 兼容格式调（模型名如 MiniCPM-V-4.7-35B-A3B、MiniCPM-OCR-1.0）；想自己部署就去首页「本地部署」拿 OpenBMB 开源权重",until:"官方未公布（平台称价格变动提前一周发公告）",url:"https://platform.modelbest.cn/console/docs/models",
-   src:"ModelBest 官方模型价格表（2026-12-02 复读：4 款模型输入/输出单价栏均为「限时免费」）",checked:"2026-12-02"}
+   src:"ModelBest 官方模型价格表（2026-12-02 复读：4 款模型输入/输出单价栏均为「限时免费」）",checked:"2026-12-02"},
+  {n:"蚂蚁百灵 Ling（Ant Ling）",cat:"API额度",what:"注册即得 20 元 Token 消费券（自到账起 60 天，全模型通用）；此后每月 1 日自动发 1 张 10 元 Token 抵扣券，当月不用完作废不结转。原「每天 50 万 Token」已于计费升级后停发。限时折扣：Ling-3.1-flash 2.5 折、Ling-3.0-flash(含 VL) 2.8 折、Ming-Image-Design 3 折",
+   how:"developer.ant-ling.com 注册（微信/手机号）→ 绑支付宝完成实名并开通百灵模型服务 → 控制台创建 API Key（OpenAI 兼容接口，官方文档有 Hermes Agent / Claude Code 接入示例）→ 免费券在「费用中心」看，调用时先扣券；超出券额后若无代扣协议会直接停调，不会偷偷扣钱",until:"每月刷新",url:"https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
+   src:"百灵官方《计量计费服务升级说明》（页面 2026-12-03 更新：新用户 20 元券、每月 1 日 10 元月度券替代每日 50 万 Token）+ 官方定价页同期 2.5~3 折折扣",checked:"2026-12-04"}
 
 ];
 
