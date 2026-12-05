@@ -858,7 +858,11 @@ const TOOLS=[
 {n:"OpenGame",c:"工作流Agent",m:["Agent","3D"],d:"把做游戏拆成一串 Agent 任务：25 个可玩模板（3D、像素、9:16 小游戏）拿来改玩法换美术，Claude Code、Codex、DeepSeek 等 22 个本地 Agent 跑测试，成品可直接发 TapTap 和微信小游戏",u:"https://github.com/nexu-io/opengame",r:4,re:"Apache2·5.4K★",why:"模板拿来改，Agent 改完直发小游戏平台",f:1,q:"开源免费(Apache-2.0，模型自备)",g:"https://github.com/nexu-io/opengame",diff:2,zh:1,hot:3},
 {n:"Clipy",c:"视频编辑",m:["视频","办公"],d:"开源录屏器，边录边讲，存下来的不是普通 MP4 而是带时间轴、点击位置和语音转写的 AREC 文件 —— 分享给人是视频，丢给 Claude Code / Codex 则能读懂你屏幕上点了哪、说了什么",u:"https://clipy.online",r:4,re:"Apache2·1.9K★",why:"录屏自带点击与语音时间轴，Agent 读得懂",f:1,q:"Chrome 扩展免费起用，桌面端开源",g:"https://github.com/clipy-recorder/clipy",diff:1,zh:3,hot:2},
 {n:"LumReels",c:"视频生成",m:["视频"],d:"文字直出 9:16 竖屏视频，100+ 风格（宇宙着色器、低多边形、丝网印刷、终端界面）；不套模板，而是让 AI 为你的文案现写一套 HTML/SVG/WebGL 场景再渲染成 MP4，配音走本地 Kokoro，一次可出 12 种风格",u:"https://reels.lumtek.net",r:4,re:"MIT·515★",why:"一句文案现写场景，一次出 12 种风格",f:1,q:"开源免费(MIT，需自配 Claude key)",g:"https://github.com/lumtekvn/lumreels",diff:2,zh:3,hot:2},
-{n:"Oil Slide",c:"办公效率",m:["办公"],d:"给 Agent 用的 PPT Skill：先把整套画成设计稿给你看方向，确认后每页还原成能改字的网页幻灯片，需要时导出原生 pptx；也做 3:4 小红书图文，网页版有现成入口不用装",u:"https://slide.oiloil.org",r:4,re:"MIT·206★",why:"先出设计稿，再还原成能改字的 PPT",f:1,q:"开源免费，网页版新号送100积分",g:"https://github.com/oil-oil/oil-slide",diff:1,zh:1,hot:2}];
+{n:"Oil Slide",c:"办公效率",m:["办公"],d:"给 Agent 用的 PPT Skill：先把整套画成设计稿给你看方向，确认后每页还原成能改字的网页幻灯片，需要时导出原生 pptx；也做 3:4 小红书图文，网页版有现成入口不用装",u:"https://slide.oiloil.org",r:4,re:"MIT·206★",why:"先出设计稿，再还原成能改字的 PPT",f:1,q:"开源免费，网页版新号送100积分",g:"https://github.com/oil-oil/oil-slide",diff:1,zh:1,hot:2},
+{n:"Keshin2D",c:"视频生成",m:["视频"],d:"MIT 开源(246★，11 月新仓)的网页 2D 角色工具：丢一张角色图进去，它自己拆出可动的头身四肢与表情，摄像头追你的脸、麦克风对口型，鼠标也能直接拖着演；调好大小位置后复制一条 OBS 浏览器源地址就能当直播皮套推流，全程在浏览器里跑，不注册不装软件。界面目前只有日文",u:"https://rotejin.github.io/Keshin2D/",r:4,re:"MIT·246★",why:"一张图就能做出会追脸的2D角色",f:1,q:"开源免费",g:"https://github.com/rotejin/Keshin2D",diff:2,zh:3,hot:1},
+{n:"agentes.chat",c:"Agent框架",m:["Agent"],d:"AGPL-3.0 开源(2.2k★，10 月建仓)的自托管团队聊天：AI 不是侧边栏机器人，而是频道成员，有自己的角色、月预算和一台你能看着的浏览器；合并、部署、支付这类敏感动作要在聊天里等人点头，每次模型调用按 agent 记账。Linux 上一条命令装好，Postgres 是唯一依赖，另带网页/桌面/手机端。注意 AGPL 有附加署名条款",u:"https://agentes.chat",r:4,re:"AGPL·2.2K★",why:"给AI同事设预算，动作等审批",f:1,q:"开源免费(自部署)",v:1,g:"https://github.com/agentes-chat/agentes-chat",diff:3,zh:3,hot:2},
+{n:"Sakutto",c:"办公效率",m:["办公"],d:"MIT 开源(326★，11 月新仓)的 Chrome/火狐扩展：网页正文、选中段落、扫描版 PDF（保留原版式）、YouTube 与 X 字幕、Gmail 邮件就地翻译，模型是 0.8B 的 PLaMo 3，跑在 WebGPU 或 CPU 上，文字不出本机；首次下载约 546MB 模型，覆盖 53 种语言，无账号无遥测。模型走 PLaMo 社区许可，商用需注册",u:"https://github.com/jammaru/sakutto",r:4,re:"MIT·326★",why:"PDF和字幕在本机翻，不外传",f:1,q:"永久免费",v:1,g:"https://github.com/jammaru/sakutto",diff:1,zh:1,hot:1},
+{n:"OmniMux",c:"短视频创作",m:["视频"],d:"AGPL-3.0 开源的本地 AI 视频工作台，macOS/Windows 装包即用：专做电商产品片与 UGC 带货短片，产品资料、数字人、场景、道具、前 3 秒钩子、配音 BGM 共 6380+ 素材存在本地库，粘个商品页链接就能提卖点；在画布上连线出图出片、对口型，再进多轨时间线剪完导 MP4，Agent 和你改同一份工程。生成模型走自带 Key 或官方路由",u:"https://omnimux.ai",r:3,re:"AGPL·173★",why:"电商产品片的素材库，Agent同工程共剪",f:1,q:"开源免费(自备模型Key)",g:"https://github.com/omnimux-ai/omnimux-client",diff:2,zh:1,hot:1}];
 
 // ===== 已停服工具归档 =====
 const ARCHIVED=[
@@ -1100,7 +1104,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 446 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 450 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1549,6 +1553,10 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://clipy.online" target="_blank" rel="noopener">Clipy</a> — 录屏自带点击与语音时间轴，Agent 读得懂 <span class="nb-cat">视频编辑</span></li>
       <li><a href="https://reels.lumtek.net" target="_blank" rel="noopener">LumReels</a> — 一句文案现写场景，一次出 12 种风格 <span class="nb-cat">视频生成</span></li>
       <li><a href="https://slide.oiloil.org" target="_blank" rel="noopener">Oil Slide</a> — 先出设计稿，再还原成能改字的 PPT <span class="nb-cat">办公效率</span></li>
+      <li><a href="https://rotejin.github.io/Keshin2D/" target="_blank" rel="noopener">Keshin2D</a> — 一张图就能做出会追脸的2D角色 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://agentes.chat" target="_blank" rel="noopener">agentes.chat</a> — 给AI同事设预算，动作等审批 <span class="nb-cat">Agent框架</span></li>
+      <li><a href="https://github.com/jammaru/sakutto" target="_blank" rel="noopener">Sakutto</a> — PDF和字幕在本机翻，不外传 <span class="nb-cat">办公效率</span></li>
+      <li><a href="https://omnimux.ai" target="_blank" rel="noopener">OmniMux</a> — 电商产品片的素材库，Agent同工程共剪 <span class="nb-cat">短视频创作</span></li>
     </ul>
   </section>
 </noscript>
@@ -1558,7 +1566,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 446,
+ "numberOfItems": 450,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4235,6 +4243,30 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 446,
    "name": "Oil Slide",
    "url": "https://slide.oiloil.org"
+  },
+  {
+   "@type": "ListItem",
+   "position": 447,
+   "name": "Keshin2D",
+   "url": "https://rotejin.github.io/Keshin2D/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 448,
+   "name": "agentes.chat",
+   "url": "https://agentes.chat"
+  },
+  {
+   "@type": "ListItem",
+   "position": 449,
+   "name": "Sakutto",
+   "url": "https://github.com/jammaru/sakutto"
+  },
+  {
+   "@type": "ListItem",
+   "position": 450,
+   "name": "OmniMux",
+   "url": "https://omnimux.ai"
   }
  ]
 }
