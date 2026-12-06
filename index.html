@@ -862,7 +862,12 @@ const TOOLS=[
 {n:"Keshin2D",c:"视频生成",m:["视频"],d:"MIT 开源(246★，11 月新仓)的网页 2D 角色工具：丢一张角色图进去，它自己拆出可动的头身四肢与表情，摄像头追你的脸、麦克风对口型，鼠标也能直接拖着演；调好大小位置后复制一条 OBS 浏览器源地址就能当直播皮套推流，全程在浏览器里跑，不注册不装软件。界面目前只有日文",u:"https://rotejin.github.io/Keshin2D/",r:4,re:"MIT·246★",why:"一张图就能做出会追脸的2D角色",f:1,q:"开源免费",g:"https://github.com/rotejin/Keshin2D",diff:2,zh:3,hot:1},
 {n:"agentes.chat",c:"Agent框架",m:["Agent"],d:"AGPL-3.0 开源(2.2k★，10 月建仓)的自托管团队聊天：AI 不是侧边栏机器人，而是频道成员，有自己的角色、月预算和一台你能看着的浏览器；合并、部署、支付这类敏感动作要在聊天里等人点头，每次模型调用按 agent 记账。Linux 上一条命令装好，Postgres 是唯一依赖，另带网页/桌面/手机端。注意 AGPL 有附加署名条款",u:"https://agentes.chat",r:4,re:"AGPL·2.2K★",why:"给AI同事设预算，动作等审批",f:1,q:"开源免费(自部署)",v:1,g:"https://github.com/agentes-chat/agentes-chat",diff:3,zh:3,hot:2},
 {n:"Sakutto",c:"办公效率",m:["办公"],d:"MIT 开源(326★，11 月新仓)的 Chrome/火狐扩展：网页正文、选中段落、扫描版 PDF（保留原版式）、YouTube 与 X 字幕、Gmail 邮件就地翻译，模型是 0.8B 的 PLaMo 3，跑在 WebGPU 或 CPU 上，文字不出本机；首次下载约 546MB 模型，覆盖 53 种语言，无账号无遥测。模型走 PLaMo 社区许可，商用需注册",u:"https://github.com/jammaru/sakutto",r:4,re:"MIT·326★",why:"PDF和字幕在本机翻，不外传",f:1,q:"永久免费",v:1,g:"https://github.com/jammaru/sakutto",diff:1,zh:1,hot:1},
-{n:"OmniMux",c:"短视频创作",m:["视频"],d:"AGPL-3.0 开源的本地 AI 视频工作台，macOS/Windows 装包即用：专做电商产品片与 UGC 带货短片，产品资料、数字人、场景、道具、前 3 秒钩子、配音 BGM 共 6380+ 素材存在本地库，粘个商品页链接就能提卖点；在画布上连线出图出片、对口型，再进多轨时间线剪完导 MP4，Agent 和你改同一份工程。生成模型走自带 Key 或官方路由",u:"https://omnimux.ai",r:3,re:"AGPL·173★",why:"电商产品片的素材库，Agent同工程共剪",f:1,q:"开源免费(自备模型Key)",g:"https://github.com/omnimux-ai/omnimux-client",diff:2,zh:1,hot:1}];
+{n:"OmniMux",c:"短视频创作",m:["视频"],d:"AGPL-3.0 开源的本地 AI 视频工作台，macOS/Windows 装包即用：专做电商产品片与 UGC 带货短片，产品资料、数字人、场景、道具、前 3 秒钩子、配音 BGM 共 6380+ 素材存在本地库，粘个商品页链接就能提卖点；在画布上连线出图出片、对口型，再进多轨时间线剪完导 MP4，Agent 和你改同一份工程。生成模型走自带 Key 或官方路由",u:"https://omnimux.ai",r:3,re:"AGPL·173★",why:"电商产品片的素材库，Agent同工程共剪",f:1,q:"开源免费(自备模型Key)",g:"https://github.com/omnimux-ai/omnimux-client",diff:2,zh:1,hot:1},
+  {n:"Nod",why:"n8n 团队出品，动手前先问你",c:"工作流Agent",m:["Agent","办公"],d:"n8n 团队开源的个人 Agent（6.9k★，Apache-2.0）：给它一台属于自己的电脑，它就在真实网站上替你办事——催发票、通话前把资料备好、退掉忘取消的试用；跑在你本机，模型自己选（云 API 或本地权重都行），每步操作前先征求你同意，Mac/Windows 有现成安装包",u:"https://nod.n8n.io",r:4,re:"动手前先问你",f:1,q:"开源免费（BYOK）",g:"https://github.com/n8n-io/nod",diff:1,zh:3,hot:2,v:1},
+  {n:"Video Explainer",why:"一句话题目直接讲成 1080p 短片",c:"视频生成",m:["视频"],d:"MIT 开源的 Agent 技能（800★）：把任意主题、文档、代码库或网址变成一分钟讲解短片，三种画风（动感 2D 图形 / 手绘插画 / Three.js 一镜到底 3D），配音、字幕、音效、配乐自动配齐，出 1080p MP4，还带可逐帧留批注的审片页；本机渲染，只有选 Gemini 配音才需要 Key",u:"https://github.com/petergyang/video-explainer",r:4,re:"三种画风自动成片",f:1,q:"开源免费（可选 Gemini Key）",g:"https://github.com/petergyang/video-explainer",diff:2,zh:3,hot:2,v:1},
+  {n:"短剧工作台 AICG3D",why:"ComfyUI 里无限时长出短剧",c:"AI短剧",m:["视频"],d:"GPL-3.0 开源的 ComfyUI 插件包（770★，11 月底还在更新）：把 MiniMax H3 生成、智能分段解析、首尾帧与数字人、3D 人物白模、LoRA 多级目录做成互不抢名的节点，官方给 9 套工作流（多参考、超长音频自动分段、动作迁移），中文界面中文文档；需自备 ComfyUI 与 H3 权重",u:"https://github.com/JGRFW/comfyui-AICG3D",r:4,re:"H3 无限分段工作流",f:1,q:"开源免费（需 ComfyUI + 权重）",g:"https://github.com/JGRFW/comfyui-AICG3D",diff:3,zh:1,hot:2},
+  {n:"OXR 文档解析",why:"三榜第一，API 免注册不要 Key",c:"办公效率",m:["办公"],d:"上海守扣开源的文档解析模型（4.4k★，1.3B 参数）：PDF 和文档图片直接转成带版面坐标的 Markdown 或 JSON，公式、表格、化学式、竖排手写都能认，omniDocBench／olmOCR-Bench／DocParsingBench 三榜第一；免费 API 不用注册不发 Key，国内镜像 somark.cn 可直连，权重与在线 Demo 都开放",u:"https://somark.ai/oxr",r:4,re:"免Key文档解析API",f:1,q:"免费 API 免注册",g:"https://github.com/SoMarkAI/OXR",diff:2,zh:1,hot:2}
+];
 
 // ===== 已停服工具归档 =====
 const ARCHIVED=[
@@ -1104,7 +1109,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 450 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 454 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1557,6 +1562,10 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://agentes.chat" target="_blank" rel="noopener">agentes.chat</a> — 给AI同事设预算，动作等审批 <span class="nb-cat">Agent框架</span></li>
       <li><a href="https://github.com/jammaru/sakutto" target="_blank" rel="noopener">Sakutto</a> — PDF和字幕在本机翻，不外传 <span class="nb-cat">办公效率</span></li>
       <li><a href="https://omnimux.ai" target="_blank" rel="noopener">OmniMux</a> — 电商产品片的素材库，Agent同工程共剪 <span class="nb-cat">短视频创作</span></li>
+      <li><a href="https://nod.n8n.io" target="_blank" rel="noopener">Nod</a> — n8n 团队出品，动手前先问你 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://github.com/petergyang/video-explainer" target="_blank" rel="noopener">Video Explainer</a> — 一句话题目直接讲成 1080p 短片 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://github.com/JGRFW/comfyui-AICG3D" target="_blank" rel="noopener">短剧工作台 AICG3D</a> — ComfyUI 里无限时长出短剧 <span class="nb-cat">AI短剧</span></li>
+      <li><a href="https://somark.ai/oxr" target="_blank" rel="noopener">OXR 文档解析</a> — 三榜第一，API 免注册不要 Key <span class="nb-cat">办公效率</span></li>
     </ul>
   </section>
 </noscript>
@@ -1566,7 +1575,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 450,
+ "numberOfItems": 454,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4267,6 +4276,30 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 450,
    "name": "OmniMux",
    "url": "https://omnimux.ai"
+  },
+  {
+   "@type": "ListItem",
+   "position": 451,
+   "name": "Nod",
+   "url": "https://nod.n8n.io"
+  },
+  {
+   "@type": "ListItem",
+   "position": 452,
+   "name": "Video Explainer",
+   "url": "https://github.com/petergyang/video-explainer"
+  },
+  {
+   "@type": "ListItem",
+   "position": 453,
+   "name": "短剧工作台 AICG3D",
+   "url": "https://github.com/JGRFW/comfyui-AICG3D"
+  },
+  {
+   "@type": "ListItem",
+   "position": 454,
+   "name": "OXR 文档解析",
+   "url": "https://somark.ai/oxr"
   }
  ]
 }
