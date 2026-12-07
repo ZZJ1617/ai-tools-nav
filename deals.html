@@ -277,7 +277,13 @@ const DEALS=[
    src:"金山云官方文档《模型 API 服务计费说明》（2026-12-07 复读，页脚更新 2026-10-24 19:43 原文：「用户在开通模型API服务后，平台会自动发放免费额度，每个文本模型及视觉理解模型额度为100万Tokens，视频生成及图片生成模型暂不提供免费额度」）",checked:"2026-12-07"},
   {n:"京东 JoyCode 团队版（0 元限时免费）",cat:"会员试用",what:"京东自研编程智能体，团队版标价 0 元/用户/月，每个席位给 10000 积分，智能体自主编码和代码补全都含在内；一个人也能给自己建个「企业」白用",
    how:"joycode.jd.com 登录并下载 JoyCode IDE 客户端 → 客户端里授权登录、选中那个未命名的企业账号 → 回官网企业后台创建企业、把 JoyCode 开关打开 → 建一个团队空间把自己加进去，就能用自带模型写代码；定价页写的是「限时免费」，结束时间官方没公布",until:"限时（官方未公布截止；团队版 ¥0/用户/月，席位资源限额 10000 积分）",url:"https://joycode.jd.com/pricing",
-   src:"京东 JoyCode 官方定价页（2026-12-07 复读原文：「团队版 ¥0/用户/月 限时免费 席位资源限额：10000积分」，企业版 ¥79/用户/月）＋ 官方快速入门文档的企业创建与团队空间开通步骤",checked:"2026-12-07"}
+   src:"京东 JoyCode 官方定价页（2026-12-07 复读原文：「团队版 ¥0/用户/月 限时免费 席位资源限额：10000积分」，企业版 ¥79/用户/月）＋ 官方快速入门文档的企业创建与团队空间开通步骤",checked:"2026-12-07"},
+  {n:"LightVela（腾讯轻量云）云端 Agent 免费 1 个月",cat:"会员试用",what:"腾讯轻量云出的云端 Agent（基于开源 Hermes Agent 跑的），新用户首单启航 Launch 套餐 1 个月 0 元：2 核 8G 独享云主机、50GB 存储、5 个 Bot、4500 模型积分，7×24 在线不用自己开机；可直接扫码接微信 / QQ / 企微 / 飞书 / 钉钉，也能填自己的模型 API Key",
+   how:"打开 lightvela.com → 注册并完成一次实名认证 → 点「免费试用」进订阅页 → 选启航 Launch 的「首单免费 1 个月」档（¥0.00）→ 手动勾选月付/积分档后创建助理。官网明写套餐不会自动续费，用完不手动续就停，不扣钱",until:"官方未公布（订阅页常设「首单免费 1 个月」+ 4500 积分，活动随版本调整）",url:"https://lightvela.com/subscribe",
+   src:"LightVela 官网订阅页 2026-12-08 亲读：启航 Launch 标「首单免费 1 个月」、价格 ¥0.00/月（原价 ¥68）、4500 积分/月、2 核/8G/50GB；官方文档另写明开通套餐需先实名认证",checked:"2026-12-08"},
+  {n:"OpenCode Zen 免费模型档（客户端内）",cat:"限时活动",what:"OpenCode 官方网关 Zen 的免费档：DeepSeek V4.1 Flash Free、MiMo-V2.6-Flash Free、混元 Hy4 flash Free、Nemotron 3.5 系列、Big Pickle 等十余款模型输入输出缓存全 $0（Dec-08 直查接口，11 个 ID 单价为 0）；hy4-flash-free 给到 1M 上下文 + 图文输入，官方标 zero-retention",
+   how:"装 OpenCode CLI → /connect 选 OpenCode 登录 → /models 里挑名字带 -free 的模型直接用。⚠️ 免费档只对 OpenCode 客户端开放，拿它的端点当通用 API 喂别的客户端会 402；模型清单随时增减，以 opencode.ai/docs/zen 的 Free models 段落和 /zen/v1/models 接口为准",until:"官方未公布（文档标 limited time，随时可能下线）",url:"https://opencode.ai/docs/zen",
+   src:"2026-12-08 直打 https://opencode.ai/zen/v1/models 实测：deepseek-v4.1-flash-free / mimo-v2.6-flash-free / hy4-flash-free / nemotron-3.5-lightning-free / big-pickle 等 cost 各项 price=0；官方 Zen 文档 Free models 段同步列出，并注明免费档 chat 模型需在 OpenCode 内使用",checked:"2026-12-08"}
 
 ];
 
