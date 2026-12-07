@@ -866,7 +866,11 @@ const TOOLS=[
   {n:"Video Explainer",why:"一句话题目直接讲成 1080p 短片",c:"视频生成",m:["视频"],d:"MIT 开源的 Agent 技能（800★）：把任意主题、文档、代码库或网址变成一分钟讲解短片，三种画风（动感 2D 图形 / 手绘插画 / Three.js 一镜到底 3D），配音、字幕、音效、配乐自动配齐，出 1080p MP4，还带可逐帧留批注的审片页；本机渲染，只有选 Gemini 配音才需要 Key",u:"https://github.com/petergyang/video-explainer",r:4,re:"三种画风自动成片",f:1,q:"开源免费（可选 Gemini Key）",g:"https://github.com/petergyang/video-explainer",diff:2,zh:3,hot:2,v:1},
   {n:"短剧工作台 AICG3D",why:"ComfyUI 里无限时长出短剧",c:"AI短剧",m:["视频"],d:"GPL-3.0 开源的 ComfyUI 插件包（770★，11 月底还在更新）：把 MiniMax H3 生成、智能分段解析、首尾帧与数字人、3D 人物白模、LoRA 多级目录做成互不抢名的节点，官方给 9 套工作流（多参考、超长音频自动分段、动作迁移），中文界面中文文档；需自备 ComfyUI 与 H3 权重",u:"https://github.com/JGRFW/comfyui-AICG3D",r:4,re:"H3 无限分段工作流",f:1,q:"开源免费（需 ComfyUI + 权重）",g:"https://github.com/JGRFW/comfyui-AICG3D",diff:3,zh:1,hot:2},
   {n:"OXR 文档解析",why:"三榜第一，API 免注册不要 Key",c:"办公效率",m:["办公"],d:"上海守扣开源的文档解析模型（4.4k★，1.3B 参数）：PDF 和文档图片直接转成带版面坐标的 Markdown 或 JSON，公式、表格、化学式、竖排手写都能认，omniDocBench／olmOCR-Bench／DocParsingBench 三榜第一；免费 API 不用注册不发 Key，国内镜像 somark.cn 可直连，权重与在线 Demo 都开放",u:"https://somark.ai/oxr",r:4,re:"免Key文档解析API",f:1,q:"免费 API 免注册",g:"https://github.com/SoMarkAI/OXR",diff:2,zh:1,hot:2}
-];
+,
+  {n:"Sculta",c:"3D创作",m:["3D","Agent"],d:"纯 Rust 写的无头 3D 建模引擎（GPL-3.0，12k★，原生包 1.7MB）：替掉 953MB 的无头 Blender，用声明式管道语言 box|bevel|shell|cut 建模，语义选择器不用记顶点序号；输出 GLB/STL/OBJ 加 PNG 预览与 SVG 三视图，CLI、WASM、MCP server 三种入口，Agent 一句话就能出能打印的实体模型",u:"https://github.com/wrong-nebula/sculta",r:4,re:"1.7MB顶替Blender",why:"1.7MB 单文件，Agent 直接建模出 GLB",f:1,q:"开源免费",g:"https://github.com/wrong-nebula/sculta",diff:2,zh:3,hot:3},
+  {n:"Unlimited SVG",c:"图像生成",m:["图像"],d:"百度开源的多模态模型（MIT，3.7k★，只有 0.5B 激活参数）：把任意图片重画成结构完整、可编辑的 SVG，小字和细线也还原得下来；DeepEncoder 把 2048×2048 的图压成 1024 个视觉 token，复杂图不会撑爆上下文，权重在 Hugging Face 与魔搭都能下，也能先拿在线 Demo 试",u:"https://unlimited-svg.github.io",r:4,re:"图片转可编辑SVG",why:"百度开源，0.5B 把图片转成可编辑 SVG",f:1,q:"开源免费（权重可下载）",g:"https://github.com/baidu/Unlimited-SVG",diff:3,zh:2,hot:2},
+  {n:"AI Video Factory",c:"视频生成",m:["视频","Agent"],d:"MIT 开源的 Agent 成片流水线（850★）：给一个选题，Claude 负责编剧、分镜、画矢量图并自审，配音图片视频由你接的媒体服务提供，Remotion 逐帧渲成带字幕配乐的横屏成片；自带 64 套画风、角色可复用，还能把自己的素材剪成 9:16 竖版 Shorts，Web Studio 每步都等你点头",u:"https://github.com/ersinkoc/AI-Video-Factory",r:3,re:"选题直出成片",why:"64 套画风，一个选题直接渲成片",f:1,q:"开源免费（自备 Claude 与媒体 Key）",g:"https://github.com/ersinkoc/AI-Video-Factory",diff:3,zh:3,hot:2,v:1},
+  {n:"Game-Anything",c:"工作流Agent",m:["Agent","办公"],d:"港大数据智能实验室开源（MIT，1.7k★）：把你想学的任何知识点变成一个能玩的互动游戏。装进 Claude Code / Codex / Cursor 这类编码助手，一句话说清要学什么，它自己出玩法、写代码、跑测试、截图核对，成品能传上 GameHub 社区；官方 AGX 平台可以直接玩别人的作品",u:"https://agx.cool",r:3,re:"知识点变互动游戏",why:"一句话把知识点做成能玩的游戏",f:1,q:"开源免费（需 AI 编程助手）",g:"https://github.com/HKUDS/Game-Anything",diff:2,zh:1,hot:2}];
 
 // ===== 已停服工具归档 =====
 const ARCHIVED=[
@@ -1109,7 +1113,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 453 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 457 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1565,6 +1569,10 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://github.com/petergyang/video-explainer" target="_blank" rel="noopener">Video Explainer</a> — 一句话题目直接讲成 1080p 短片 <span class="nb-cat">视频生成</span></li>
       <li><a href="https://github.com/JGRFW/comfyui-AICG3D" target="_blank" rel="noopener">短剧工作台 AICG3D</a> — ComfyUI 里无限时长出短剧 <span class="nb-cat">AI短剧</span></li>
       <li><a href="https://somark.ai/oxr" target="_blank" rel="noopener">OXR 文档解析</a> — 三榜第一，API 免注册不要 Key <span class="nb-cat">办公效率</span></li>
+      <li><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">Sculta</a> — 1.7MB 单文件，Agent 直接建模出 GLB <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://unlimited-svg.github.io" target="_blank" rel="noopener">Unlimited SVG</a> — 百度开源，0.5B 把图片转成可编辑 SVG <span class="nb-cat">图像生成</span></li>
+      <li><a href="https://github.com/ersinkoc/AI-Video-Factory" target="_blank" rel="noopener">AI Video Factory</a> — 64 套画风，一个选题直接渲成片 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://agx.cool" target="_blank" rel="noopener">Game-Anything</a> — 一句话把知识点做成能玩的游戏 <span class="nb-cat">工作流Agent</span></li>
     </ul>
   </section>
 </noscript>
@@ -1574,7 +1582,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 453,
+ "numberOfItems": 457,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4293,6 +4301,30 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 453,
    "name": "OXR 文档解析",
    "url": "https://somark.ai/oxr"
+  },
+  {
+   "@type": "ListItem",
+   "position": 454,
+   "name": "Sculta",
+   "url": "https://github.com/wrong-nebula/sculta"
+  },
+  {
+   "@type": "ListItem",
+   "position": 455,
+   "name": "Unlimited SVG",
+   "url": "https://unlimited-svg.github.io"
+  },
+  {
+   "@type": "ListItem",
+   "position": 456,
+   "name": "AI Video Factory",
+   "url": "https://github.com/ersinkoc/AI-Video-Factory"
+  },
+  {
+   "@type": "ListItem",
+   "position": 457,
+   "name": "Game-Anything",
+   "url": "https://agx.cool"
   }
  ]
 }
