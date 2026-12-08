@@ -871,7 +871,12 @@ const TOOLS=[
   {n:"Sculta",c:"3D创作",m:["3D","Agent"],d:"纯 Rust 写的无头 3D 建模引擎（GPL-3.0，12k★，原生包 1.7MB）：替掉 953MB 的无头 Blender，用声明式管道语言 box|bevel|shell|cut 建模，语义选择器不用记顶点序号；输出 GLB/STL/OBJ 加 PNG 预览与 SVG 三视图，CLI、WASM、MCP server 三种入口，Agent 一句话就能出能打印的实体模型",u:"https://github.com/wrong-nebula/sculta",r:4,re:"1.7MB顶替Blender",why:"1.7MB 单文件，Agent 直接建模出 GLB",f:1,q:"开源免费",g:"https://github.com/wrong-nebula/sculta",diff:2,zh:3,hot:3},
   {n:"Unlimited SVG",c:"图像生成",m:["图像"],d:"百度开源的多模态模型（MIT，3.7k★，只有 0.5B 激活参数）：把任意图片重画成结构完整、可编辑的 SVG，小字和细线也还原得下来；DeepEncoder 把 2048×2048 的图压成 1024 个视觉 token，复杂图不会撑爆上下文，权重在 Hugging Face 与魔搭都能下，也能先拿在线 Demo 试",u:"https://unlimited-svg.github.io",r:4,re:"图片转可编辑SVG",why:"百度开源，0.5B 把图片转成可编辑 SVG",f:1,q:"开源免费（权重可下载）",g:"https://github.com/baidu/Unlimited-SVG",diff:3,zh:2,hot:2},
   {n:"AI Video Factory",c:"视频生成",m:["视频","Agent"],d:"MIT 开源的 Agent 成片流水线（850★）：给一个选题，Claude 负责编剧、分镜、画矢量图并自审，配音图片视频由你接的媒体服务提供，Remotion 逐帧渲成带字幕配乐的横屏成片；自带 64 套画风、角色可复用，还能把自己的素材剪成 9:16 竖版 Shorts，Web Studio 每步都等你点头",u:"https://github.com/ersinkoc/AI-Video-Factory",r:3,re:"选题直出成片",why:"64 套画风，一个选题直接渲成片",f:1,q:"开源免费（自备 Claude 与媒体 Key）",g:"https://github.com/ersinkoc/AI-Video-Factory",diff:3,zh:3,hot:2,v:1},
-  {n:"Game-Anything",c:"工作流Agent",m:["Agent","办公"],d:"港大数据智能实验室开源（MIT，1.7k★）：把你想学的任何知识点变成一个能玩的互动游戏。装进 Claude Code / Codex / Cursor 这类编码助手，一句话说清要学什么，它自己出玩法、写代码、跑测试、截图核对，成品能传上 GameHub 社区；官方 AGX 平台可以直接玩别人的作品",u:"https://agx.cool",r:3,re:"知识点变互动游戏",why:"一句话把知识点做成能玩的游戏",f:1,q:"开源免费（需 AI 编程助手）",g:"https://github.com/HKUDS/Game-Anything",diff:2,zh:1,hot:2}];
+  {n:"Game-Anything",c:"工作流Agent",m:["Agent","办公"],d:"港大数据智能实验室开源（MIT，1.7k★）：把你想学的任何知识点变成一个能玩的互动游戏。装进 Claude Code / Codex / Cursor 这类编码助手，一句话说清要学什么，它自己出玩法、写代码、跑测试、截图核对，成品能传上 GameHub 社区；官方 AGX 平台可以直接玩别人的作品",u:"https://agx.cool",r:3,re:"知识点变互动游戏",why:"一句话把知识点做成能玩的游戏",f:1,q:"开源免费（需 AI 编程助手）",g:"https://github.com/HKUDS/Game-Anything",diff:2,zh:1,hot:2},
+{n:"Freehand",c:"Agent框架",m:["Agent"],d:"微软亚研院(MSRA)联合西交/浙大/复旦开源的 Agent 框架(MIT,7.3K★,2026-11-17 建仓)：把几千词的提示词和几十个专用工具全砍掉，只给模型约 200 词的运行说明、一个可自设超时的 bash、一份模型自己可改的本地记忆，外加每轮一行显示花费/上下文/耗时的仪表盘。横跨 5 大基准实测比 Codex / Claude Code / Gemini CLI 等官方框架平均高 5.1%，单任务成本从 7.34 降到 3.73(降 49%)，速度也更快。已上 PyPI，提供终端、浏览器和桌面客户端。⚠️默认无沙箱与执行审批，命令以本机用户权限跑，务必放容器/虚拟机里试。",u:"https://microsoft.github.io/FreeHand/",r:4,re:"成本降 49%",why:"微软开源，同任务成本砍半",f:1,v:1,q:"开源免费",g:"https://github.com/microsoft/FreeHand",diff:2,zh:3,hot:2},
+{n:"Vidu S3",c:"视频生成",m:["视频"],d:"生数科技 12 月 7 日放出的实时视频模型家族(代码+权重全开，668★)：S3-Avatar 用一张照片+一段语音驱动数字人，边说话边听得懂指令去拿道具、换动作；S3-Editing 对实时画面用文本改衣服、换背景、换主体、做风格迁移；S3-Game 把一句话描述变成可玩的游戏世界。Pro/Mini 双档骨干配任务专用 refiner，1080p 实时出片，优化到消费级显卡能跑；权重在 Hugging Face 与魔搭，仓库带推理代码和浏览器客户端。⚠️用的是 Vidu 社区模型许可，商用前先读条款。",u:"https://github.com/shengshu-ai/Vidu-S3",r:4,re:"实时改衣换景",why:"实时换装换景，1080p 本地跑",f:1,v:1,q:"开源权重（社区许可）",g:"https://github.com/shengshu-ai/Vidu-S3",diff:3,zh:2,hot:3},
+{n:"Mimvox",c:"音频生成",m:["音频"],d:"本机跑的音色克隆与配音工具(Rust 写的桌面端，1569★，Windows/macOS/Linux 直装)：录一段自己的声音样本，之后任意文字都能用你的声音念出来，支持 60+ 语言；还能把整条视频转写成文字、翻译、再用你的音色重新配音。全离线，音频不出本机，底层用 Whisper(听写)+NLLB(翻译)+OmniVoice/VoxCPM2(合成)。代码是 PolyForm 非商用许可、合成模型权重为 CC BY-NC，个人/学习/公益可免费用，商用需另行授权。",u:"https://hevlich.com/mimvox/",r:4,re:"本机音色克隆",why:"本机克隆音色，60+ 语言配音",f:1,v:1,q:"源码免费（非商用）",g:"https://github.com/tarpetos/mimvox",diff:2,zh:2,hot:2},
+{n:"TRELLIS Studio",c:"3D创作",m:["3D"],d:"把参考图变成 3D 资产的本地工作室(MIT，386★)：基于微软 TRELLIS.2 与 UniRig，图生 3D 出带贴图的角色、道具、建筑，能在 Sculpt 工坊里改形体(支持遮罩保护局部)、重生成材质，再给人形与生物自动绑骨、套动画，最后导出 GLB/PBR 到 Blender、Unity、Unreal 或烘焙成游戏资产。Windows 一键安装包，也有 Linux 源码安装；自带 REST API 和 MCP，能被 Agent 直接调用。⚠️要 NVIDIA 显卡和足量显存。",u:"https://github.com/yoslo59/TRELLIS-Studio",r:4,re:"图生3D带绑定",why:"图生3D带绑定动画，MIT开源",f:1,v:1,q:"开源免费",g:"https://github.com/yoslo59/TRELLIS-Studio",diff:2,zh:3,hot:2}
+];
 
 // ===== 已停服工具归档 =====
 const ARCHIVED=[
@@ -1114,7 +1119,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 457 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 461 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1574,6 +1579,10 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://unlimited-svg.github.io" target="_blank" rel="noopener">Unlimited SVG</a> — 百度开源，0.5B 把图片转成可编辑 SVG <span class="nb-cat">图像生成</span></li>
       <li><a href="https://github.com/ersinkoc/AI-Video-Factory" target="_blank" rel="noopener">AI Video Factory</a> — 64 套画风，一个选题直接渲成片 <span class="nb-cat">视频生成</span></li>
       <li><a href="https://agx.cool" target="_blank" rel="noopener">Game-Anything</a> — 一句话把知识点做成能玩的游戏 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://microsoft.github.io/FreeHand/" target="_blank" rel="noopener">Freehand</a> — 微软开源，同任务成本砍半 <span class="nb-cat">Agent框架</span></li>
+      <li><a href="https://github.com/shengshu-ai/Vidu-S3" target="_blank" rel="noopener">Vidu S3</a> — 实时换装换景，1080p 本地跑 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://hevlich.com/mimvox/" target="_blank" rel="noopener">Mimvox</a> — 本机克隆音色，60+ 语言配音 <span class="nb-cat">音频生成</span></li>
+      <li><a href="https://github.com/yoslo59/TRELLIS-Studio" target="_blank" rel="noopener">TRELLIS Studio</a> — 图生3D带绑定动画，MIT开源 <span class="nb-cat">3D创作</span></li>
     </ul>
   </section>
 </noscript>
@@ -1583,7 +1592,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 457,
+ "numberOfItems": 461,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4326,6 +4335,30 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 457,
    "name": "Game-Anything",
    "url": "https://agx.cool"
+  },
+  {
+   "@type": "ListItem",
+   "position": 458,
+   "name": "Freehand",
+   "url": "https://microsoft.github.io/FreeHand/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 459,
+   "name": "Vidu S3",
+   "url": "https://github.com/shengshu-ai/Vidu-S3"
+  },
+  {
+   "@type": "ListItem",
+   "position": 460,
+   "name": "Mimvox",
+   "url": "https://hevlich.com/mimvox/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 461,
+   "name": "TRELLIS Studio",
+   "url": "https://github.com/yoslo59/TRELLIS-Studio"
   }
  ]
 }
