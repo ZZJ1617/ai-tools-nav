@@ -875,7 +875,10 @@ const TOOLS=[
 {n:"Freehand",c:"Agent框架",m:["Agent"],d:"微软亚研院(MSRA)联合西交/浙大/复旦开源的 Agent 框架(MIT,7.3K★,2026-11-17 建仓)：把几千词的提示词和几十个专用工具全砍掉，只给模型约 200 词的运行说明、一个可自设超时的 bash、一份模型自己可改的本地记忆，外加每轮一行显示花费/上下文/耗时的仪表盘。横跨 5 大基准实测比 Codex / Claude Code / Gemini CLI 等官方框架平均高 5.1%，单任务成本从 7.34 降到 3.73(降 49%)，速度也更快。已上 PyPI，提供终端、浏览器和桌面客户端。⚠️默认无沙箱与执行审批，命令以本机用户权限跑，务必放容器/虚拟机里试。",u:"https://microsoft.github.io/FreeHand/",r:4,re:"成本降 49%",why:"微软开源，同任务成本砍半",f:1,v:1,q:"开源免费",g:"https://github.com/microsoft/FreeHand",diff:2,zh:3,hot:2},
 {n:"Vidu S3",c:"视频生成",m:["视频"],d:"生数科技 12 月 7 日放出的实时视频模型家族(代码+权重全开，668★)：S3-Avatar 用一张照片+一段语音驱动数字人，边说话边听得懂指令去拿道具、换动作；S3-Editing 对实时画面用文本改衣服、换背景、换主体、做风格迁移；S3-Game 把一句话描述变成可玩的游戏世界。Pro/Mini 双档骨干配任务专用 refiner，1080p 实时出片，优化到消费级显卡能跑；权重在 Hugging Face 与魔搭，仓库带推理代码和浏览器客户端。⚠️用的是 Vidu 社区模型许可，商用前先读条款。",u:"https://github.com/shengshu-ai/Vidu-S3",r:4,re:"实时改衣换景",why:"实时换装换景，1080p 本地跑",f:1,v:1,q:"开源权重（社区许可）",g:"https://github.com/shengshu-ai/Vidu-S3",diff:3,zh:2,hot:3},
 {n:"Mimvox",c:"音频生成",m:["音频"],d:"本机跑的音色克隆与配音工具(Rust 写的桌面端，1569★，Windows/macOS/Linux 直装)：录一段自己的声音样本，之后任意文字都能用你的声音念出来，支持 60+ 语言；还能把整条视频转写成文字、翻译、再用你的音色重新配音。全离线，音频不出本机，底层用 Whisper(听写)+NLLB(翻译)+OmniVoice/VoxCPM2(合成)。代码是 PolyForm 非商用许可、合成模型权重为 CC BY-NC，个人/学习/公益可免费用，商用需另行授权。",u:"https://hevlich.com/mimvox/",r:4,re:"本机音色克隆",why:"本机克隆音色，60+ 语言配音",f:1,v:1,q:"源码免费（非商用）",g:"https://github.com/tarpetos/mimvox",diff:2,zh:2,hot:2},
-{n:"TRELLIS Studio",c:"3D创作",m:["3D"],d:"把参考图变成 3D 资产的本地工作室(MIT，386★)：基于微软 TRELLIS.2 与 UniRig，图生 3D 出带贴图的角色、道具、建筑，能在 Sculpt 工坊里改形体(支持遮罩保护局部)、重生成材质，再给人形与生物自动绑骨、套动画，最后导出 GLB/PBR 到 Blender、Unity、Unreal 或烘焙成游戏资产。Windows 一键安装包，也有 Linux 源码安装；自带 REST API 和 MCP，能被 Agent 直接调用。⚠️要 NVIDIA 显卡和足量显存。",u:"https://github.com/yoslo59/TRELLIS-Studio",r:4,re:"图生3D带绑定",why:"图生3D带绑定动画，MIT开源",f:1,v:1,q:"开源免费",g:"https://github.com/yoslo59/TRELLIS-Studio",diff:2,zh:3,hot:2}
+{n:"TRELLIS Studio",c:"3D创作",m:["3D"],d:"把参考图变成 3D 资产的本地工作室(MIT，386★)：基于微软 TRELLIS.2 与 UniRig，图生 3D 出带贴图的角色、道具、建筑，能在 Sculpt 工坊里改形体(支持遮罩保护局部)、重生成材质，再给人形与生物自动绑骨、套动画，最后导出 GLB/PBR 到 Blender、Unity、Unreal 或烘焙成游戏资产。Windows 一键安装包，也有 Linux 源码安装；自带 REST API 和 MCP，能被 Agent 直接调用。⚠️要 NVIDIA 显卡和足量显存。",u:"https://github.com/yoslo59/TRELLIS-Studio",r:4,re:"图生3D带绑定",why:"图生3D带绑定动画，MIT开源",f:1,v:1,q:"开源免费",g:"https://github.com/yoslo59/TRELLIS-Studio",diff:2,zh:3,hot:2},
+{n:"HappyWan",c:"视频生成",m:["视频"],d:"阿里 12/8 发布的新一代视频模型（Wan3.0 与 HappyHorse 之后的旗舰）：单段可直出 45 秒并自带对白、音乐、音效，一次能喂 50 张图 + 10 段视频 + 10 段音频共 70 组参考，人物、场景、运镜、配乐一起锁定；支持按时间戳改某一秒的镜头或动作，中英文字幕渲染和多语种台词也一并做了。官网可直接用，API 标准版 480P/720P/1080P 分别 0.3/0.6/1.2 元每秒。",u:"https://www.happywan.cn/",r:5,re:"单段45秒成片",why:"45秒单段直出+70组参考，真实材质",f:1,q:"免费版每天登录送积分",diff:1,zh:1,hot:3},
+{n:"Pixal3D",c:"3D创作",m:["3D"],d:"清华 + 腾讯 ARC 的 SIGGRAPH 2026 工作（MIT，2.7K★）：单张图生成带 PBR 材质的 3D 资产，做法是把像素特征反投影到三维空间建像素级对应，几何细节接近重建级，不像多数图生3D那样靠注意力模糊注入。仓库有多视角推理代码、训练代码与数据准备工具，Hugging Face 上有在线 Demo 可以直接试，基于 TRELLIS.2 骨架，能导出到 Blender 等流程。",u:"https://ldyang694.github.io/projects/pixal3d/",r:4,re:"图生3D带PBR",why:"单图生3D，PBR 材质近重建级，MIT",f:1,v:1,q:"开源免费",g:"https://github.com/TencentARC/Pixal3D",diff:2,zh:3,hot:2},
+{n:"EdenLive",c:"视频生成",m:["视频"],d:"Tripo AI（VAST）Project Eden 里的实时生成渲染器（Apache-2.0，5B/14B 权重全开源）：把游戏引擎或代码 Agent 输出的灰模参考视频，按目标首帧和提示词实时渲染成写实画面，单张 RTX 5090 就能跑到 720P 24fps、连续生成数分钟，也能做实时换人换装换风格。附带的 EdenGolem 能把一句话变成能跑的低模游戏。⚠️要 NVIDIA 大显存卡，权重约 210GB，装起来不轻松。",u:"https://vast-eden.ai/",r:4,re:"实时生成渲染",why:"灰模实时渲染成写实画面，24fps 开源",f:1,v:1,q:"开源免费",g:"https://github.com/VAST-AI-Research/EdenLive",diff:3,zh:1,hot:1}
 ];
 
 // ===== 已停服工具归档 =====
@@ -1119,7 +1122,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 461 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 464 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1583,6 +1586,9 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://github.com/shengshu-ai/Vidu-S3" target="_blank" rel="noopener">Vidu S3</a> — 实时换装换景，1080p 本地跑 <span class="nb-cat">视频生成</span></li>
       <li><a href="https://hevlich.com/mimvox/" target="_blank" rel="noopener">Mimvox</a> — 本机克隆音色，60+ 语言配音 <span class="nb-cat">音频生成</span></li>
       <li><a href="https://github.com/yoslo59/TRELLIS-Studio" target="_blank" rel="noopener">TRELLIS Studio</a> — 图生3D带绑定动画，MIT开源 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://www.happywan.cn/" target="_blank" rel="noopener">HappyWan</a> — 45秒单段直出+70组参考，真实材质 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://ldyang694.github.io/projects/pixal3d/" target="_blank" rel="noopener">Pixal3D</a> — 单图生3D，PBR 材质近重建级，MIT <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://vast-eden.ai/" target="_blank" rel="noopener">EdenLive</a> — 灰模实时渲染成写实画面，24fps 开源 <span class="nb-cat">视频生成</span></li>
     </ul>
   </section>
 </noscript>
@@ -1592,7 +1598,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 461,
+ "numberOfItems": 464,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4359,6 +4365,24 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 461,
    "name": "TRELLIS Studio",
    "url": "https://github.com/yoslo59/TRELLIS-Studio"
+  },
+  {
+   "@type": "ListItem",
+   "position": 462,
+   "name": "HappyWan",
+   "url": "https://www.happywan.cn/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 463,
+   "name": "Pixal3D",
+   "url": "https://ldyang694.github.io/projects/pixal3d/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 464,
+   "name": "EdenLive",
+   "url": "https://vast-eden.ai/"
   }
  ]
 }
