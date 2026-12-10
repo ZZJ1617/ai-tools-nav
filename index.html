@@ -879,7 +879,12 @@ const TOOLS=[
 {n:"TRELLIS Studio",c:"3D创作",m:["3D"],d:"把参考图变成 3D 资产的本地工作室(MIT，386★)：基于微软 TRELLIS.2 与 UniRig，图生 3D 出带贴图的角色、道具、建筑，能在 Sculpt 工坊里改形体(支持遮罩保护局部)、重生成材质，再给人形与生物自动绑骨、套动画，最后导出 GLB/PBR 到 Blender、Unity、Unreal 或烘焙成游戏资产。Windows 一键安装包，也有 Linux 源码安装；自带 REST API 和 MCP，能被 Agent 直接调用。⚠️要 NVIDIA 显卡和足量显存。",u:"https://github.com/yoslo59/TRELLIS-Studio",r:4,re:"图生3D带绑定",why:"图生3D带绑定动画，MIT开源",f:1,v:1,q:"开源免费",g:"https://github.com/yoslo59/TRELLIS-Studio",diff:2,zh:3,hot:2},
 {n:"HappyWan",c:"视频生成",m:["视频"],d:"阿里 12/8 发布的新一代视频模型（Wan3.0 与 HappyHorse 之后的旗舰）：单段可直出 45 秒并自带对白、音乐、音效，一次能喂 50 张图 + 10 段视频 + 10 段音频共 70 组参考，人物、场景、运镜、配乐一起锁定；支持按时间戳改某一秒的镜头或动作，中英文字幕渲染和多语种台词也一并做了。官网可直接用，API 标准版 480P/720P/1080P 分别 0.3/0.6/1.2 元每秒。",u:"https://www.happywan.cn/",r:5,re:"单段45秒成片",why:"45秒单段直出+70组参考，真实材质",f:1,q:"免费版每天登录送积分",diff:1,zh:1,hot:3},
 {n:"Pixal3D",c:"3D创作",m:["3D"],d:"清华 + 腾讯 ARC 的 SIGGRAPH 2026 工作（MIT，2.7K★）：单张图生成带 PBR 材质的 3D 资产，做法是把像素特征反投影到三维空间建像素级对应，几何细节接近重建级，不像多数图生3D那样靠注意力模糊注入。仓库有多视角推理代码、训练代码与数据准备工具，Hugging Face 上有在线 Demo 可以直接试，基于 TRELLIS.2 骨架，能导出到 Blender 等流程。",u:"https://ldyang694.github.io/projects/pixal3d/",r:4,re:"图生3D带PBR",why:"单图生3D，PBR 材质近重建级，MIT",f:1,v:1,q:"开源免费",g:"https://github.com/TencentARC/Pixal3D",diff:2,zh:3,hot:2},
-{n:"EdenLive",c:"视频生成",m:["视频"],d:"Tripo AI（VAST）Project Eden 里的实时生成渲染器（Apache-2.0，5B/14B 权重全开源）：把游戏引擎或代码 Agent 输出的灰模参考视频，按目标首帧和提示词实时渲染成写实画面，单张 RTX 5090 就能跑到 720P 24fps、连续生成数分钟，也能做实时换人换装换风格。附带的 EdenGolem 能把一句话变成能跑的低模游戏。⚠️要 NVIDIA 大显存卡，权重约 210GB，装起来不轻松。",u:"https://vast-eden.ai/",r:4,re:"实时生成渲染",why:"灰模实时渲染成写实画面，24fps 开源",f:1,v:1,q:"开源免费",g:"https://github.com/VAST-AI-Research/EdenLive",diff:3,zh:1,hot:1}
+{n:"EdenLive",c:"视频生成",m:["视频"],d:"Tripo AI（VAST）Project Eden 里的实时生成渲染器（Apache-2.0，5B/14B 权重全开源）：把游戏引擎或代码 Agent 输出的灰模参考视频，按目标首帧和提示词实时渲染成写实画面，单张 RTX 5090 就能跑到 720P 24fps、连续生成数分钟，也能做实时换人换装换风格。附带的 EdenGolem 能把一句话变成能跑的低模游戏。⚠️要 NVIDIA 大显存卡，权重约 210GB，装起来不轻松。",u:"https://vast-eden.ai/",r:4,re:"实时生成渲染",why:"灰模实时渲染成写实画面，24fps 开源",f:1,v:1,q:"开源免费",g:"https://github.com/VAST-AI-Research/EdenLive",diff:3,zh:1,hot:1},
+{n:"Papercraft",c:"设计工具",m:["图像","视频"],d:"MIT 开源的 Agent Skill（4.2K★）：把 Claude Code / Codex 变成纸艺美术，按一套手作规范搭 3D 弹出式纸片场景——打印卡纸、薄切边、铰链翻起、柔层阴影、微缩移轴镜头，同一个世界能出 16:9 影片、9:16 Reel、方图、4K 主图和网页。自带 three.js 引擎与截图/录屏脚本，装好后说一句「做个纸艺小镇的 8 秒竖屏短片」就能跑。",u:"https://github.com/xikhar/papercraft",r:4,re:"纸艺场景直接出片",why:"一句话出纸艺微缩场景，能直接出片",f:1,q:"开源免费",g:"https://github.com/xikhar/papercraft",diff:2,zh:2,hot:2},
+{n:"Pixelcore",c:"图像生成",m:["图像"],d:"MIT 开源的像素美术 Skill（2.3K★，2026-12 建仓）：不拼 sprite sheet，而是用分层平面＋材质＋打光算子（主光、补光、投射与接触阴影、雾、反光、透光、泛光）在自带的无依赖 WebGL2 引擎里实时算光，最后吸附到指定调色板，产出像素风游戏、无缝循环动画、海报、UI 和角色。附 Node 工具做取色、分镜核对、录 MP4/GIF。",u:"https://github.com/xikhar/pixelcore",r:4,re:"真打光的像素美术",why:"真打光的像素风，游戏和循环动画都能出",f:1,q:"开源免费",g:"https://github.com/xikhar/pixelcore",diff:3,zh:3,hot:2},
+{n:"H3 ncnn Vulkan",c:"视频生成",m:["视频"],d:"MiniMax H3 的 ncnn 实现（Apache-2.0，2.3K★）：不装 CUDA、PyTorch、Python，在任意 Vulkan 显卡上跑 H3 出带立体声的视频——文生、首尾帧、图片/视频/音频参考，支持 LoRA、动态分辨率与中间关键帧，Win/macOS/Linux 都有现成可执行包。作者实测 832×480 每步约 33 秒（RX 9060 XT）。⚠️模型要下 128GB 起（完整约 206GB），显存建议 8GB 起、内存 14GB 起，显卡是 AMD/Intel 的才值得为它折腾。",u:"https://github.com/nihui/h3-ncnn-vulkan",r:4,re:"免CUDA跑H3",why:"AMD/Intel 卡也能本地跑 H3 出视频",f:1,q:"开源免费",g:"https://github.com/nihui/h3-ncnn-vulkan",diff:3,zh:3,hot:2},
+{n:"LangCore Live2D Studio",c:"3D创作",m:["3D","视频"],d:"AGPL-3.0 的浏览器 Live2D 工作室（1.2K★，中文作者）：一张角色三视图交给 Nano Banana 3 拆成 47 层像素对齐素材，再用零 SDK 的 WebGL2 引擎做贝塞尔网格变形、Physics3 双摆物理、本地 MediaPipe ARKit 52 表情追踪，支持透明桌宠模式、口型同步和 1080p 录制，不依赖闭源 Cubism。⚠️拆层要 Nano Banana 3（Google 接口），内置素材为 CC BY-NC-ND。",u:"https://langcore-live2d-studio.togetherconsider.workers.dev",r:4,re:"三视图出皮套",why:"三视图出 47 层皮套，本地表情追踪",f:1,q:"开源免费",g:"https://github.com/Misakago/langcore-live2d-studio",diff:2,zh:1,hot:2},
+{n:"喂鱼 AI 剪辑 Skills",c:"视频编辑",m:["视频"],d:"CC BY-NC-SA 4.0 的剪辑流程包（467★，中文作者）：把口播、直播、访谈交给 Claude Code 或 Codex，自动转写、按气口精剪、出标题封面，再包装成「人后大字」或「圆窗关系图」两种竖屏风格，全程 Remotion 渲染不依赖剪映。作者用它剪的账号近 30 天播放 606 万、封面点击率 36.29%，仓库附 10 个定稿案例源码。⚠️仅限个人非商用，人像抠像要 macOS，环境要多开一个终端跑渲染助手。",u:"https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",r:4,re:"两种爆款竖屏版式",why:"两种竖屏爆款版式，案例源码全给",f:1,q:"开源免费",g:"https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",diff:3,zh:1,hot:2}
 ];
 
 // ===== 已停服工具归档 =====
@@ -1123,7 +1128,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 464 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 469 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1590,6 +1595,11 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://www.happywan.cn/" target="_blank" rel="noopener">HappyWan</a> — 45秒单段直出+70组参考，真实材质 <span class="nb-cat">视频生成</span></li>
       <li><a href="https://ldyang694.github.io/projects/pixal3d/" target="_blank" rel="noopener">Pixal3D</a> — 单图生3D，PBR 材质近重建级，MIT <span class="nb-cat">3D创作</span></li>
       <li><a href="https://vast-eden.ai/" target="_blank" rel="noopener">EdenLive</a> — 灰模实时渲染成写实画面，24fps 开源 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://github.com/xikhar/papercraft" target="_blank" rel="noopener">Papercraft</a> — 一句话出纸艺微缩场景，能直接出片 <span class="nb-cat">设计工具</span></li>
+      <li><a href="https://github.com/xikhar/pixelcore" target="_blank" rel="noopener">Pixelcore</a> — 真打光的像素风，游戏和循环动画都能出 <span class="nb-cat">图像生成</span></li>
+      <li><a href="https://github.com/nihui/h3-ncnn-vulkan" target="_blank" rel="noopener">H3 ncnn Vulkan</a> — AMD/Intel 卡也能本地跑 H3 出视频 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://langcore-live2d-studio.togetherconsider.workers.dev" target="_blank" rel="noopener">LangCore Live2D Studio</a> — 三视图出 47 层皮套，本地表情追踪 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills" target="_blank" rel="noopener">喂鱼 AI 剪辑 Skills</a> — 两种竖屏爆款版式，案例源码全给 <span class="nb-cat">视频编辑</span></li>
     </ul>
   </section>
 </noscript>
@@ -1599,7 +1609,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 464,
+ "numberOfItems": 469,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4384,6 +4394,36 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 464,
    "name": "EdenLive",
    "url": "https://vast-eden.ai/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 465,
+   "name": "Papercraft",
+   "url": "https://github.com/xikhar/papercraft"
+  },
+  {
+   "@type": "ListItem",
+   "position": 466,
+   "name": "Pixelcore",
+   "url": "https://github.com/xikhar/pixelcore"
+  },
+  {
+   "@type": "ListItem",
+   "position": 467,
+   "name": "H3 ncnn Vulkan",
+   "url": "https://github.com/nihui/h3-ncnn-vulkan"
+  },
+  {
+   "@type": "ListItem",
+   "position": 468,
+   "name": "LangCore Live2D Studio",
+   "url": "https://langcore-live2d-studio.togetherconsider.workers.dev"
+  },
+  {
+   "@type": "ListItem",
+   "position": 469,
+   "name": "喂鱼 AI 剪辑 Skills",
+   "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills"
   }
  ]
 }
