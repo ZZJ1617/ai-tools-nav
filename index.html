@@ -885,7 +885,11 @@ const TOOLS=[
 {n:"H3 ncnn Vulkan",c:"视频生成",m:["视频"],d:"MiniMax H3 的 ncnn 实现（Apache-2.0，2.3K★）：不装 CUDA、PyTorch、Python，在任意 Vulkan 显卡上跑 H3 出带立体声的视频——文生、首尾帧、图片/视频/音频参考，支持 LoRA、动态分辨率与中间关键帧，Win/macOS/Linux 都有现成可执行包。作者实测 832×480 每步约 33 秒（RX 9060 XT）。⚠️模型要下 128GB 起（完整约 206GB），显存建议 8GB 起、内存 14GB 起，显卡是 AMD/Intel 的才值得为它折腾。",u:"https://github.com/nihui/h3-ncnn-vulkan",r:4,re:"免CUDA跑H3",why:"AMD/Intel 卡也能本地跑 H3 出视频",f:1,q:"开源免费",g:"https://github.com/nihui/h3-ncnn-vulkan",diff:3,zh:3,hot:2},
 {n:"LangCore Live2D Studio",c:"3D创作",m:["3D","视频"],d:"AGPL-3.0 的浏览器 Live2D 工作室（1.2K★，中文作者）：一张角色三视图交给 Nano Banana 3 拆成 47 层像素对齐素材，再用零 SDK 的 WebGL2 引擎做贝塞尔网格变形、Physics3 双摆物理、本地 MediaPipe ARKit 52 表情追踪，支持透明桌宠模式、口型同步和 1080p 录制，不依赖闭源 Cubism。⚠️拆层要 Nano Banana 3（Google 接口），内置素材为 CC BY-NC-ND。",u:"https://langcore-live2d-studio.togetherconsider.workers.dev",r:4,re:"三视图出皮套",why:"三视图出 47 层皮套，本地表情追踪",f:1,q:"开源免费",g:"https://github.com/Misakago/langcore-live2d-studio",diff:2,zh:1,hot:2},
 {n:"喂鱼 AI 剪辑 Skills",c:"视频编辑",m:["视频"],d:"CC BY-NC-SA 4.0 的剪辑流程包（467★，中文作者）：把口播、直播、访谈交给 Claude Code 或 Codex，自动转写、按气口精剪、出标题封面，再包装成「人后大字」或「圆窗关系图」两种竖屏风格，全程 Remotion 渲染不依赖剪映。作者用它剪的账号近 30 天播放 606 万、封面点击率 36.29%，仓库附 10 个定稿案例源码。⚠️仅限个人非商用，人像抠像要 macOS，环境要多开一个终端跑渲染助手。",u:"https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",r:4,re:"两种爆款竖屏版式",why:"两种竖屏爆款版式，案例源码全给",f:1,q:"开源免费",g:"https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",diff:3,zh:1,hot:2}
-];
+,
+{n:"OpenPencil",c:"设计工具",m:["图像"],d:"MIT 开源的 Figma 替代（10.6k★）：直接打开 .fig 原文件，页面、组件、实例、变量、自动布局都保留成可编辑图层，也能存回 .fig；Sketch 文件与 SVG/HTML 也能开。全程本地跑不传服务器，Claude/Cursor 等 Agent 经 MCP 逐层改稿；云端不自建也行，免费 300MB。",u:"https://openpencil.dev/",r:4,re:"MIT·10.6K★",why:"开 .fig 不丢组件，Agent 改每一层",f:1,q:"自部署免费·云端300MB",g:"https://github.com/open-pencil/open-pencil",diff:2,zh:2,hot:3},
+{n:"FLORA Ivy",c:"工作流Agent",m:["图像","视频","Agent"],d:"Mac 桌面创意 agent：说一句「按品牌做一版海报」，它在 Figma、Photoshop、Illustrator、After Effects、Premiere、Blender 里自己动手（修图、渲染、排版），结果按图层回写到原文件，你能接着改。用你自带的 Claude 或 ChatGPT 账号驱动，免费版桌面端就能开；要调全量生成模型则走 FLORA 积分的付费档。",u:"https://flora.ai/ivy",r:4,re:"回写分层原文件",why:"在你自己的 PS/Figma 里干活，图层能接着改",f:1,q:"免费版含Ivy桌面端",v:1,diff:2,zh:3,hot:3},
+{n:"LobsterAI 有道龙虾",c:"工作流Agent",m:["Agent","办公"],d:"网易有道开源的桌面办公 Agent（MIT，6.5k★）：基于 DSH，能直接读写 Office 文件、开浏览器操作电脑、跑多智能体与定时任务，插件走 MCP；绑微信/企微/飞书/钉钉/QQ 后可在手机上给电脑派活并收结果。安装包直给，内置模型能直接用，也能填自己的 API。",u:"https://lobsterai.youdao.com/",r:4,re:"MIT·6.5K★",why:"微信/QQ 远程派活，能直接改 Office 文件",f:1,q:"开源免费（内置模型另购）",g:"https://github.com/netease-youdao/lobsterai",diff:2,zh:1,hot:3},
+{n:"天工配音台",c:"音频生成",m:["音频","视频"],d:"昆仑万维 SkyProduction 里的短剧配音台：一句台词出 38 种语言，自动识别源语言、按欧美/东南亚/日韩/拉美批量选目标语，一集可出多个配音版本并对照审校，口型与时长不匹配会提示；也能给已有视频重配对白，三种模式（只换对白保原声配乐／配音＋音效／纯人声干声），2 元/分钟。",u:"https://www.skyproduction.cn/",r:4,re:"38语译制2元/分钟",why:"一集短剧批量出 38 语版本，2 元/分钟",diff:1,zh:1,hot:2}];
 
 // ===== 已停服工具归档 =====
 const ARCHIVED=[
@@ -1128,7 +1132,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 469 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 473 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1600,6 +1604,10 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://github.com/nihui/h3-ncnn-vulkan" target="_blank" rel="noopener">H3 ncnn Vulkan</a> — AMD/Intel 卡也能本地跑 H3 出视频 <span class="nb-cat">视频生成</span></li>
       <li><a href="https://langcore-live2d-studio.togetherconsider.workers.dev" target="_blank" rel="noopener">LangCore Live2D Studio</a> — 三视图出 47 层皮套，本地表情追踪 <span class="nb-cat">3D创作</span></li>
       <li><a href="https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills" target="_blank" rel="noopener">喂鱼 AI 剪辑 Skills</a> — 两种竖屏爆款版式，案例源码全给 <span class="nb-cat">视频编辑</span></li>
+      <li><a href="https://openpencil.dev/" target="_blank" rel="noopener">OpenPencil</a> — 开 .fig 不丢组件，Agent 改每一层 <span class="nb-cat">设计工具</span></li>
+      <li><a href="https://flora.ai/ivy" target="_blank" rel="noopener">FLORA Ivy</a> — 在你自己的 PS/Figma 里干活，图层能接着改 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://lobsterai.youdao.com/" target="_blank" rel="noopener">LobsterAI 有道龙虾</a> — 微信/QQ 远程派活，能直接改 Office 文件 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://www.skyproduction.cn/" target="_blank" rel="noopener">天工配音台</a> — 一集短剧批量出 38 语版本，2 元/分钟 <span class="nb-cat">音频生成</span></li>
     </ul>
   </section>
 </noscript>
@@ -1609,7 +1617,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 469,
+ "numberOfItems": 473,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4424,6 +4432,30 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 469,
    "name": "喂鱼 AI 剪辑 Skills",
    "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills"
+  },
+  {
+   "@type": "ListItem",
+   "position": 470,
+   "name": "OpenPencil",
+   "url": "https://openpencil.dev/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 471,
+   "name": "FLORA Ivy",
+   "url": "https://flora.ai/ivy"
+  },
+  {
+   "@type": "ListItem",
+   "position": 472,
+   "name": "LobsterAI 有道龙虾",
+   "url": "https://lobsterai.youdao.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 473,
+   "name": "天工配音台",
+   "url": "https://www.skyproduction.cn/"
   }
  ]
 }
