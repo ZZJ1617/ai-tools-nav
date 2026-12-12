@@ -889,7 +889,11 @@ const TOOLS=[
 {n:"OpenPencil",c:"设计工具",m:["图像"],d:"MIT 开源的 Figma 替代（10.6k★）：直接打开 .fig 原文件，页面、组件、实例、变量、自动布局都保留成可编辑图层，也能存回 .fig；Sketch 文件与 SVG/HTML 也能开。全程本地跑不传服务器，Claude/Cursor 等 Agent 经 MCP 逐层改稿；云端不自建也行，免费 300MB。",u:"https://openpencil.dev/",r:4,re:"MIT·10.6K★",why:"开 .fig 不丢组件，Agent 改每一层",f:1,q:"自部署免费·云端300MB",g:"https://github.com/open-pencil/open-pencil",diff:2,zh:2,hot:3},
 {n:"FLORA Ivy",c:"工作流Agent",m:["图像","视频","Agent"],d:"Mac 桌面创意 agent：说一句「按品牌做一版海报」，它在 Figma、Photoshop、Illustrator、After Effects、Premiere、Blender 里自己动手（修图、渲染、排版），结果按图层回写到原文件，你能接着改。用你自带的 Claude 或 ChatGPT 账号驱动，免费版桌面端就能开；要调全量生成模型则走 FLORA 积分的付费档。",u:"https://flora.ai/ivy",r:4,re:"回写分层原文件",why:"在你自己的 PS/Figma 里干活，图层能接着改",f:1,q:"免费版含Ivy桌面端",v:1,diff:2,zh:3,hot:3},
 {n:"LobsterAI 有道龙虾",c:"工作流Agent",m:["Agent","办公"],d:"网易有道开源的桌面办公 Agent（MIT，6.5k★）：基于 DSH，能直接读写 Office 文件、开浏览器操作电脑、跑多智能体与定时任务，插件走 MCP；绑微信/企微/飞书/钉钉/QQ 后可在手机上给电脑派活并收结果。安装包直给，内置模型能直接用，也能填自己的 API。",u:"https://lobsterai.youdao.com/",r:4,re:"MIT·6.5K★",why:"微信/QQ 远程派活，能直接改 Office 文件",f:1,q:"开源免费（内置模型另购）",g:"https://github.com/netease-youdao/lobsterai",diff:2,zh:1,hot:3},
-{n:"天工配音台",c:"音频生成",m:["音频","视频"],d:"昆仑万维 SkyProduction 里的短剧配音台：一句台词出 38 种语言，自动识别源语言、按欧美/东南亚/日韩/拉美批量选目标语，一集可出多个配音版本并对照审校，口型与时长不匹配会提示；也能给已有视频重配对白，三种模式（只换对白保原声配乐／配音＋音效／纯人声干声），2 元/分钟。",u:"https://www.skyproduction.cn/",r:4,re:"38语译制2元/分钟",why:"一集短剧批量出 38 语版本，2 元/分钟",diff:1,zh:1,hot:2}];
+{n:"天工配音台",c:"音频生成",m:["音频","视频"],d:"昆仑万维 SkyProduction 里的短剧配音台：一句台词出 38 种语言，自动识别源语言、按欧美/东南亚/日韩/拉美批量选目标语，一集可出多个配音版本并对照审校，口型与时长不匹配会提示；也能给已有视频重配对白，三种模式（只换对白保原声配乐／配音＋音效／纯人声干声），2 元/分钟。",u:"https://www.skyproduction.cn/",r:4,re:"38语译制2元/分钟",why:"一集短剧批量出 38 语版本，2 元/分钟",diff:1,zh:1,hot:2},
+{n:"ACE Music V1 Flash",c:"音频生成",m:["音频"],d:"ACE Music 12月11日开源的本机音乐模型(894★,代码Apache-2.0、权重走厂商社区许可):给一句风格描述加可选歌词,出一首最长10分钟、48kHz立体声、30种语言演唱或纯音乐的完整歌;RTX 5090上4.4秒出第一段声,M5 Max 10.7秒,3分40秒的歌55秒跑完。同一个程序既是桌面App(macOS/Windows/Linux安装包,自带模型下载)、本地网页(localhost:23765,边生成边播放)、命令行,也能当Agent技能;还能先写ABC记谱的旋律与和弦再按你的改法出歌、翻唱给定歌曲。8GB显存起步,约13GB磁盘。⚠️macOS包未签名,首次打开要 xattr -cr;社区许可可商用,但年收入超50万美元另需授权",u:"https://acemusic.ai",r:4,re:"本地整首歌",why:"8GB显卡在本地出整首歌",diff:2,zh:2,hot:3,f:1,q:"开源免费",g:"https://github.com/ACE-Music/ACE-Music-V1-Flash"},
+{n:"make-the-film",c:"视频生成",m:["视频"],d:"给编程Agent用的57行技能包(Apache-2.0,796★):说一两句话,它自己定故事、自己用代码写渲染器(NumPy/OpenGL/Skia/Pillow都行,不用Blender也不用Remotion)、自己合成一条和画面对齐的立体声音轨,最后交一支短片。作者拿同一句提示跑了19轮:见过模板代码的10支片全在抄模板,没给的9支反而更野,所以它故意不给任何风格预设。npx skills add JamesDimachkie/make-the-film 一行装好,Claude Code/Codex/Cursor/Gemini CLI 通用,需本机有 Node.js 与 ffmpeg。⚠️出片质量吃你的Agent和显卡,一分钟片可能要跑几十分钟,不适合要真人质感的活",u:"https://github.com/JamesDimachkie/make-the-film",r:4,re:"代码直出短片",why:"一句话出带同步音轨的短片",diff:2,zh:3,hot:2,v:1,f:1,q:"开源免费(自带Agent)",g:"https://github.com/JamesDimachkie/make-the-film"},
+{n:"lemo-animi",c:"视频生成",m:["视频"],d:"Lemomo(lemo-opuscar同门)的定格动画技能包(558★,CC BY-NC 4.0):跟Codex说一句「做一支40秒黏土定格,讲企鹅学摊煎饼」,它自己写故事和镜头表,用生图按八种材质(黏土、纸艺、铁皮玩具、羊毛毡、纸箱、木偶、钩针、拼布)画角色布景与动作表,抠图后在代码里一帧一帧推动,再拿真实乐器采样配乐加拟音,最后开审片台你写意见、它改到你说过。官方八支样片全带中文旁白与字幕,不用视频生成模型——生图负责「像」,代码负责「动」。Claude Code 配别的生图模型也能跑,需 macOS 或 Linux、ffmpeg、Python 3.11-3.13。⚠️非商用许可,商业项目要单独授权",u:"https://lemomo-ai.github.io/lemo-animi/",r:3,re:"8种定格材质",why:"一句话出定格动画短片",diff:2,zh:1,hot:2,v:1,f:1,q:"非商用免费(CC BY-NC)",g:"https://github.com/lemomo-ai/lemo-animi"},
+{n:"Code Any Shape",c:"3D创作",m:["3D"],d:"约翰霍普金斯、UIUC、斯坦福等12月开源的4B视觉语言模型(Apache-2.0,164★):喂一张物体图片,一次前向就写出一个 GeoFunc 程序——零件是函数、关键尺寸是命名常量,Blender 跑这段程序把形状重建出来;改一个数字,齿轮齿数、展柜格数、支架间距就跟着变,形状始终可编辑。机械件、建筑、家居、车辆、有机形体共用一套语言,附 HF Space 在线 Demo、PyPI 上的 GeoFunc 1.0 与 CAS-600K 训练集。⚠️要会 Blender 和 Python 才算真用起来;单图还原优先保结构,细节会简化",u:"https://dyfcalid.github.io/code-any-shape/",r:3,re:"图转3D程序",why:"一张图出可改参数的3D程序",diff:3,zh:3,hot:2,f:1,q:"开源免费",g:"https://github.com/dyfcalid/code-any-shape"}];
 
 // ===== 已停服工具归档 =====
 const ARCHIVED=[
@@ -1132,7 +1136,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 473 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 477 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1608,6 +1612,10 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://flora.ai/ivy" target="_blank" rel="noopener">FLORA Ivy</a> — 在你自己的 PS/Figma 里干活，图层能接着改 <span class="nb-cat">工作流Agent</span></li>
       <li><a href="https://lobsterai.youdao.com/" target="_blank" rel="noopener">LobsterAI 有道龙虾</a> — 微信/QQ 远程派活，能直接改 Office 文件 <span class="nb-cat">工作流Agent</span></li>
       <li><a href="https://www.skyproduction.cn/" target="_blank" rel="noopener">天工配音台</a> — 一集短剧批量出 38 语版本，2 元/分钟 <span class="nb-cat">音频生成</span></li>
+      <li><a href="https://acemusic.ai" target="_blank" rel="noopener">ACE Music V1 Flash</a> — 8GB显卡在本地出整首歌 <span class="nb-cat">音频生成</span></li>
+      <li><a href="https://github.com/JamesDimachkie/make-the-film" target="_blank" rel="noopener">make-the-film</a> — 一句话出带同步音轨的短片 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://lemomo-ai.github.io/lemo-animi/" target="_blank" rel="noopener">lemo-animi</a> — 一句话出定格动画短片 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://dyfcalid.github.io/code-any-shape/" target="_blank" rel="noopener">Code Any Shape</a> — 一张图出可改参数的3D程序 <span class="nb-cat">3D创作</span></li>
     </ul>
   </section>
 </noscript>
@@ -1617,7 +1625,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 473,
+ "numberOfItems": 477,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4456,6 +4464,30 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 473,
    "name": "天工配音台",
    "url": "https://www.skyproduction.cn/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 474,
+   "name": "ACE Music V1 Flash",
+   "url": "https://acemusic.ai"
+  },
+  {
+   "@type": "ListItem",
+   "position": 475,
+   "name": "make-the-film",
+   "url": "https://github.com/JamesDimachkie/make-the-film"
+  },
+  {
+   "@type": "ListItem",
+   "position": 476,
+   "name": "lemo-animi",
+   "url": "https://lemomo-ai.github.io/lemo-animi/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 477,
+   "name": "Code Any Shape",
+   "url": "https://dyfcalid.github.io/code-any-shape/"
   }
  ]
 }
