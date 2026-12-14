@@ -895,7 +895,10 @@ const TOOLS=[
 {n:"lemo-animi",c:"视频生成",m:["视频"],d:"Lemomo(lemo-opuscar同门)的定格动画技能包(558★,CC BY-NC 4.0):跟Codex说一句「做一支40秒黏土定格,讲企鹅学摊煎饼」,它自己写故事和镜头表,用生图按八种材质(黏土、纸艺、铁皮玩具、羊毛毡、纸箱、木偶、钩针、拼布)画角色布景与动作表,抠图后在代码里一帧一帧推动,再拿真实乐器采样配乐加拟音,最后开审片台你写意见、它改到你说过。官方八支样片全带中文旁白与字幕,不用视频生成模型——生图负责「像」,代码负责「动」。Claude Code 配别的生图模型也能跑,需 macOS 或 Linux、ffmpeg、Python 3.11-3.13。⚠️非商用许可,商业项目要单独授权",u:"https://lemomo-ai.github.io/lemo-animi/",r:3,re:"8种定格材质",why:"一句话出定格动画短片",diff:2,zh:1,hot:2,v:1,f:1,q:"非商用免费(CC BY-NC)",g:"https://github.com/lemomo-ai/lemo-animi"},
 {n:"Code Any Shape",c:"3D创作",m:["3D"],d:"约翰霍普金斯、UIUC、斯坦福等12月开源的4B视觉语言模型(Apache-2.0,185★):喂一张物体图片,一次前向就写出一个 GeoFunc 程序——零件是函数、关键尺寸是命名常量,Blender 跑这段程序把形状重建出来;改一个数字,齿轮齿数、展柜格数、支架间距就跟着变,形状始终可编辑。机械件、建筑、家居、车辆、有机形体共用一套语言,附 HF Space 在线 Demo、PyPI 上的 GeoFunc 1.0 与 CAS-600K 训练集。⚠️要会 Blender 和 Python 才算真用起来;单图还原优先保结构,细节会简化",u:"https://dyfcalid.github.io/code-any-shape/",r:3,re:"图转3D程序",why:"一张图出可改参数的3D程序",diff:3,zh:3,hot:2,f:1,q:"开源免费",g:"https://github.com/dyfcalid/code-any-shape"},
   {n:"Hob",c:"工作流Agent",m:["办公","Agent"],d:"免费开源的本地 AI 助手，自带 Qwen/Gemma/GPT-OSS，给它一个文件夹就能读写文件、做表出图",u:"https://www.hob.chat",r:4,re:"本地免费",why:"MIT 开源，本地模型免账号，文件夹直接读写",f:1,q:"永久免费",g:"https://github.com/FrigadeHQ/hob",diff:1,zh:2,hot:2,v:1},
-  {n:"Audionaut",c:"音频处理",m:["音频"],d:"免费开源的多轨音频编辑器，剪播客、多轨录音都能干，装个 MCP 就能让 AI Agent 直接改工程",u:"https://audionaut.app",r:3,re:"开源剪辑",why:"GPLv3 开源，AI 可经 MCP 直接剪音轨",f:1,q:"开源免费",g:"https://github.com/kvoltmer/Audionaut",diff:2,zh:3,hot:1,v:1}
+  {n:"Audionaut",c:"音频处理",m:["音频"],d:"免费开源的多轨音频编辑器，剪播客、多轨录音都能干，装个 MCP 就能让 AI Agent 直接改工程",u:"https://audionaut.app",r:3,re:"开源剪辑",why:"GPLv3 开源，AI 可经 MCP 直接剪音轨",f:1,q:"开源免费",g:"https://github.com/kvoltmer/Audionaut",diff:2,zh:3,hot:1,v:1},
+  {n:"DataMagic",c:"视频生成",m:["视频"],d:"港科大（广州）开源的「表格转数据视频」系统（MIT，490★，IEEE VIS 2026 录用）：上传 CSV/Excel，写下想弄清的问题，系统自己挑发现、写旁白、套 139 张动态图表配方出片；配方卡带动画预览和可编辑源码，仓库自带 datamagic Skill，在 Claude Code/Codex/Cursor 里换成自己的数据就能改片，论文里 12 人实测平均出片从 39 分钟降到 8 分钟。适合季度汇报、社媒数据短片。⚠️旁白里的数值和文字仍要人眼核一遍，自纠错不是万能的",u:"https://datamagic.chat/",r:4,re:"论文+在线版",why:"139张图表配方，传表格直接出片",f:1,q:"开源免费",g:"https://github.com/HKUSTDial/DataMagic",diff:2,zh:1,hot:2},
+  {n:"OpenMotion",c:"视频编辑",m:["视频"],d:"OpenDesign 团队开源的 Agent 视频工作室（Apache-2.0，19.9K★），定位开源版 Claude Motion / 剪映：丢一段参考视频或社媒链接，Agent 拆镜头、重排转场、补齐缺的素材，按你的品牌素材和文案重做一遍，Studio 里调时间轴后从同一工程直接导出 MP4；支持 Claude Code/Codex/WorkBuddy 等 22 个 Agent，300+ 份 Motion.md 拍摄指南，中英日文档齐全。⚠️BYOK，生图生视频配音仍要自己接 GPT Image、Seedance、Suno 这类付费接口",u:"https://open-design.ai/motion/",r:4,re:"19.9K★，Apache",why:"参考视频一键重拍，导出可编辑工程",f:1,q:"开源免费(BYOK)",g:"https://github.com/nexu-io/openmotion",diff:3,zh:1,hot:2,v:1},
+  {n:"Karpo-Browser",c:"工作流Agent",m:["Agent"],d:"11 月开源的浏览器 Agent 框架（Apache-2.0，329★）：把网页操作拆成快慢两个脑子——27B 决策模型只负责在页面候选里选点哪、填什么，全程零输出 token，你的 Claude Code/Codex 只做规划和验收。官方实测准确率与旗舰模型同档，任务用时约一半、成本约 8%（单任务六毛钱），密码卡号按字段名直填、不进模型上下文。npm 可装，能当 MCP 服务或 Claude Code 插件接，决策模型可换 OpenRouter 或自托管。⚠️项目还新、星标少，需要 Node 22.18+",u:"https://karpo.ai/",r:3,re:"新项目星少",why:"决策模型点页面，成本约旗舰8%",f:1,q:"开源免费(BYOK)",g:"https://github.com/machinepulse-ai/karpo-browser",diff:3,zh:3,hot:1,v:1}
 ];
 
 // ===== 已停服工具归档 =====
@@ -1139,7 +1142,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 479 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 482 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1621,6 +1624,9 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://dyfcalid.github.io/code-any-shape/" target="_blank" rel="noopener">Code Any Shape</a> — 一张图出可改参数的3D程序 <span class="nb-cat">3D创作</span></li>
       <li><a href="https://www.hob.chat" target="_blank" rel="noopener">Hob</a> — MIT 开源，本地模型免账号，文件夹直接读写 <span class="nb-cat">工作流Agent</span></li>
       <li><a href="https://audionaut.app" target="_blank" rel="noopener">Audionaut</a> — GPLv3 开源，AI 可经 MCP 直接剪音轨 <span class="nb-cat">音频处理</span></li>
+      <li><a href="https://datamagic.chat/" target="_blank" rel="noopener">DataMagic</a> — 139张图表配方，传表格直接出片 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://open-design.ai/motion/" target="_blank" rel="noopener">OpenMotion</a> — 参考视频一键重拍，导出可编辑工程 <span class="nb-cat">视频编辑</span></li>
+      <li><a href="https://karpo.ai/" target="_blank" rel="noopener">Karpo-Browser</a> — 决策模型点页面，成本约旗舰8% <span class="nb-cat">工作流Agent</span></li>
     </ul>
   </section>
 </noscript>
@@ -1630,7 +1636,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 479,
+ "numberOfItems": 482,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4505,6 +4511,24 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 479,
    "name": "Audionaut",
    "url": "https://audionaut.app"
+  },
+  {
+   "@type": "ListItem",
+   "position": 480,
+   "name": "DataMagic",
+   "url": "https://datamagic.chat/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 481,
+   "name": "OpenMotion",
+   "url": "https://open-design.ai/motion/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 482,
+   "name": "Karpo-Browser",
+   "url": "https://karpo.ai/"
   }
  ]
 }
