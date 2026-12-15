@@ -955,7 +955,12 @@ const TOOLS=[
   {n:"Audionaut",c:"音频处理",m:["音频"],d:"免费开源的多轨音频编辑器，剪播客、多轨录音都能干，装个 MCP 就能让 AI Agent 直接改工程",u:"https://audionaut.app",r:3,re:"开源剪辑",why:"GPLv3 开源，AI 可经 MCP 直接剪音轨",f:1,q:"开源免费",g:"https://github.com/kvoltmer/Audionaut",diff:2,zh:3,hot:1,v:1},
   {n:"DataMagic",c:"视频生成",m:["视频"],d:"港科大（广州）开源的「表格转数据视频」系统（MIT，490★，IEEE VIS 2026 录用）：上传 CSV/Excel，写下想弄清的问题，系统自己挑发现、写旁白、套 139 张动态图表配方出片；配方卡带动画预览和可编辑源码，仓库自带 datamagic Skill，在 Claude Code/Codex/Cursor 里换成自己的数据就能改片，论文里 12 人实测平均出片从 39 分钟降到 8 分钟。适合季度汇报、社媒数据短片。⚠️旁白里的数值和文字仍要人眼核一遍，自纠错不是万能的",u:"https://datamagic.chat/",r:4,re:"论文+在线版",why:"139张图表配方，传表格直接出片",f:1,q:"开源免费",g:"https://github.com/HKUSTDial/DataMagic",diff:2,zh:1,hot:2},
   {n:"OpenMotion",c:"视频编辑",m:["视频"],d:"OpenDesign 团队开源的 Agent 视频工作室（Apache-2.0，19.9K★），定位开源版 Claude Motion / 剪映：丢一段参考视频或社媒链接，Agent 拆镜头、重排转场、补齐缺的素材，按你的品牌素材和文案重做一遍，Studio 里调时间轴后从同一工程直接导出 MP4；支持 Claude Code/Codex/WorkBuddy 等 22 个 Agent，300+ 份 Motion.md 拍摄指南，中英日文档齐全。⚠️BYOK，生图生视频配音仍要自己接 GPT Image、Seedance、Suno 这类付费接口",u:"https://open-design.ai/motion/",r:4,re:"19.9K★，Apache",why:"参考视频一键重拍，导出可编辑工程",f:1,q:"开源免费(BYOK)",g:"https://github.com/nexu-io/openmotion",diff:3,zh:1,hot:2,v:1},
-  {n:"Karpo-Browser",c:"工作流Agent",m:["Agent"],d:"11 月开源的浏览器 Agent 框架（Apache-2.0，329★）：把网页操作拆成快慢两个脑子——27B 决策模型只负责在页面候选里选点哪、填什么，全程零输出 token，你的 Claude Code/Codex 只做规划和验收。官方实测准确率与旗舰模型同档，任务用时约一半、成本约 8%（单任务六毛钱），密码卡号按字段名直填、不进模型上下文。npm 可装，能当 MCP 服务或 Claude Code 插件接，决策模型可换 OpenRouter 或自托管。⚠️项目还新、星标少，需要 Node 22.18+",u:"https://karpo.ai/",r:3,re:"新项目星少",why:"决策模型点页面，成本约旗舰8%",f:1,q:"开源免费(BYOK)",g:"https://github.com/machinepulse-ai/karpo-browser",diff:3,zh:3,hot:1,v:1}
+  {n:"Karpo-Browser",c:"工作流Agent",m:["Agent"],d:"11 月开源的浏览器 Agent 框架（Apache-2.0，329★）：把网页操作拆成快慢两个脑子——27B 决策模型只负责在页面候选里选点哪、填什么，全程零输出 token，你的 Claude Code/Codex 只做规划和验收。官方实测准确率与旗舰模型同档，任务用时约一半、成本约 8%（单任务六毛钱），密码卡号按字段名直填、不进模型上下文。npm 可装，能当 MCP 服务或 Claude Code 插件接，决策模型可换 OpenRouter 或自托管。⚠️项目还新、星标少，需要 Node 22.18+",u:"https://karpo.ai/",r:3,re:"新项目星少",why:"决策模型点页面，成本约旗舰8%",f:1,q:"开源免费(BYOK)",g:"https://github.com/machinepulse-ai/karpo-browser",diff:3,zh:3,hot:1,v:1},
+  {n:"Explainer Video",why:"132套油管风格，代码直出1080p",c:"视频生成",m:["视频"],d:"MIT 开源的解释视频技能包（1426★）：132 套纯代码的 Three.js/WebGL/Canvas 模板，复刻 Vox、Kurzgesagt、Fern、3Blue1Brown 等 100+ 油管频道的视觉风格，另有 32 套 SaaS 3D 发布片、CLI 演示和竖屏 Shorts 模板。给 Claude Code、Codex、Cursor 或 Google Antigravity 一句话风格需求，本地无头 Chromium 渲染 1080p MP4，配音走免费的 edge-tts，字幕与音效自动合轨，不花图像/视频 API 钱；16:9 与 9:16 都带自动文字碰撞检查。⚠️需装 Node 与 FFmpeg，成片观感取决于所选风格模板",u:"https://doorlessai.github.io/explainer-video/",r:4,re:"MIT·1.4K★",f:1,q:"开源免费",g:"https://github.com/doorlessai/explainer-video",diff:2,zh:2,hot:2,v:1},
+  {n:"Popost",why:"贴个爆款链接，Agent拆结构重拍",c:"视频编辑",m:["视频","Agent"],d:"开源（Apache-2.0 + 附加条款，861★）的「爆款复刻」技能：粘贴 TikTok、抖音、小红书、YouTube、Instagram 等 10+ 平台链接，Agent 拆开钩子、镜头和风格，套 200+ 模板重做成可编辑的视频或图文轮播，再按你的产品和文案换掉主体。npm install -g popost 后会自动接入本机的 Codex、Claude Code、WorkBuddy、Cursor 等 20+ Agent，生图生视频配音走宿主模型或自配 key。⚠️只是拆结构重做，不等于拿到原素材授权，商用前看清原帖",u:"https://popost.ai/en",r:4,re:"开源·复刻爆款",f:1,q:"开源免费(BYOK)",g:"https://github.com/PopostAI/popost",diff:2,zh:1,hot:2,v:1},
+  {n:"RePixel",why:"本地放大，截图小字也有专门模型",c:"设计工具",m:["图像"],d:"开源（MIT/Apache-2.0，1191★）的本地图像放大修复桌面工具，Rust 写的，Windows/macOS/Linux 都有安装包：6 个模型分管照片、网页压缩图、动漫、线稿、截图文字和生成式细节，其中 Text 模型专治截图与扫描件里的模糊小字，Fine detail 会补出原图没有的毛发与纹理。支持批量队列、裁剪旋转、前后对比和命令行批处理，全程不上传图片、不要账号、不改原图。⚠️模型首次使用要逐个下载（Fine detail 有 8.1GB）",u:"https://github.com/juansebsol/re-pixel",r:3,re:"Rust本地·6模型",f:1,q:"开源免费",g:"https://github.com/juansebsol/re-pixel",diff:1,zh:2,hot:2,v:1},
+  {n:"Walzer",why:"几行JS写歌，350KB引擎随网页跑",c:"音频生成",m:["音频"],d:"MIT 开源的「音频界的 three.js」（804★，12 月 7 日建仓）：在浏览器编辑器里用几行 JavaScript 写一首歌——采样乐器、滤波器、混响、sidechain 都有，改一行马上听；成曲是一个几百字的文本文件，用约 350KB 的 Rust/WASM 引擎在任意网页或 App 里实时渲染，不必打包大音频文件。设计就是 AI-first，Agent 可以直接写歌，也能先用 ABC 记谱法写谱再出声。⚠️早期项目，语法和 API 还会变",u:"https://dominikscholz.github.io/walzer/",r:3,re:"MIT·早期项目",f:1,q:"开源免费",g:"https://github.com/DominikScholz/walzer",diff:2,zh:3,hot:1,v:1},
+  {n:"banana3-25d-parallax",why:"一张图拆层，60fps视差推拉镜头",c:"视频生成",m:["视频"],d:"MIT 开源的 2.5D 视差技能（1266★）：把一张定稿插画/海报交给 Agent（Google Antigravity 或支持 Skills 的工具），用 Nano Banana 3 拆成 3~6 层原生透明 PNG，ECC 亚像素对齐后把主体像素无损回贴，再按 6 种运镜（希区柯克变焦、航拍滚转、缓推、缓拉、横摇…）渲成 60fps 1080p 竖屏视差短视频；自带 SSIM/PSNR 质检报告和差异热力图，主体区保真度实测 SSIM 0.97。适合给封面图、插画、概念图加缓慢推拉，做定场镜头或动态壁纸。⚠️拆层要消耗 Nano Banana 3 额度，不适合人物开口说话或大幅转身",u:"https://github.com/maobao-ai/banana3-25d-parallax",r:3,re:"MIT·量化质检",f:1,q:"开源免费(需Nano Banana 3额度)",g:"https://github.com/maobao-ai/banana3-25d-parallax",diff:3,zh:1,hot:2,v:1}
 ];
 
 // ===== 已停服工具归档 =====
@@ -1199,7 +1204,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 482 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 487 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1684,6 +1689,11 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://datamagic.chat/" target="_blank" rel="noopener">DataMagic</a> — 139张图表配方，传表格直接出片 <span class="nb-cat">视频生成</span></li>
       <li><a href="https://open-design.ai/motion/" target="_blank" rel="noopener">OpenMotion</a> — 参考视频一键重拍，导出可编辑工程 <span class="nb-cat">视频编辑</span></li>
       <li><a href="https://karpo.ai/" target="_blank" rel="noopener">Karpo-Browser</a> — 决策模型点页面，成本约旗舰8% <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://doorlessai.github.io/explainer-video/" target="_blank" rel="noopener">Explainer Video</a> — 132套油管风格，代码直出1080p <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://popost.ai/en" target="_blank" rel="noopener">Popost</a> — 贴个爆款链接，Agent拆结构重拍 <span class="nb-cat">视频编辑</span></li>
+      <li><a href="https://github.com/juansebsol/re-pixel" target="_blank" rel="noopener">RePixel</a> — 本地放大，截图小字也有专门模型 <span class="nb-cat">设计工具</span></li>
+      <li><a href="https://dominikscholz.github.io/walzer/" target="_blank" rel="noopener">Walzer</a> — 几行JS写歌，350KB引擎随网页跑 <span class="nb-cat">音频生成</span></li>
+      <li><a href="https://github.com/maobao-ai/banana3-25d-parallax" target="_blank" rel="noopener">banana3-25d-parallax</a> — 一张图拆层，60fps视差推拉镜头 <span class="nb-cat">视频生成</span></li>
     </ul>
   </section>
 </noscript>
@@ -1693,7 +1703,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 482,
+ "numberOfItems": 487,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4586,6 +4596,36 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 482,
    "name": "Karpo-Browser",
    "url": "https://karpo.ai/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 483,
+   "name": "Explainer Video",
+   "url": "https://doorlessai.github.io/explainer-video/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 484,
+   "name": "Popost",
+   "url": "https://popost.ai/en"
+  },
+  {
+   "@type": "ListItem",
+   "position": 485,
+   "name": "RePixel",
+   "url": "https://github.com/juansebsol/re-pixel"
+  },
+  {
+   "@type": "ListItem",
+   "position": 486,
+   "name": "Walzer",
+   "url": "https://dominikscholz.github.io/walzer/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 487,
+   "name": "banana3-25d-parallax",
+   "url": "https://github.com/maobao-ai/banana3-25d-parallax"
   }
  ]
 }
