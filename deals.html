@@ -292,7 +292,13 @@ const DEALS=[
    src:"官方首页「星辰大模型体验月」板块原文 + 天翼云上海分公司 12 月公告",checked:"2026-12-14"},
 {n:"Qwen Code OAuth 编程免费额度",cat:"长期免费",what:"阿里通义的命令行编程助手 Qwen Code，用千问账号 OAuth 登录就能每天 2000 次免费调用，走的是独立于百炼 API Key 的另一套免费额度（不占每模型 100 万 Token 那份）",
    how:"终端装 CLI：npm i -g @qwen-code/qwen-code（当前 0.30.0）→ 运行 qwen → 首次启动选 Qwen OAuth 登录千问/阿里云账号，不用 API Key、不用绑卡 → 进项目目录直接让它读代码、改文件、跑命令",until:"每天刷新（每天 2000 次调用；官方未公布结束日期，以官方文档/控制台为准）",url:"https://help.aliyun.com/zh/model-studio/new-free-quota",
-   src:"阿里云官方帮助文档「新人免费额度」FAQ 原文：OAuth 认证提供独立的免费额度（每天 2000 次调用），与百炼控制台 API Key 的 Token 额度体系相互独立（2026-12-15 实读）",checked:"2026-12-15"}
+   src:"阿里云官方帮助文档「新人免费额度」FAQ 原文：OAuth 认证提供独立的免费额度（每天 2000 次调用），与百炼控制台 API Key 的 Token 额度体系相互独立（2026-12-15 实读）",checked:"2026-12-15"},
+  {n:"NVIDIA NIM 免费 API",cat:"API额度",what:"不用绑卡就能免费调开放权重模型（GLM-5.3、GLM-5.3-Flash、DeepSeek 等），官方限额约 40 次/分钟、10,000 次/天",
+   how:"注册 build.nvidia.com 的 NVIDIA 开发者账号 → 进模型页点 Get API Key 生成 nvapi- 开头的 Key → OpenAI 兼容，base_url 填 https://integrate.api.nvidia.com/v1，model 填页面上的模型 ID；条款写明限开发测试评估、提示词可能被收集用于改进服务，别发敏感内容",until:"长期（官方页面现写 10,000 requests per day，未公布截止）",url:"https://build.nvidia.com/",
+   src:"build.nvidia.com 官网 2026-12-17 实读：Free inference with leading models；限速 Up to 40 rpm / 10,000 requests per day",checked:"2026-12-17"},
+  {n:"Sakana Code 上线 $10 启动额度",cat:"API额度",what:"从 Sakana Code 登录其 API 平台即送 $10 启动额度，新老账号都可、每账号一次，前 5000 个账号送满为止；额度自发放起 1 个月有效",
+   how:"打开 sakana.ai/code 下载客户端（只有 macOS/Linux，Windows 暂不支持；CLI 支持 Linux）→ 用 Sakana 账号登录 API 平台 console.sakana.ai 自动发放，不用绑卡",until:"2027-01-31 23:59（日本时间；满 5000 个账号提前结束；额度发放后 1 个月有效）",url:"https://sakana.ai/code/",
+   src:"Sakana 官网 Sakana Code 页面 2026-12-17 实读：$10 in credits, once per account；5,000 accounts；2027年1月31日 23:59（日本时间）；credits valid for one month；macOS/Linux only",checked:"2026-12-17"}
 
 ];
 
