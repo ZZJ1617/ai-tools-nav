@@ -960,7 +960,12 @@ const TOOLS=[
   {n:"Popost",why:"贴个爆款链接，Agent拆结构重拍",c:"视频编辑",m:["视频","Agent"],d:"开源（Apache-2.0 + 附加条款，861★）的「爆款复刻」技能：粘贴 TikTok、抖音、小红书、YouTube、Instagram 等 10+ 平台链接，Agent 拆开钩子、镜头和风格，套 200+ 模板重做成可编辑的视频或图文轮播，再按你的产品和文案换掉主体。npm install -g popost 后会自动接入本机的 Codex、Claude Code、WorkBuddy、Cursor 等 20+ Agent，生图生视频配音走宿主模型或自配 key。⚠️只是拆结构重做，不等于拿到原素材授权，商用前看清原帖",u:"https://popost.ai/en",r:4,re:"开源·复刻爆款",f:1,q:"开源免费(BYOK)",g:"https://github.com/PopostAI/popost",diff:2,zh:1,hot:2,v:1},
   {n:"RePixel",why:"本地放大，截图小字也有专门模型",c:"设计工具",m:["图像"],d:"开源（MIT/Apache-2.0，1191★）的本地图像放大修复桌面工具，Rust 写的，Windows/macOS/Linux 都有安装包：6 个模型分管照片、网页压缩图、动漫、线稿、截图文字和生成式细节，其中 Text 模型专治截图与扫描件里的模糊小字，Fine detail 会补出原图没有的毛发与纹理。支持批量队列、裁剪旋转、前后对比和命令行批处理，全程不上传图片、不要账号、不改原图。⚠️模型首次使用要逐个下载（Fine detail 有 8.1GB）",u:"https://github.com/juansebsol/re-pixel",r:3,re:"Rust本地·6模型",f:1,q:"开源免费",g:"https://github.com/juansebsol/re-pixel",diff:1,zh:2,hot:2,v:1},
   {n:"Walzer",why:"几行JS写歌，350KB引擎随网页跑",c:"音频生成",m:["音频"],d:"MIT 开源的「音频界的 three.js」（804★，12 月 7 日建仓）：在浏览器编辑器里用几行 JavaScript 写一首歌——采样乐器、滤波器、混响、sidechain 都有，改一行马上听；成曲是一个几百字的文本文件，用约 350KB 的 Rust/WASM 引擎在任意网页或 App 里实时渲染，不必打包大音频文件。设计就是 AI-first，Agent 可以直接写歌，也能先用 ABC 记谱法写谱再出声。⚠️早期项目，语法和 API 还会变",u:"https://dominikscholz.github.io/walzer/",r:3,re:"MIT·早期项目",f:1,q:"开源免费",g:"https://github.com/DominikScholz/walzer",diff:2,zh:3,hot:1,v:1},
-  {n:"banana3-25d-parallax",why:"一张图拆层，60fps视差推拉镜头",c:"视频生成",m:["视频"],d:"MIT 开源的 2.5D 视差技能（1266★）：把一张定稿插画/海报交给 Agent（Google Antigravity 或支持 Skills 的工具），用 Nano Banana 3 拆成 3~6 层原生透明 PNG，ECC 亚像素对齐后把主体像素无损回贴，再按 6 种运镜（希区柯克变焦、航拍滚转、缓推、缓拉、横摇…）渲成 60fps 1080p 竖屏视差短视频；自带 SSIM/PSNR 质检报告和差异热力图，主体区保真度实测 SSIM 0.97。适合给封面图、插画、概念图加缓慢推拉，做定场镜头或动态壁纸。⚠️拆层要消耗 Nano Banana 3 额度，不适合人物开口说话或大幅转身",u:"https://github.com/maobao-ai/banana3-25d-parallax",r:3,re:"MIT·量化质检",f:1,q:"开源免费(需Nano Banana 3额度)",g:"https://github.com/maobao-ai/banana3-25d-parallax",diff:3,zh:1,hot:2,v:1}
+  {n:"banana3-25d-parallax",why:"一张图拆层，60fps视差推拉镜头",c:"视频生成",m:["视频"],d:"MIT 开源的 2.5D 视差技能（1266★）：把一张定稿插画/海报交给 Agent（Google Antigravity 或支持 Skills 的工具），用 Nano Banana 3 拆成 3~6 层原生透明 PNG，ECC 亚像素对齐后把主体像素无损回贴，再按 6 种运镜（希区柯克变焦、航拍滚转、缓推、缓拉、横摇…）渲成 60fps 1080p 竖屏视差短视频；自带 SSIM/PSNR 质检报告和差异热力图，主体区保真度实测 SSIM 0.97。适合给封面图、插画、概念图加缓慢推拉，做定场镜头或动态壁纸。⚠️拆层要消耗 Nano Banana 3 额度，不适合人物开口说话或大幅转身",u:"https://github.com/maobao-ai/banana3-25d-parallax",r:3,re:"MIT·量化质检",f:1,q:"开源免费(需Nano Banana 3额度)",g:"https://github.com/maobao-ai/banana3-25d-parallax",diff:3,zh:1,hot:2,v:1},
+  {n:"Modly",why:"照片或一句话在本机出3D模型，全程离线",c:"3D创作",m:["3D"],d:"MIT 开源的本地图生 3D 桌面应用(9k★，最新 v0.5.2，Windows/Linux/Apple Silicon 安装包)：丢一张图或一句提示词，用 Hunyuan3D 2、TripoSG、TRELLIS.2 等开源模型在自己的显卡上出带贴图的网格，全部离线、不上传图片、不限次数；模型做成扩展按需装换，可导出 GLB/OBJ/STL/PLY 直接进 Blender、Unity、Unreal；AMD 走 ROCm、苹果芯片也能跑。⚠️主要面向 NVIDIA 显卡，首次要下载模型文件，界面英文",u:"https://modly3d.app",r:4,re:"MIT·本地生3D",f:1,q:"开源免费",g:"https://github.com/lightningpixel/modly",diff:2,zh:3,hot:2,v:1},
+  {n:"VoiceBag",why:"安卓手机离线跑TTS，5秒音频克隆音色",c:"音频生成",m:["音频"],d:"AGPL-3.0 开源的 Android 本地语音工作站(1k★，2026-11 建仓、12 月仍在更)：把 GPT-SoVITS、Qwen3-TTS、CosyVoice3、Ming-TTS、VoxCPM、OmniVoice 等开源模型以插件形式装进手机，给约 5 秒参考录音加原文就能克隆音色，支持情感与方言指令、流式播放；内置本地 HTTP 接口，可给听书软件或电脑经 ADB 调用，生成后还能直接发原生 QQ 语音条。后端可选 ONNX Runtime/ggml/MNN，WebGPU/Vulkan/OpenCL 与骁龙 NPU 都能加速。⚠️需 Android 11+ 且 arm64，骁龙适配最好，模型包要在应用内下载",u:"https://github.com/Renakoni/VoiceBag",r:3,re:"AGPL·安卓离线",f:1,q:"开源免费",g:"https://github.com/Renakoni/VoiceBag",diff:2,zh:1,hot:2},
+  {n:"RedInk 红墨",why:"一句话出一整套小红书文案配图",c:"AI写作",m:["写作","图像"],d:"开源(CC BY-NC-SA 4.0，5.8k★)的小红书图文生成器，Docker 一行命令自部署：输入一个主题，先出大纲，再逐页生成封面与正文配图，默认最多 15 页并发出图，文案与配图风格统一、图上文字基本准确，可单页重生成，最后打包下载。官方在线版 redink.top 需邀请码；自部署不内置 Key，要自备文案模型(如 Gemini)与生图模型(如 Nano Banana Pro)的 API。⚠️许可证限非商用",u:"https://redink.top",r:3,re:"自部署·小红书图文",f:1,q:"开源自部署(非商用许可)",g:"https://github.com/HisMax/RedInk",diff:2,zh:1,hot:2,v:1},
+  {n:"Ref-to-PPTX",why:"照一张参考图的版式，导出能改的PPTX",c:"办公效率",m:["办公"],d:"MIT 开源的演示文稿 Agent 技能(914★，2026-11 底建仓)：把一张视觉参考图加内容材料丢给 Codex 等支持 Skills 的助手，先拆解参考的版式、配色与字体做 HTML 预览，确认后再导出并逐页核对可编辑的 PPTX，文字、图表都是原生对象。需要 Python 3.12+ 与 Node 20+，配合 PPT Master 技能(6.9.0+)一起用，本机要能启动 Chrome/Edge 出预览。⚠️安装脚本联网补依赖，推荐在 Codex 里用",u:"https://github.com/forguse/ref-to-pptx-skill",r:3,re:"MIT·参考图复刻",f:1,q:"开源免费",g:"https://github.com/forguse/ref-to-pptx-skill",diff:2,zh:1,hot:1},
+  {n:"Forge Neo Remi",why:"Forge换React界面，批量生图有任务队列",c:"图像生成",m:["图像"],d:"AGPL-3.0 开源的本地生图 WebUI(4k★，12 月周增近千星，Forge Neo 的下游分支)：在自己电脑上装好 Python 3.13 与显卡环境后本地跑，界面从 Gradio 换成 React，加了持久化任务队列，挂一批提示词就能去干别的；兼容当前主流 DiT 模型与 SD 系模型，适合想摆脱 Gradio 卡顿又要自己出图的工作流。⚠️需要 Python+显卡环境，模型权重自行下载，不适合纯新手",u:"https://github.com/beautifulrem/forge-neo-remi",r:3,re:"AGPL·本地生图台",f:1,q:"开源免费",g:"https://github.com/beautifulrem/forge-neo-remi",diff:3,zh:2,hot:2}
 ];
 
 // ===== 已停服工具归档 =====
@@ -1204,7 +1209,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 487 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 492 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1694,6 +1699,11 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://github.com/juansebsol/re-pixel" target="_blank" rel="noopener">RePixel</a> — 本地放大，截图小字也有专门模型 <span class="nb-cat">设计工具</span></li>
       <li><a href="https://dominikscholz.github.io/walzer/" target="_blank" rel="noopener">Walzer</a> — 几行JS写歌，350KB引擎随网页跑 <span class="nb-cat">音频生成</span></li>
       <li><a href="https://github.com/maobao-ai/banana3-25d-parallax" target="_blank" rel="noopener">banana3-25d-parallax</a> — 一张图拆层，60fps视差推拉镜头 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://modly3d.app" target="_blank" rel="noopener">Modly</a> — 照片或一句话在本机出3D模型，全程离线 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://github.com/Renakoni/VoiceBag" target="_blank" rel="noopener">VoiceBag</a> — 安卓手机离线跑TTS，5秒音频克隆音色 <span class="nb-cat">音频生成</span></li>
+      <li><a href="https://redink.top" target="_blank" rel="noopener">RedInk 红墨</a> — 一句话出一整套小红书文案配图 <span class="nb-cat">AI写作</span></li>
+      <li><a href="https://github.com/forguse/ref-to-pptx-skill" target="_blank" rel="noopener">Ref-to-PPTX</a> — 照一张参考图的版式，导出能改的PPTX <span class="nb-cat">办公效率</span></li>
+      <li><a href="https://github.com/beautifulrem/forge-neo-remi" target="_blank" rel="noopener">Forge Neo Remi</a> — Forge换React界面，批量生图有任务队列 <span class="nb-cat">图像生成</span></li>
     </ul>
   </section>
 </noscript>
@@ -1703,7 +1713,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 487,
+ "numberOfItems": 492,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4626,6 +4636,36 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 487,
    "name": "banana3-25d-parallax",
    "url": "https://github.com/maobao-ai/banana3-25d-parallax"
+  },
+  {
+   "@type": "ListItem",
+   "position": 488,
+   "name": "Modly",
+   "url": "https://modly3d.app"
+  },
+  {
+   "@type": "ListItem",
+   "position": 489,
+   "name": "VoiceBag",
+   "url": "https://github.com/Renakoni/VoiceBag"
+  },
+  {
+   "@type": "ListItem",
+   "position": 490,
+   "name": "RedInk 红墨",
+   "url": "https://redink.top"
+  },
+  {
+   "@type": "ListItem",
+   "position": 491,
+   "name": "Ref-to-PPTX",
+   "url": "https://github.com/forguse/ref-to-pptx-skill"
+  },
+  {
+   "@type": "ListItem",
+   "position": 492,
+   "name": "Forge Neo Remi",
+   "url": "https://github.com/beautifulrem/forge-neo-remi"
   }
  ]
 }
