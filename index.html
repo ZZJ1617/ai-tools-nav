@@ -965,7 +965,12 @@ const TOOLS=[
   {n:"VoiceBag",why:"安卓手机离线跑TTS，5秒音频克隆音色",c:"音频生成",m:["音频"],d:"AGPL-3.0 开源的 Android 本地语音工作站(1k★，2026-11 建仓、12 月仍在更)：把 GPT-SoVITS、Qwen3-TTS、CosyVoice3、Ming-TTS、VoxCPM、OmniVoice 等开源模型以插件形式装进手机，给约 5 秒参考录音加原文就能克隆音色，支持情感与方言指令、流式播放；内置本地 HTTP 接口，可给听书软件或电脑经 ADB 调用，生成后还能直接发原生 QQ 语音条。后端可选 ONNX Runtime/ggml/MNN，WebGPU/Vulkan/OpenCL 与骁龙 NPU 都能加速。⚠️需 Android 11+ 且 arm64，骁龙适配最好，模型包要在应用内下载",u:"https://github.com/Renakoni/VoiceBag",r:3,re:"AGPL·安卓离线",f:1,q:"开源免费",g:"https://github.com/Renakoni/VoiceBag",diff:2,zh:1,hot:2},
   {n:"RedInk 红墨",why:"一句话出一整套小红书文案配图",c:"AI写作",m:["写作","图像"],d:"开源(CC BY-NC-SA 4.0，5.8k★)的小红书图文生成器，Docker 一行命令自部署：输入一个主题，先出大纲，再逐页生成封面与正文配图，默认最多 15 页并发出图，文案与配图风格统一、图上文字基本准确，可单页重生成，最后打包下载。官方在线版 redink.top 需邀请码；自部署不内置 Key，要自备文案模型(如 Gemini)与生图模型(如 Nano Banana Pro)的 API。⚠️许可证限非商用",u:"https://redink.top",r:3,re:"自部署·小红书图文",f:1,q:"开源自部署(非商用许可)",g:"https://github.com/HisMax/RedInk",diff:2,zh:1,hot:2,v:1},
   {n:"Ref-to-PPTX",why:"照一张参考图的版式，导出能改的PPTX",c:"办公效率",m:["办公"],d:"MIT 开源的演示文稿 Agent 技能(914★，2026-11 底建仓)：把一张视觉参考图加内容材料丢给 Codex 等支持 Skills 的助手，先拆解参考的版式、配色与字体做 HTML 预览，确认后再导出并逐页核对可编辑的 PPTX，文字、图表都是原生对象。需要 Python 3.12+ 与 Node 20+，配合 PPT Master 技能(6.9.0+)一起用，本机要能启动 Chrome/Edge 出预览。⚠️安装脚本联网补依赖，推荐在 Codex 里用",u:"https://github.com/forguse/ref-to-pptx-skill",r:3,re:"MIT·参考图复刻",f:1,q:"开源免费",g:"https://github.com/forguse/ref-to-pptx-skill",diff:2,zh:1,hot:1},
-  {n:"Forge Neo Remi",why:"Forge换React界面，批量生图有任务队列",c:"图像生成",m:["图像"],d:"AGPL-3.0 开源的本地生图 WebUI(4k★，12 月周增近千星，Forge Neo 的下游分支)：在自己电脑上装好 Python 3.13 与显卡环境后本地跑，界面从 Gradio 换成 React，加了持久化任务队列，挂一批提示词就能去干别的；兼容当前主流 DiT 模型与 SD 系模型，适合想摆脱 Gradio 卡顿又要自己出图的工作流。⚠️需要 Python+显卡环境，模型权重自行下载，不适合纯新手",u:"https://github.com/beautifulrem/forge-neo-remi",r:3,re:"AGPL·本地生图台",f:1,q:"开源免费",g:"https://github.com/beautifulrem/forge-neo-remi",diff:3,zh:2,hot:2}
+  {n:"Forge Neo Remi",why:"Forge换React界面，批量生图有任务队列",c:"图像生成",m:["图像"],d:"AGPL-3.0 开源的本地生图 WebUI(4k★，12 月周增近千星，Forge Neo 的下游分支)：在自己电脑上装好 Python 3.13 与显卡环境后本地跑，界面从 Gradio 换成 React，加了持久化任务队列，挂一批提示词就能去干别的；兼容当前主流 DiT 模型与 SD 系模型，适合想摆脱 Gradio 卡顿又要自己出图的工作流。⚠️需要 Python+显卡环境，模型权重自行下载，不适合纯新手",u:"https://github.com/beautifulrem/forge-neo-remi",r:3,re:"AGPL·本地生图台",f:1,q:"开源免费",g:"https://github.com/beautifulrem/forge-neo-remi",diff:3,zh:2,hot:2},
+  {n:"Freefall",why:"MIT开源，语音控屏，任选模型全本地",c:"工作流Agent",m:["Agent"],d:"28.9k★ 的 OpenAI Skydive 开源平替(MIT，12 月 15 日建仓)：对着 Mac 说一句话，它边听边看屏幕，话没说完就开始点击、输入、滚屏；默认在后台通过辅助功能操作，不抢你的鼠标，四种模式(预演/后台/接管/讲解)按风险放权，发消息、删文件、付款前弹 30 秒确认、双击 Esc 急停。模型不锁：OpenAI、Anthropic、Gemini、OpenRouter、DeepSeek 或 Ollama/LM Studio 本地模型都能接，没有 API Key 也能先用离线 Demo 走通流程；自带 MCP 服务器，可给 Claude Code / Codex 当手和眼。⚠️ 主力是 macOS 14+ Apple 芯片，Windows/Linux 为预览版且安装包未签名",u:"https://freefall.run",r:4,re:"MIT·语音控屏",f:1,q:"开源免费(模型自带Key或本地)",g:"https://github.com/walidboulanouar/freefall",diff:2,zh:3,hot:3},
+  {n:"zword",why:"Apache开源，给Agent用的反编译引擎",c:"工作流Agent",m:["Agent"],d:"Apache-2.0 开源的逆向工程引擎(3.3k★，12 月 7 日建仓)：把可执行文件、动态库、固件或 App 包交给 Agent，一次调用就返回函数、调用者、带类型的 C 伪代码和原始字节证据，12,000 个函数的二进制不到 7 秒反编译完。随附终端命令 zword 和可多 Agent 共享的 zword-mcp 服务，Linux/macOS/Windows 都能跑，另有桌面预览。⚠️ 逆向分析受法律约束，伪代码仍需人工核验",u:"https://zword.to",r:3,re:"Apache·Agent逆向",f:1,q:"开源免费",g:"https://github.com/sai2fast/zword",diff:3,zh:3,hot:2},
+  {n:"mcpfs",why:"OpenAI开源，把MCP服务器挂成文件系统",c:"工作流Agent",m:["Agent"],d:"OpenAI 官方开源的实验项目(Apache-2.0，4k★，12 月 1 日建仓)：把一个或多个 MCP 服务器挂载成只读文件系统(Linux 走 FUSE 本地挂载，或经 virtio-fs 给虚拟机)，用 cat、ls、编辑器就能翻 MCP 的 resource 和 skill 文件，每个工具变成一个带参数的可执行脚本。⚠️ README 写明是开发者演示、非生产就绪，只对信任的 MCP 服务器使用",u:"https://github.com/openai/mcpfs",r:3,re:"OpenAI·MCP实验",f:1,q:"开源免费",g:"https://github.com/openai/mcpfs",diff:3,zh:3,hot:2},
+  {n:"Clueso AI",why:"聊天就能改视频，免费版月导出10分钟",c:"视频编辑",m:["视频"],d:"给产品讲解、演示与培训视频用的 AI 编辑器：输入一句需求，或丢进文档、幻灯片、录屏，先自动成片；之后在时间线上选中任一画面直接跟 AI 说话就能改，动效元素保持可编辑。免费计划无需信用卡，每月可导出 10 分钟 1080p 视频(同一视频重复导出不重复计数)，Solo 版 $30/月。⚠️ 英文界面，渲染在云端",u:"https://www.clueso.io",r:4,re:"聊天式视频编辑",f:1,q:"免费版每月导出10分钟",diff:1,zh:2,hot:2}
+
 ];
 
 // ===== 已停服工具归档 =====
@@ -1209,7 +1214,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 492 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 496 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1704,6 +1709,10 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://redink.top" target="_blank" rel="noopener">RedInk 红墨</a> — 一句话出一整套小红书文案配图 <span class="nb-cat">AI写作</span></li>
       <li><a href="https://github.com/forguse/ref-to-pptx-skill" target="_blank" rel="noopener">Ref-to-PPTX</a> — 照一张参考图的版式，导出能改的PPTX <span class="nb-cat">办公效率</span></li>
       <li><a href="https://github.com/beautifulrem/forge-neo-remi" target="_blank" rel="noopener">Forge Neo Remi</a> — Forge换React界面，批量生图有任务队列 <span class="nb-cat">图像生成</span></li>
+      <li><a href="https://freefall.run" target="_blank" rel="noopener">Freefall</a> — MIT开源，语音控屏，任选模型全本地 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://zword.to" target="_blank" rel="noopener">zword</a> — Apache开源，给Agent用的反编译引擎 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://github.com/openai/mcpfs" target="_blank" rel="noopener">mcpfs</a> — OpenAI开源，把MCP服务器挂成文件系统 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://www.clueso.io" target="_blank" rel="noopener">Clueso AI</a> — 聊天就能改视频，免费版月导出10分钟 <span class="nb-cat">视频编辑</span></li>
     </ul>
   </section>
 </noscript>
@@ -1713,7 +1722,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 492,
+ "numberOfItems": 496,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4666,6 +4675,30 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 492,
    "name": "Forge Neo Remi",
    "url": "https://github.com/beautifulrem/forge-neo-remi"
+  },
+  {
+   "@type": "ListItem",
+   "position": 493,
+   "name": "Freefall",
+   "url": "https://freefall.run"
+  },
+  {
+   "@type": "ListItem",
+   "position": 494,
+   "name": "zword",
+   "url": "https://zword.to"
+  },
+  {
+   "@type": "ListItem",
+   "position": 495,
+   "name": "mcpfs",
+   "url": "https://github.com/openai/mcpfs"
+  },
+  {
+   "@type": "ListItem",
+   "position": 496,
+   "name": "Clueso AI",
+   "url": "https://www.clueso.io"
   }
  ]
 }
