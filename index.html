@@ -969,7 +969,12 @@ const TOOLS=[
   {n:"Freefall",why:"MIT开源，语音控屏，任选模型全本地",c:"工作流Agent",m:["Agent"],d:"28.9k★ 的 OpenAI Skydive 开源平替(MIT，12 月 15 日建仓)：对着 Mac 说一句话，它边听边看屏幕，话没说完就开始点击、输入、滚屏；默认在后台通过辅助功能操作，不抢你的鼠标，四种模式(预演/后台/接管/讲解)按风险放权，发消息、删文件、付款前弹 30 秒确认、双击 Esc 急停。模型不锁：OpenAI、Anthropic、Gemini、OpenRouter、DeepSeek 或 Ollama/LM Studio 本地模型都能接，没有 API Key 也能先用离线 Demo 走通流程；自带 MCP 服务器，可给 Claude Code / Codex 当手和眼。⚠️ 主力是 macOS 14+ Apple 芯片，Windows/Linux 为预览版且安装包未签名",u:"https://freefall.run",r:4,re:"MIT·语音控屏",f:1,q:"开源免费(模型自带Key或本地)",g:"https://github.com/walidboulanouar/freefall",diff:2,zh:3,hot:3},
   {n:"zword",why:"Apache开源，给Agent用的反编译引擎",c:"工作流Agent",m:["Agent"],d:"Apache-2.0 开源的逆向工程引擎(3.3k★，12 月 7 日建仓)：把可执行文件、动态库、固件或 App 包交给 Agent，一次调用就返回函数、调用者、带类型的 C 伪代码和原始字节证据，12,000 个函数的二进制不到 7 秒反编译完。随附终端命令 zword 和可多 Agent 共享的 zword-mcp 服务，Linux/macOS/Windows 都能跑，另有桌面预览。⚠️ 逆向分析受法律约束，伪代码仍需人工核验",u:"https://zword.to",r:3,re:"Apache·Agent逆向",f:1,q:"开源免费",g:"https://github.com/sai2fast/zword",diff:3,zh:3,hot:2},
   {n:"mcpfs",why:"OpenAI开源，把MCP服务器挂成文件系统",c:"工作流Agent",m:["Agent"],d:"OpenAI 官方开源的实验项目(Apache-2.0，4k★，12 月 1 日建仓)：把一个或多个 MCP 服务器挂载成只读文件系统(Linux 走 FUSE 本地挂载，或经 virtio-fs 给虚拟机)，用 cat、ls、编辑器就能翻 MCP 的 resource 和 skill 文件，每个工具变成一个带参数的可执行脚本。⚠️ README 写明是开发者演示、非生产就绪，只对信任的 MCP 服务器使用",u:"https://github.com/openai/mcpfs",r:3,re:"OpenAI·MCP实验",f:1,q:"开源免费",g:"https://github.com/openai/mcpfs",diff:3,zh:3,hot:2},
-  {n:"Clueso AI",why:"聊天就能改视频，免费版月导出10分钟",c:"视频编辑",m:["视频"],d:"给产品讲解、演示与培训视频用的 AI 编辑器：输入一句需求，或丢进文档、幻灯片、录屏，先自动成片；之后在时间线上选中任一画面直接跟 AI 说话就能改，动效元素保持可编辑。免费计划无需信用卡，每月可导出 10 分钟 1080p 视频(同一视频重复导出不重复计数)，Solo 版 $30/月。⚠️ 英文界面，渲染在云端",u:"https://www.clueso.io",r:4,re:"聊天式视频编辑",f:1,q:"免费版每月导出10分钟",diff:1,zh:2,hot:2}
+  {n:"Clueso AI",why:"聊天就能改视频，免费版月导出10分钟",c:"视频编辑",m:["视频"],d:"给产品讲解、演示与培训视频用的 AI 编辑器：输入一句需求，或丢进文档、幻灯片、录屏，先自动成片；之后在时间线上选中任一画面直接跟 AI 说话就能改，动效元素保持可编辑。免费计划无需信用卡，每月可导出 10 分钟 1080p 视频(同一视频重复导出不重复计数)，Solo 版 $30/月。⚠️ 英文界面，渲染在云端",u:"https://www.clueso.io",r:4,re:"聊天式视频编辑",f:1,q:"免费版每月导出10分钟",diff:1,zh:2,hot:2},
+  {n:"ECC (Everything Claude Code)",why:"325k★MIT，给编程Agent装工程流程",c:"工作流Agent",m:["Agent"],d:"325k★ 的 MIT 开源 Agent Harness 优化系统(v2.2.3)：给 Claude Code、Codex、Cursor 等接上完整工程流程——先规划再写码、跑测试验证、换新上下文自查、把有效做法沉淀成技能；内置 72 个子 Agent、329 个技能、99 个命令，附 AgentShield 扫描 prompt/hook/MCP 配置里的安全风险。Node 18+ 下跑 npx ecc-universal@2.2.3 setup 安装，Claude Code 支持最全，其他 harness 走适配层。⚠️ 面向写代码，纯聊天用不上",u:"https://ecc.tools",r:4,re:"325k★·MIT",f:1,q:"开源免费",g:"https://github.com/affaan-m/ECC",diff:2,zh:1,hot:3},
+  {n:"CowAgent",why:"MIT开源，微信/QQ等多渠道自部署助手",c:"工作流Agent",m:["Agent"],d:"原 chatgpt-on-wechat 更名而来的 MIT 开源个人 AI 助手(48k★)：三层记忆+知识库+自我进化，能拆解任务、定时后台运行、操作本机应用；多 Agent 可拉 Claude Code/Codex 入队协作。接通微信、飞书、钉钉、企微、QQ、公众号、Telegram、Slack，模型可在 Web 控制台一键切换 Claude/GPT/Gemini/DeepSeek/通义/GLM/Kimi/豆包。一行脚本或 Docker 自部署，另有桌面端与手机 App。⚠️ 模型 API 要自备 Key，Agent 模式耗 token 快",u:"https://cowagent.ai",r:4,re:"48k★·MIT",f:1,q:"开源免费(自备模型Key)",g:"https://github.com/zhayujie/CowAgent",diff:2,zh:1,hot:3},
+  {n:"claude-mem",why:"Apache开源，让编程Agent记住上次会话",c:"工作流Agent",m:["Agent"],d:"123k★ 的 Apache-2.0 开源 Agent 记忆层：在 Claude Code、Codex、Cursor、OpenCode 等 15 个 Agent 旁边跑一个记录员，把会话里的操作自动压缩成观察记录，下次开新会话先给一份要点索引、需要时再取细节；记忆存在本机 ~/.claude-mem。npx claude-mem install 一条命令自动识别本机 Agent 装好。⚠️ 需 Node 20+；云端同步为可选付费($12/月，先免费 30 天)，本地记忆不花钱",u:"https://claude-mem.ai",r:4,re:"123k★·跨会话记忆",f:1,q:"开源免费(本地存储)",g:"https://github.com/thedotmack/claude-mem",diff:1,zh:1,hot:3},
+  {n:"Plannotator",why:"开源，动手前先在浏览器批注Agent计划",c:"工作流Agent",m:["Agent"],d:"17.5k★ 的 Apache-2.0 本地审查面板：给 Claude Code、Codex、Gemini CLI、OpenCode、DeepSeek Harness、ZCode 等接上，Agent 出计划、规格或 HTML 时自动在浏览器打开，你直接圈画批注、通过或打回，反馈原样送回 Agent 再动手；还能审 diff/PR，给本地 localhost 网站加批注。install.sh 一行安装并自动配好各 Agent 的 hooks，有中文 README。⚠️ 原生 Windows 上 Codex 钩子仍是实验性",u:"https://plannotator.ai",r:4,re:"17.5k★·计划审查",f:1,q:"开源免费",g:"https://github.com/backnotprop/plannotator",diff:1,zh:1,hot:2},
+  {n:"MRNote",why:"开源，笔记白板与真Word/Excel同画布",c:"办公效率",m:["办公"],d:"3.6k★ 的 AGPL-3.0 开源 AI 工作台，对标 Notion+Miro+Office：笔记、白板画布、数据库、日历与 AI 面板放在同一块画布，还能直接打开并多人协作编辑真正的 Word/Excel/PPT/PDF(带公式引擎)。免费版在线即用、无需信用卡，也有桌面端；编辑器、画布、MCP 服务都在仓库里可自部署。⚠️ 开源版要打开 Office 格式与公式引擎得用桌面端的免费组件，商用另谈商业许可",u:"https://mr-note.com",r:4,re:"3.6k★·AGPL办公台",f:1,q:"免费在线版(开源AGPL可自部署)",g:"https://github.com/mrnote-ai/MRNote",diff:2,zh:1,hot:2}
 
 ];
 
@@ -1214,7 +1219,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 496 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 501 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1713,6 +1718,11 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://zword.to" target="_blank" rel="noopener">zword</a> — Apache开源，给Agent用的反编译引擎 <span class="nb-cat">工作流Agent</span></li>
       <li><a href="https://github.com/openai/mcpfs" target="_blank" rel="noopener">mcpfs</a> — OpenAI开源，把MCP服务器挂成文件系统 <span class="nb-cat">工作流Agent</span></li>
       <li><a href="https://www.clueso.io" target="_blank" rel="noopener">Clueso AI</a> — 聊天就能改视频，免费版月导出10分钟 <span class="nb-cat">视频编辑</span></li>
+      <li><a href="https://ecc.tools" target="_blank" rel="noopener">ECC (Everything Claude Code)</a> — 325k★MIT，给编程Agent装工程流程 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://cowagent.ai" target="_blank" rel="noopener">CowAgent</a> — MIT开源，微信/QQ等多渠道自部署助手 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://claude-mem.ai" target="_blank" rel="noopener">claude-mem</a> — Apache开源，让编程Agent记住上次会话 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://plannotator.ai" target="_blank" rel="noopener">Plannotator</a> — 开源，动手前先在浏览器批注Agent计划 <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://mr-note.com" target="_blank" rel="noopener">MRNote</a> — 开源，笔记白板与真Word/Excel同画布 <span class="nb-cat">办公效率</span></li>
     </ul>
   </section>
 </noscript>
@@ -1722,7 +1732,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 496,
+ "numberOfItems": 501,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4699,6 +4709,36 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 496,
    "name": "Clueso AI",
    "url": "https://www.clueso.io"
+  },
+  {
+   "@type": "ListItem",
+   "position": 497,
+   "name": "ECC (Everything Claude Code)",
+   "url": "https://ecc.tools"
+  },
+  {
+   "@type": "ListItem",
+   "position": 498,
+   "name": "CowAgent",
+   "url": "https://cowagent.ai"
+  },
+  {
+   "@type": "ListItem",
+   "position": 499,
+   "name": "claude-mem",
+   "url": "https://claude-mem.ai"
+  },
+  {
+   "@type": "ListItem",
+   "position": 500,
+   "name": "Plannotator",
+   "url": "https://plannotator.ai"
+  },
+  {
+   "@type": "ListItem",
+   "position": 501,
+   "name": "MRNote",
+   "url": "https://mr-note.com"
   }
  ]
 }
