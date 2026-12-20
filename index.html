@@ -959,8 +959,12 @@ const TOOLS=[
   {n:"CowAgent",why:"MIT开源，微信/QQ等多渠道自部署助手",c:"工作流Agent",m:["Agent"],d:"原 chatgpt-on-wechat 更名而来的 MIT 开源个人 AI 助手(48k★)：三层记忆+知识库+自我进化，能拆解任务、定时后台运行、操作本机应用；多 Agent 可拉 Claude Code/Codex 入队协作。接通微信、飞书、钉钉、企微、QQ、公众号、Telegram、Slack，模型可在 Web 控制台一键切换 Claude/GPT/Gemini/DeepSeek/通义/GLM/Kimi/豆包。一行脚本或 Docker 自部署，另有桌面端与手机 App。⚠️ 模型 API 要自备 Key，Agent 模式耗 token 快",u:"https://cowagent.ai",r:4,re:"48k★·MIT",f:1,q:"开源免费(自备模型Key)",g:"https://github.com/zhayujie/CowAgent",diff:2,zh:1,hot:3},
   {n:"claude-mem",why:"Apache开源，让编程Agent记住上次会话",c:"工作流Agent",m:["Agent"],d:"123k★ 的 Apache-2.0 开源 Agent 记忆层：在 Claude Code、Codex、Cursor、OpenCode 等 15 个 Agent 旁边跑一个记录员，把会话里的操作自动压缩成观察记录，下次开新会话先给一份要点索引、需要时再取细节；记忆存在本机 ~/.claude-mem。npx claude-mem install 一条命令自动识别本机 Agent 装好。⚠️ 需 Node 20+；云端同步为可选付费($12/月，先免费 30 天)，本地记忆不花钱",u:"https://claude-mem.ai",r:4,re:"123k★·跨会话记忆",f:1,q:"开源免费(本地存储)",g:"https://github.com/thedotmack/claude-mem",diff:1,zh:1,hot:3},
   {n:"Plannotator",why:"开源，动手前先在浏览器批注Agent计划",c:"工作流Agent",m:["Agent"],d:"17.5k★ 的 Apache-2.0 本地审查面板：给 Claude Code、Codex、Gemini CLI、OpenCode、DeepSeek Harness、ZCode 等接上，Agent 出计划、规格或 HTML 时自动在浏览器打开，你直接圈画批注、通过或打回，反馈原样送回 Agent 再动手；还能审 diff/PR，给本地 localhost 网站加批注。install.sh 一行安装并自动配好各 Agent 的 hooks，有中文 README。⚠️ 原生 Windows 上 Codex 钩子仍是实验性",u:"https://plannotator.ai",r:4,re:"17.5k★·计划审查",f:1,q:"开源免费",g:"https://github.com/backnotprop/plannotator",diff:1,zh:1,hot:2},
-  {n:"MRNote",why:"开源，笔记白板与真Word/Excel同画布",c:"办公效率",m:["办公"],d:"3.6k★ 的 AGPL-3.0 开源 AI 工作台，对标 Notion+Miro+Office：笔记、白板画布、数据库、日历与 AI 面板放在同一块画布，还能直接打开并多人协作编辑真正的 Word/Excel/PPT/PDF(带公式引擎)。免费版在线即用、无需信用卡，也有桌面端；编辑器、画布、MCP 服务都在仓库里可自部署。⚠️ 开源版要打开 Office 格式与公式引擎得用桌面端的免费组件，商用另谈商业许可",u:"https://mr-note.com",r:4,re:"3.6k★·AGPL办公台",f:1,q:"免费在线版(开源AGPL可自部署)",g:"https://github.com/mrnote-ai/MRNote",diff:2,zh:1,hot:2}
-
+  {n:"MRNote",why:"开源，笔记白板与真Word/Excel同画布",c:"办公效率",m:["办公"],d:"3.6k★ 的 AGPL-3.0 开源 AI 工作台，对标 Notion+Miro+Office：笔记、白板画布、数据库、日历与 AI 面板放在同一块画布，还能直接打开并多人协作编辑真正的 Word/Excel/PPT/PDF(带公式引擎)。免费版在线即用、无需信用卡，也有桌面端；编辑器、画布、MCP 服务都在仓库里可自部署。⚠️ 开源版要打开 Office 格式与公式引擎得用桌面端的免费组件，商用另谈商业许可",u:"https://mr-note.com",r:4,re:"3.6k★·AGPL办公台",f:1,q:"免费在线版(开源AGPL可自部署)",g:"https://github.com/mrnote-ai/MRNote",diff:2,zh:1,hot:2},
+  {n:"Humanoit",why:"浏览器捏脸梳发做衣服，导出带骨骼GLB",c:"3D创作",m:["3D"],d:"5k★ 的 MIT 开源 3D 角色编辑器（12 月 15 日建仓）：把 MetaHuman 式的身体面部捏脸、Ornatrix 式发丝梳理、Marvelous Designer 式版片服装设计放进一个浏览器标签页——调身高体型与五官、逐缕梳发染色、画 2D 版片缝合并做布料模拟、套动画库摆姿势；可导出带骨骼 GLB、OBJ、测量 CSV 与视口 PNG。桌面 Chrome/Edge 运行，需装本地 Companion（Node 22.12+，首次下载约 186MB），不用 AI 账号，界面有简体中文。⚠️ 素材许可与代码分开看",u:"https://humanoit.dev",r:4,re:"5k★·MIT角色编辑",f:1,q:"开源免费(MIT)",g:"https://github.com/azakhary/humanoit",diff:2,zh:1,hot:3},
+  {n:"Bob",why:"单文件1.1MB，Agent建模还能路径追踪",c:"3D创作",m:["3D","Agent"],d:"2k★ 的 MIT 开源 3D 建模加路径追踪引擎（12 月 18 日建仓）：单个 1.1MB 静态可执行文件、零依赖，让 Agent 写几行 Bob 脚本建出实体模型，再用 CPU 光线追踪渲出带 HDRI、金属玻璃、景深与镜头效果的照片级图；每个零件回传闭合性/孔洞/体积/是否几乎相碰的检查，Agent 能看错改错。31 个零件基准里平均比 Blender 快 192 倍、比 Sculta 快 1.9 倍；CLI 或 MCP server 都能用，输出 PNG/GIF/视频与 GLB/STL/OBJ。⚠️ 版本 0.1.x，Windows/macOS 需 WSL 或 Docker",u:"https://github.com/bndrwe/bob",r:4,re:"MIT·Agent建模光追",f:1,q:"开源免费",g:"https://github.com/bndrwe/bob",diff:2,zh:3,hot:2},
+  {n:"OpenTV",why:"210+短剧模板，Agent编排整条出片线",c:"AI短剧",m:["视频"],d:"1.7k★ 的 Apache-2.0 开源短剧/漫剧工作台（OpenDesign 出品，12 月 14 日建仓）：无限画布加 Electron 桌面端（macOS/Windows 安装包现成），内置 210+ 套短剧、漫剧、数字人口型广告模板，换角色换画风换音色一键复刻；49 个无头 MCP 工具让 Claude Code、Codex、DeepSeek 等 Agent 直接编排分镜、生图生视频、配音口型与 FFmpeg 成片，同一套分镜切英日韩西语配音字幕。可免登录 BYOK 接 631+ 模型，也可订 OpenDesign Go。⚠️ 生成要自备模型 API Key，源码运行需 Node 22.19+ 与 FFmpeg",u:"https://github.com/nexu-io/opentv",r:3,re:"Apache·短剧工作台",f:1,q:"开源免费(自备API Key)",g:"https://github.com/nexu-io/opentv",diff:3,zh:1,hot:2},
+  {n:"Caramel-2",why:"Mac离线跑，笑声停顿都能演出来",c:"音频生成",m:["音频"],d:"800★ 的 Apache-2.0 开源语音合成模型（1.1B 参数，12 月 16 日建仓）：在 Apple 芯片 Mac 上离线跑，敲一句台词它就像真人开口——女声男声两个音色、六种语气（正常/思考/开心/兴奋/严肃/喊），会笑、会迟疑结巴，用 <p:200> 这类标记控制停顿；输出 48kHz WAV，Python 流式播放（M3 Pro 约 0.2 秒出声），自带本地网页试听，同一句换 --seed 出多版挑最干净的。模型约 2.4GB，需 4GB 空闲磁盘。⚠️ 目前只有英文，非 Mac 硬件未测试",u:"https://github.com/naklecha/caramel-2",r:3,re:"Apache·本地拟人TTS",f:1,q:"开源免费",g:"https://github.com/naklecha/caramel-2",diff:2,zh:3,hot:2},
+  {n:"Blender-Anything",why:"手机拍段视频，重建真尺寸Blender场景",c:"3D创作",m:["3D","Agent"],d:"1.4k★ 的 MIT 开源 Agent 技能（12 月 16 日建仓）：给 Claude Code 等能读 SKILL.md 的 Agent 一段手机拍的房间视频，它解算相机轨迹、按地砖/砖块/门高换算真实尺寸、在 Blender 5 里重建可编辑场景并匹配原片光线与曝光，最后列出哪些是量出来的、哪些是估的、哪些是猜的（附厘米误差）。/plugin marketplace add TiElixir/blender-anything 安装，脚本都在本地跑。⚠️ 需 Blender 5、ffmpeg、Python 3.10+，看的帧会发给你的模型供应商",u:"https://github.com/TiElixir/blender-anything",r:3,re:"MIT·视频重建场景",f:1,q:"开源免费",g:"https://github.com/TiElixir/blender-anything",diff:3,zh:3,hot:2}
 ];
 
 // ===== 已停服工具归档 =====
@@ -1204,7 +1208,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 502 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 507 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1709,6 +1713,11 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://claude-mem.ai" target="_blank" rel="noopener">claude-mem</a> — Apache开源，让编程Agent记住上次会话 <span class="nb-cat">工作流Agent</span></li>
       <li><a href="https://plannotator.ai" target="_blank" rel="noopener">Plannotator</a> — 开源，动手前先在浏览器批注Agent计划 <span class="nb-cat">工作流Agent</span></li>
       <li><a href="https://mr-note.com" target="_blank" rel="noopener">MRNote</a> — 开源，笔记白板与真Word/Excel同画布 <span class="nb-cat">办公效率</span></li>
+      <li><a href="https://humanoit.dev" target="_blank" rel="noopener">Humanoit</a> — 浏览器捏脸梳发做衣服，导出带骨骼GLB <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://github.com/bndrwe/bob" target="_blank" rel="noopener">Bob</a> — 单文件1.1MB，Agent建模还能路径追踪 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://github.com/nexu-io/opentv" target="_blank" rel="noopener">OpenTV</a> — 210+短剧模板，Agent编排整条出片线 <span class="nb-cat">AI短剧</span></li>
+      <li><a href="https://github.com/naklecha/caramel-2" target="_blank" rel="noopener">Caramel-2</a> — Mac离线跑，笑声停顿都能演出来 <span class="nb-cat">音频生成</span></li>
+      <li><a href="https://github.com/TiElixir/blender-anything" target="_blank" rel="noopener">Blender-Anything</a> — 手机拍段视频，重建真尺寸Blender场景 <span class="nb-cat">3D创作</span></li>
     </ul>
   </section>
 </noscript>
@@ -1718,7 +1727,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 502,
+ "numberOfItems": 507,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4731,6 +4740,36 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 502,
    "name": "MRNote",
    "url": "https://mr-note.com"
+  },
+  {
+   "@type": "ListItem",
+   "position": 503,
+   "name": "Humanoit",
+   "url": "https://humanoit.dev"
+  },
+  {
+   "@type": "ListItem",
+   "position": 504,
+   "name": "Bob",
+   "url": "https://github.com/bndrwe/bob"
+  },
+  {
+   "@type": "ListItem",
+   "position": 505,
+   "name": "OpenTV",
+   "url": "https://github.com/nexu-io/opentv"
+  },
+  {
+   "@type": "ListItem",
+   "position": 506,
+   "name": "Caramel-2",
+   "url": "https://github.com/naklecha/caramel-2"
+  },
+  {
+   "@type": "ListItem",
+   "position": 507,
+   "name": "Blender-Anything",
+   "url": "https://github.com/TiElixir/blender-anything"
   }
  ]
 }
