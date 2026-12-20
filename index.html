@@ -911,6 +911,7 @@ const TOOLS=[
   {n:"OXR 文档解析",why:"三榜第一，API 免注册不要 Key",c:"办公效率",m:["办公"],d:"上海守扣开源的文档解析模型（4.4k★，1.3B 参数）：PDF 和文档图片直接转成带版面坐标的 Markdown 或 JSON，公式、表格、化学式、竖排手写都能认，omniDocBench／olmOCR-Bench／DocParsingBench 三榜第一；免费 API 不用注册不发 Key，国内镜像 somark.cn 可直连，权重与在线 Demo 都开放",u:"https://somark.ai/oxr",r:4,re:"免Key文档解析API",f:1,q:"免费 API 免注册",g:"https://github.com/SoMarkAI/OXR",diff:2,zh:1,hot:2}
 ,
   {n:"Sculta",c:"3D创作",m:["3D","Agent"],d:"纯 Rust 写的无头 3D 建模引擎（GPL-3.0，25.3k★，原生包 1.7MB）：替掉 953MB 的无头 Blender，用声明式管道语言 box|bevel|shell|cut 建模，语义选择器不用记顶点序号；输出 GLB/STL/OBJ 加 PNG 预览与 SVG 三视图，CLI、WASM、MCP server 三种入口，Agent 一句话就能出能打印的实体模型",u:"https://github.com/wrong-nebula/sculta",r:4,re:"1.7MB顶替Blender",why:"1.7MB 单文件，Agent 直接建模出 GLB",f:1,q:"开源免费",g:"https://github.com/wrong-nebula/sculta",diff:2,zh:3,hot:3},
+  {n:"Sculta Rattle",c:"3D创作",m:["3D","Agent"],d:"Sculta 的社区衍生版（GPL-3.0，59★，2026-12-19 建）：几何核心改用 Anthropic 的 Rattle 语言（Rust 风格、依赖类型），一次 MCP 调用出 STEP 实体 / PDF 三视图 / 分层 DXF / CSV 特征表 / STL / 3MF，还能做齿轮干涉、凸轮和四连杆运动分析并导 MP4；自报盒体吞吐是原版 28.1 倍。⚠️ 构建要 Rust+Bazel，Rattle 仍是研究预览",u:"https://github.com/ShuaixinHuang/sculta-rattle",r:3,re:"Rattle方言·工程图",why:"能出 STEP/PDF 三视图和机械运动分析",f:1,q:"开源免费(GPL-3.0)",g:"https://github.com/ShuaixinHuang/sculta-rattle",diff:3,zh:1,hot:1},
   {n:"Unlimited SVG",c:"图像生成",m:["图像"],d:"百度开源的多模态模型（MIT，5.2k★，只有 0.5B 激活参数）：把任意图片重画成结构完整、可编辑的 SVG，小字和细线也还原得下来；DeepEncoder 把 2048×2048 的图压成 1024 个视觉 token，复杂图不会撑爆上下文，权重在 Hugging Face 与魔搭都能下，也能先拿在线 Demo 试",u:"https://unlimited-svg.github.io",r:4,re:"图片转可编辑SVG",why:"百度开源，0.5B 把图片转成可编辑 SVG",f:1,q:"开源免费（权重可下载）",g:"https://github.com/baidu/Unlimited-SVG",diff:3,zh:2,hot:2},
   {n:"AI Video Factory",c:"视频生成",m:["视频","Agent"],d:"MIT 开源的 Agent 成片流水线（850★）：给一个选题，Claude 负责编剧、分镜、画矢量图并自审，配音图片视频由你接的媒体服务提供，Remotion 逐帧渲成带字幕配乐的横屏成片；自带 64 套画风、角色可复用，还能把自己的素材剪成 9:16 竖版 Shorts，Web Studio 每步都等你点头",u:"https://github.com/ersinkoc/AI-Video-Factory",r:3,re:"选题直出成片",why:"64 套画风，一个选题直接渲成片",f:1,q:"开源免费（自备 Claude 与媒体 Key）",g:"https://github.com/ersinkoc/AI-Video-Factory",diff:3,zh:3,hot:2,v:1},
   {n:"Game-Anything",c:"工作流Agent",m:["Agent","办公"],d:"港大数据智能实验室开源（MIT，7.2k★）：把你想学的任何知识点变成一个能玩的互动游戏。装进 Claude Code / Codex / Cursor 这类编码助手，一句话说清要学什么，它自己出玩法、写代码、跑测试、截图核对，成品能传上 GameHub 社区；官方 AGX 平台可以直接玩别人的作品",u:"https://agx.cool",r:3,re:"知识点变互动游戏",why:"一句话把知识点做成能玩的游戏",f:1,q:"开源免费（需 AI 编程助手）",g:"https://github.com/HKUDS/Game-Anything",diff:2,zh:1,hot:2},
@@ -1203,7 +1204,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 501 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 502 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.0/可灵</a> — 国内直连，30 秒 4K 长镜头直接出 <span class="nb-cat">视频生成</span></li>
@@ -1660,6 +1661,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://github.com/JGRFW/comfyui-AICG3D" target="_blank" rel="noopener">短剧工作台 AICG3D</a> — ComfyUI 里无限时长出短剧 <span class="nb-cat">AI短剧</span></li>
       <li><a href="https://somark.ai/oxr" target="_blank" rel="noopener">OXR 文档解析</a> — 三榜第一，API 免注册不要 Key <span class="nb-cat">办公效率</span></li>
       <li><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">Sculta</a> — 1.7MB 单文件，Agent 直接建模出 GLB <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://github.com/ShuaixinHuang/sculta-rattle" target="_blank" rel="noopener">Sculta Rattle</a> — 能出 STEP/PDF 三视图和机械运动分析 <span class="nb-cat">3D创作</span></li>
       <li><a href="https://unlimited-svg.github.io" target="_blank" rel="noopener">Unlimited SVG</a> — 百度开源，0.5B 把图片转成可编辑 SVG <span class="nb-cat">图像生成</span></li>
       <li><a href="https://github.com/ersinkoc/AI-Video-Factory" target="_blank" rel="noopener">AI Video Factory</a> — 64 套画风，一个选题直接渲成片 <span class="nb-cat">视频生成</span></li>
       <li><a href="https://agx.cool" target="_blank" rel="noopener">Game-Anything</a> — 一句话把知识点做成能玩的游戏 <span class="nb-cat">工作流Agent</span></li>
@@ -1716,7 +1718,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 501,
+ "numberOfItems": 502,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4445,282 +4447,288 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
   {
    "@type": "ListItem",
    "position": 455,
+   "name": "Sculta Rattle",
+   "url": "https://github.com/ShuaixinHuang/sculta-rattle"
+  },
+  {
+   "@type": "ListItem",
+   "position": 456,
    "name": "Unlimited SVG",
    "url": "https://unlimited-svg.github.io"
   },
   {
    "@type": "ListItem",
-   "position": 456,
+   "position": 457,
    "name": "AI Video Factory",
    "url": "https://github.com/ersinkoc/AI-Video-Factory"
   },
   {
    "@type": "ListItem",
-   "position": 457,
+   "position": 458,
    "name": "Game-Anything",
    "url": "https://agx.cool"
   },
   {
    "@type": "ListItem",
-   "position": 458,
+   "position": 459,
    "name": "Freehand",
    "url": "https://microsoft.github.io/FreeHand/"
   },
   {
    "@type": "ListItem",
-   "position": 459,
+   "position": 460,
    "name": "Vidu S3",
    "url": "https://github.com/shengshu-ai/Vidu-S3"
   },
   {
    "@type": "ListItem",
-   "position": 460,
+   "position": 461,
    "name": "Mimvox",
    "url": "https://hevlich.com/mimvox/"
   },
   {
    "@type": "ListItem",
-   "position": 461,
+   "position": 462,
    "name": "TRELLIS Studio",
    "url": "https://github.com/yoslo59/TRELLIS-Studio"
   },
   {
    "@type": "ListItem",
-   "position": 462,
+   "position": 463,
    "name": "HappyWan",
    "url": "https://www.happywan.cn/"
   },
   {
    "@type": "ListItem",
-   "position": 463,
+   "position": 464,
    "name": "Pixal3D",
    "url": "https://ldyang694.github.io/projects/pixal3d/"
   },
   {
    "@type": "ListItem",
-   "position": 464,
+   "position": 465,
    "name": "EdenLive",
    "url": "https://vast-eden.ai/"
   },
   {
    "@type": "ListItem",
-   "position": 465,
+   "position": 466,
    "name": "Papercraft",
    "url": "https://github.com/xikhar/papercraft"
   },
   {
    "@type": "ListItem",
-   "position": 466,
+   "position": 467,
    "name": "Pixelcore",
    "url": "https://github.com/xikhar/pixelcore"
   },
   {
    "@type": "ListItem",
-   "position": 467,
+   "position": 468,
    "name": "H3 ncnn Vulkan",
    "url": "https://github.com/nihui/h3-ncnn-vulkan"
   },
   {
    "@type": "ListItem",
-   "position": 468,
+   "position": 469,
    "name": "LangCore Live2D Studio",
    "url": "https://github.com/Misakago/langcore-live2d-studio"
   },
   {
    "@type": "ListItem",
-   "position": 469,
+   "position": 470,
    "name": "喂鱼 AI 剪辑 Skills",
    "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills"
   },
   {
    "@type": "ListItem",
-   "position": 470,
+   "position": 471,
    "name": "OpenPencil",
    "url": "https://openpencil.dev/"
   },
   {
    "@type": "ListItem",
-   "position": 471,
+   "position": 472,
    "name": "FLORA Ivy",
    "url": "https://flora.ai/ivy"
   },
   {
    "@type": "ListItem",
-   "position": 472,
+   "position": 473,
    "name": "LobsterAI 有道龙虾",
    "url": "https://lobsterai.youdao.com/"
   },
   {
    "@type": "ListItem",
-   "position": 473,
+   "position": 474,
    "name": "天工配音台",
    "url": "https://www.skyproduction.cn/"
   },
   {
    "@type": "ListItem",
-   "position": 474,
+   "position": 475,
    "name": "ACE Music V1 Flash",
    "url": "https://acemusic.ai"
   },
   {
    "@type": "ListItem",
-   "position": 475,
+   "position": 476,
    "name": "make-the-film",
    "url": "https://github.com/JamesDimachkie/make-the-film"
   },
   {
    "@type": "ListItem",
-   "position": 476,
+   "position": 477,
    "name": "lemo-animi",
    "url": "https://lemomo-ai.github.io/lemo-animi/"
   },
   {
    "@type": "ListItem",
-   "position": 477,
+   "position": 478,
    "name": "Code Any Shape",
    "url": "https://dyfcalid.github.io/code-any-shape/"
   },
   {
    "@type": "ListItem",
-   "position": 478,
+   "position": 479,
    "name": "Hob",
    "url": "https://www.hob.chat"
   },
   {
    "@type": "ListItem",
-   "position": 479,
+   "position": 480,
    "name": "Audionaut",
    "url": "https://audionaut.app"
   },
   {
    "@type": "ListItem",
-   "position": 480,
+   "position": 481,
    "name": "DataMagic",
    "url": "https://datamagic.chat/"
   },
   {
    "@type": "ListItem",
-   "position": 481,
+   "position": 482,
    "name": "OpenMotion",
    "url": "https://open-design.ai/motion/"
   },
   {
    "@type": "ListItem",
-   "position": 482,
+   "position": 483,
    "name": "Karpo-Browser",
    "url": "https://karpo.ai/"
   },
   {
    "@type": "ListItem",
-   "position": 483,
+   "position": 484,
    "name": "Explainer Video",
    "url": "https://doorlessai.github.io/explainer-video/"
   },
   {
    "@type": "ListItem",
-   "position": 484,
+   "position": 485,
    "name": "Popost",
    "url": "https://popost.ai/en"
   },
   {
    "@type": "ListItem",
-   "position": 485,
+   "position": 486,
    "name": "RePixel",
    "url": "https://github.com/juansebsol/re-pixel"
   },
   {
    "@type": "ListItem",
-   "position": 486,
+   "position": 487,
    "name": "Walzer",
    "url": "https://dominikscholz.github.io/walzer/"
   },
   {
    "@type": "ListItem",
-   "position": 487,
+   "position": 488,
    "name": "banana3-25d-parallax",
    "url": "https://github.com/maobao-ai/banana3-25d-parallax"
   },
   {
    "@type": "ListItem",
-   "position": 488,
+   "position": 489,
    "name": "Modly",
    "url": "https://modly3d.app"
   },
   {
    "@type": "ListItem",
-   "position": 489,
+   "position": 490,
    "name": "VoiceBag",
    "url": "https://github.com/Renakoni/VoiceBag"
   },
   {
    "@type": "ListItem",
-   "position": 490,
+   "position": 491,
    "name": "RedInk 红墨",
    "url": "https://redink.top"
   },
   {
    "@type": "ListItem",
-   "position": 491,
+   "position": 492,
    "name": "Ref-to-PPTX",
    "url": "https://github.com/forguse/ref-to-pptx-skill"
   },
   {
    "@type": "ListItem",
-   "position": 492,
+   "position": 493,
    "name": "Forge Neo Remi",
    "url": "https://github.com/beautifulrem/forge-neo-remi"
   },
   {
    "@type": "ListItem",
-   "position": 493,
+   "position": 494,
    "name": "Freefall",
    "url": "https://freefall.run"
   },
   {
    "@type": "ListItem",
-   "position": 494,
+   "position": 495,
    "name": "zword",
    "url": "https://zword.to"
   },
   {
    "@type": "ListItem",
-   "position": 495,
+   "position": 496,
    "name": "mcpfs",
    "url": "https://github.com/openai/mcpfs"
   },
   {
    "@type": "ListItem",
-   "position": 496,
+   "position": 497,
    "name": "Clueso AI",
    "url": "https://www.clueso.io"
   },
   {
    "@type": "ListItem",
-   "position": 497,
+   "position": 498,
    "name": "ECC (Everything Claude Code)",
    "url": "https://ecc.tools"
   },
   {
    "@type": "ListItem",
-   "position": 498,
+   "position": 499,
    "name": "CowAgent",
    "url": "https://cowagent.ai"
   },
   {
    "@type": "ListItem",
-   "position": 499,
+   "position": 500,
    "name": "claude-mem",
    "url": "https://claude-mem.ai"
   },
   {
    "@type": "ListItem",
-   "position": 500,
+   "position": 501,
    "name": "Plannotator",
    "url": "https://plannotator.ai"
   },
   {
    "@type": "ListItem",
-   "position": 501,
+   "position": 502,
    "name": "MRNote",
    "url": "https://mr-note.com"
   }
