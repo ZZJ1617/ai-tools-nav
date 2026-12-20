@@ -130,7 +130,7 @@ const DEALS=[
 {n:"讯飞星火 Spark-X2.6 + 语音基座免费包",cat:"限时活动",what:"年终钜惠「注册即享」：星火 X2.6 送 10 亿 Token，一人一份，同页还能领 AStudio 个人版 1000 积分、Agent OS 内测体验，注册就当领、不用先充值；同一家 Spark-Audio-1.0 语音基座另有免费包——个人实名 200 万、企业认证 500 万 tokens，1 路并发、领取后 1 年有效，语音转写/同传翻译/说话人分离/情感分析都能跑",
    how:"xfyun.cn 注册 → 进「年终钜惠」活动页 → 下拉到「注册即享，免费好礼」区，MaaS 那栏点「立即领取」跳到 maas.xfyun.cn 领 10 亿 Token，拿 Key 调 spark-x2.6；语音那条单独去 xfyun.cn/services/Spark_Audio_1.0 点「免费领取」，先做个人或企业实名才给；⚠️ 领取弹窗底部常默认勾「用完自动转按量计费」，一定去掉",
    until:"2026-12-31 23:59（活动页原文：2026.11.17 00:00—2026.12.31 23:59，注册即领星火 X2.6 10 亿 Tokens）；Spark-Audio 免费包领取后 1 年",url:"https://www.xfyun.cn/activities/promotion",
-   src:"讯飞开放平台「年终钜惠专场」活动页（2026-11-27 实读）+ 2026-12-03 复核 maas.xfyun.cn 首页仍挂「零门槛领取10亿tokens」；2026-12-15 再读活动页确认档期已从 12-20 延长到 12-31 23:59；Spark-Audio-1.0 产品页价格区实读个人 200W / 企业 500W tokens、1 年有效",checked:"2026-12-15"},
+   src:"讯飞开放平台「年终钜惠专场」活动页（2026-11-27 实读）+ 2026-12-03 复核 maas.xfyun.cn 首页仍挂「零门槛领取10亿tokens」；2026-12-15 再读活动页确认档期已从 12-20 延长到 12-31 23:59；Spark-Audio-1.0 产品页价格区实读个人 200W / 企业 500W tokens、1 年有效；2026-12-21 再 curl 活动页仍挂在「注册即享」区，档期不变",checked:"2026-12-21"},
 {n:"商汤 SenseNova Token Plan",cat:"会员试用",what:"公测期完全免费：Free 档 ¥0/月、限时放量，含 SenseNova 6.8 Flash 与 SenseNova U1.6 Lite（新一代图片创作模型），不用自己贴 key 配额",
    how:"注册 SenseNova 平台 → 控制台建 API Key → 直接用 Free 档调 sensenova-6.8-flash / u1.6-lite；额度按 5 小时窗口刷新，付费 Lite/Pro 档还没上线，现在白用",
    until:"公测期内",url:"https://www.sensenova.cn/token-plan",
@@ -158,7 +158,7 @@ const DEALS=[
 {n:"七牛云 Conatus Free（1024 程序员节）",cat:"限时活动",what:"活动已延长至 12-31：实名认证用户每日 1 亿 Token 免费额度（当日不结转），单笔充值满 100 元后升至每日 10 亿；额度用完直接报错、不扣余额",
    how:"注册七牛云 → 完成实名认证（企业认证每日额度更高）→ 控制台创建 API Key → 模型名填 qiniu/conatus-free，用 OpenAI 兼容接口直接调；另外注册即送 300 万 Token 全模型新手包（企业认证再送 1200 万），长期可用",
    until:"2026-12-31 23:59",url:"https://www.qiniu.com/ai/free-models/conatus-2026",
-   src:"七牛云官网 Conatus Free 活动页（2026-11-28 实读：活动时间 10-24 00:00 至 2026-12-31 23:59，已认证每日 1 亿 Token、充值满百升至 10 亿，BaseURL api.qnaigc.com/v1）",checked:"2026-12-15"},
+   src:"七牛云官网 Conatus Free 活动页（2026-11-28 实读；2026-12-21 curl 原文再核：campaign status=active、end_at 2026-12-31T23:59:59+08:00，已认证每日 1 亿 Token、充值满百升至 10 亿，BaseURL api.qnaigc.com/v1）",checked:"2026-12-21"},
 {n:"国家超算互联网 SCNet",cat:"限时活动",what:"「11.11 年终钜惠」延期至 12-31：新用户注册并登录超算互联网智能体客户端，在「新人专享」入口领 1 亿 Tokens 量包；同期 25 款主流模型（DeepSeek/Kimi/Qwen/GLM 等）调价 5~9.3 折，另可选 TRAE 教育版 1 元加油包、光影智创每日 3 个 10 秒视频免费生成",
    how:"下载最新版「超算互联网」客户端 → 注册并登录 → 进「新人专享」领 1 亿词元；活动到 12-31，Token Plan 四档月费 27~821 元（最低 5.4 折，Auto 模型夜间闲时免费）；赠额耗尽后继续调用可能扣现金余额",until:"2026-12-31",url:"https://www.scnet.cn/ui/mall/",
    src:"中国经济新闻网（2026-11-30 稿：11.11 年终钜惠进入最后一个月，12 月 31 截止、新用户领 1 亿 Tokens）+ 科学网活动报道",checked:"2026-12-01"},
@@ -204,10 +204,10 @@ const DEALS=[
    how:"注册 EdgeOne Makers → 控制台 Models 页创建 Models API Key → base_url 换成 Makers 网关、模型名带 @makers/ 前缀（如 @makers/deepseek-v4-pro），兼容 OpenAI / Anthropic SDK，额度同账号所有项目共享",
    until:"每月刷新（商业化后配额可能调整）",url:"https://pages.edgeone.ai/zh/document/limits-and-quotas",
    src:"EdgeOne 官方文档「限制与配额」「Models 说明」（写明 50 万 token/月）",checked:"2026-11-13"},
-{n:"华为云码道 CodeArts",cat:"会员试用",what:"个人版新用户注册登录送 4000 积分，0 元体验版每月再送 500 积分，活动期每日签到还能领 100~200 积分",
-   how:"注册华为云账号 → 下载码道客户端（AI IDE、VS Code / JetBrains 插件任选）→ 首次登录自动到账 4000 积分；每日签到积分在同端活动卡里领，2026-11-06 起个人订阅免实名",
-   until:"长期（赠送积分随官方活动调整）",url:"https://codearts.huaweicloud.com/pricing.html",
-   src:"华为云码道官方定价页（个人版新用户送 4,000 积分）+ 官方更新日志（10-29 多端每日签到领积分）",checked:"2026-11-15"},
+{n:"华为云码道 CodeArts",cat:"会员试用",what:"0 元/月体验版可选（套餐积分为 0）；新用户注册码道即送 300 积分（30 天有效），学生认证送 4000 积分（90 天有效）；即日起至 2026-12-31 每日签到可领积分（当日有效，数量随套餐版本不同）",
+   how:"注册华为云账号 → 下载码道客户端（AI IDE、VS Code / JetBrains 插件任选）→ 新用户注册后自动到账 300 积分，学生认证可再领 4000 积分；每日签到在同端活动卡里点，截止 2026-12-31 23:59:59；2026-11-06 起个人订阅免实名",
+   until:"长期（赠送积分随官方活动调整；每日签到权益至 2026-12-31 23:59:59）",url:"https://codearts.huaweicloud.com/pricing.html",
+   src:"华为云《码道个人订阅》计费说明页 2026-12-21 curl 原文（更新 2026-11-28）：新用户注册 300 积分/30 天、学生认证 4000 积分/90 天、每日签到至 2026-12-31 23:59:59 当日有效、体验版 0 元且套餐积分 0（旧版写的「新用户 4000 积分、体验版每月 500」已更正）",checked:"2026-12-21"},
 {n:"千问AI平台",cat:"API额度",what:"新用户实名认证并开通平台后，大部分模型各送约 100 万 Token，有效期 90 天；入口与阿里云百炼不同，两边额度是否共享以各自权益页为准",
    how:"platform.qianwenai.com 注册 → 进「权益」页点「去认证」→ 实名通过并开通平台后额度自动到账，不用买任何东西；顺手把每个模型的「免费额度用尽即停」打开，额度按模型独立核算、不互通，过期不补发",until:"开通之日起 90 天",url:"https://platform.qianwenai.com/docs/resources/free-quota",
    src:"千问AI平台官方文档「免费额度」（阿里系平台，2026-11-22 复读正文仍写新用户实名可领）",checked:"2026-11-22"},
@@ -310,7 +310,10 @@ const DEALS=[
    src:"官方产品页 2026-12-19 浏览器渲染原文（Free Trial ¥0 / 每日限量 100 名开发者 / 体验爆满,扩容中 / 领取成功之日起 30 天内有效）+ docs.mthreads.com 套餐概览（推广活动期间可申请 30 天免费试用，每 5 小时约 40 次 prompts）",checked:"2026-12-19"},
   {n:"蚂蚁数科 DTMaaS（Token Plan 免费版）",cat:"API额度",what:"新用户注册即领 1,000 Credits（新客限 1 次），一份额度通用 20+ 模型：DeepSeek V4.1 Flash、MiniMax M4、GLM-5.4、Qwen、Kimi、StepFun 及蚂蚁百灵 Ling 系列，覆盖文本、视觉理解、代码、生图（Qwen-Image / Wan Image 系）、生视频（Wan Video / HappyHorse 系）与向量检索。官方折算约 2,000 次对话 / 48 张高清图 / 10 秒视频",
    how:"打开 maas.antdigital.com/pricing → 免费版 ¥0 点「免费领取」→ 支付宝扫码或蚂蚁云账号登录 → 控制台生成 API Key，兼容 OpenAI 协议，1 个 Key 即可接 Hermes 等 Agent/编程工具。月度套餐点数到期清零，免费版只给 1 次；社区帖称填邀请码可再加 2,000 Credits（官方页未写，未核实）",until:"官方未公布（免费版为常设档位，新客限领 1 次；点数到期清零）",url:"https://maas.antdigital.com/pricing",
-   src:"官网定价页 2026-12-20 渲染实读（「新客限1次 免费版 ¥0 1,000 Credit 免费领取」+ 支持模型矩阵 + 兼容 OpenAI）+ AI优惠雷达社区 2 票全认为仍有效",checked:"2026-12-20"}
+   src:"官网定价页 2026-12-20 渲染实读（「新客限1次 免费版 ¥0 1,000 Credit 免费领取」+ 支持模型矩阵 + 兼容 OpenAI）+ AI优惠雷达社区 2 票全认为仍有效",checked:"2026-12-20"},
+  {n:"Freebuff 广告支持的免费编程 Agent",cat:"每日积分",what:"免费档 $0、不用绑卡也不用 API Key：网页/桌面/终端自带编程 Agent，每天刷新 30 小时额度，其中 DeepSeek V4.1 Flash 15 小时、DeepSeek V4.1 Flash Fast 10 小时，会话内不限消息数，成本由广告承担",
+   how:"网页版直接开 freebuff.com 登录即可（零安装）；或在终端 npm install -g freebuff，在项目目录里运行 freebuff；桌面版支持 macOS 13+ / Windows / Linux，手机也有 App，同一账号多端同步。免费档只覆盖 DeepSeek V4.1 Flash 系列，其余模型属付费档；额度按当地时区零点刷新，用完等次日",until:"长期（免费档为常设档，每日按官方规则刷新 30 小时额度；官方未公布截止）",url:"https://freebuff.com/pricing",
+   src:"Freebuff 官方定价页 2026-12-21 curl 原文（「Freebuff is completely free: unlimited usage of powerful coding models funded by ads, with no subscription, credit card, API key or monthly cap」；Free 档 $0 / month、No card required、30 hours refilled daily、DeepSeek V4.1 Flash 15 hrs 或 Flash Fast 10 hrs）+ docs/install（npm install -g freebuff / 网页 / 桌面 / 手机四端）",checked:"2026-12-21"}
 
 ];
 
