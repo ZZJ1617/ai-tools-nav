@@ -313,7 +313,13 @@ const DEALS=[
    src:"官网定价页 2026-12-20 渲染实读（「新客限1次 免费版 ¥0 1,000 Credit 免费领取」+ 支持模型矩阵 + 兼容 OpenAI）+ AI优惠雷达社区 2 票全认为仍有效",checked:"2026-12-20"},
   {n:"Freebuff 广告支持的免费编程 Agent",cat:"每日积分",what:"免费档 $0、不用绑卡也不用 API Key：网页/桌面/终端自带编程 Agent，每天刷新 30 小时额度，其中 DeepSeek V4.1 Flash 15 小时、DeepSeek V4.1 Flash Fast 10 小时，会话内不限消息数，成本由广告承担",
    how:"网页版直接开 freebuff.com 登录即可（零安装）；或在终端 npm install -g freebuff，在项目目录里运行 freebuff；桌面版支持 macOS 13+ / Windows / Linux，手机也有 App，同一账号多端同步。免费档只覆盖 DeepSeek V4.1 Flash 系列，其余模型属付费档；额度按当地时区零点刷新，用完等次日",until:"长期（免费档为常设档，每日按官方规则刷新 30 小时额度；官方未公布截止）",url:"https://freebuff.com/pricing",
-   src:"Freebuff 官方定价页 2026-12-21 curl 原文（「Freebuff is completely free: unlimited usage of powerful coding models funded by ads, with no subscription, credit card, API key or monthly cap」；Free 档 $0 / month、No card required、30 hours refilled daily、DeepSeek V4.1 Flash 15 hrs 或 Flash Fast 10 hrs）+ docs/install（npm install -g freebuff / 网页 / 桌面 / 手机四端）",checked:"2026-12-21"}
+   src:"Freebuff 官方定价页 2026-12-21 curl 原文（「Freebuff is completely free: unlimited usage of powerful coding models funded by ads, with no subscription, credit card, API key or monthly cap」；Free 档 $0 / month、No card required、30 hours refilled daily、DeepSeek V4.1 Flash 15 hrs 或 Flash Fast 10 hrs）+ docs/install（npm install -g freebuff / 网页 / 桌面 / 手机四端）",checked:"2026-12-21"},
+  {n:"云知声 Token Hub U Plan 免费档",cat:"API额度",what:"云知声（Unisound）U Plan 的 Free 档 ¥0/月：每 7 天 2500 积分（另有 5 小时动态窗口 500 积分），可用 U2-Flash 文本、U2-Med 医疗，还白送 U2-ASR 语音识别 8 小时、U2-TTS 语音合成 4 万字符、U2-OCR 文档解析 737.5 万 Tokens、U2-RadiMed 医学影像 47.5 万 Tokens",
+   how:"打开 maas.unisound.com 注册登录 → 进订阅页（token-plan）选 Free「尝试免费 / Try Free」领取，系统自动分配一个 tp- 开头的套餐专属 Key（和按量付费的 sk- Key 不通用）→ base_url 填 https://maas-api.unisound.com/v1，OpenAI 兼容，model 填 u2-flash（语音/OCR 换 u2-asr、u2-tts、u2-ocr）。积分 5 小时窗口和 7 天窗口各自刷新、用不完不结转；只有 U 系列模型走套餐额度，DeepSeek/Kimi/GLM 这些第三方模型要另走按量付费",until:"长期（Free 档为常设免费档位；积分按 5 小时 / 7 天窗口刷新，不结转）",url:"https://maas.unisound.com/token-plan",
+   src:"云知声 Token Hub 官方 U Plan 文档（2026-12-22 渲染实读：Free 每周 2,500 积分、5 小时窗口 500 积分，另含 U2-ASR 8 小时 / U2-TTS 40K 字符 / U2-OCR 7.375M Tokens / U2-RadiMed 475K Tokens）+ 定价页 Free 档标 ￥0/月；文档首页写明 base_url 为 maas-api.unisound.com/v1",checked:"2026-12-22"},
+  {n:"MiniMax Code 每日签到积分",cat:"每日积分",what:"MiniMax 的桌面 Agent 客户端 MiniMax Code：每天签到领 400 积分，连续签到第 4 天和第 7 天单日加码到 1000，满一周累计 4000 积分；积分到账后 30 天内有效，可用于编程、办公和多模态模型的各类任务",
+   how:"下载 MiniMax Code 桌面端（code.minimax.cn，macOS / Windows，另有 CLI 与网页版）→ 登录后在客户端内每日签到领取（不会自动到账，得自己点）→ 积分在「设置 - 用量」里看余额；注意签到积分只有 30 天有效期，攒着不用会过期，且仅限在 MiniMax Code 产品内使用",until:"每天刷新（每日签到 400 积分，连签第 4/7 天各 1000，7 天一轮累计 4000；积分到账后 30 天有效）",url:"https://code.minimax.cn/about",
+   src:"MiniMax Code 官方更新日志 v3.0.58（2026-08-05）原文：「每日签到：每日签到可领取 400 积分，连续签到第 4 天和第 7 天单日奖励加码至 1000 积分；完成一周签到累计可领取 4000 积分。积分到账后 30 天内有效」+ 官网 about 页对照表中「免费使用：每日登录可领取免费积分」（2026-12-22 渲染实读）",checked:"2026-12-22"}
 
 ];
 
