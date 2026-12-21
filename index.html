@@ -963,7 +963,11 @@ const TOOLS=[
   {n:"Bob",why:"单文件1.1MB，Agent建模还能路径追踪",c:"3D创作",m:["3D","Agent"],d:"2.7k★ 的 MIT 开源 3D 建模加路径追踪引擎（12 月 18 日建仓）：单个 1.1MB 静态可执行文件、零依赖，让 Agent 写几行 Bob 脚本建出实体模型，再用 CPU 光线追踪渲出带 HDRI、金属玻璃、景深与镜头效果的照片级图；每个零件回传闭合性/孔洞/体积/是否几乎相碰的检查，Agent 能看错改错。31 个零件基准里平均比 Blender 快 192 倍、比 Sculta 快 1.9 倍；CLI 或 MCP server 都能用，输出 PNG/GIF/视频与 GLB/STL/OBJ。⚠️ 版本 0.1.x，Windows/macOS 需 WSL 或 Docker",u:"https://github.com/bndrwe/bob",r:4,re:"MIT·Agent建模光追",f:1,q:"开源免费",g:"https://github.com/bndrwe/bob",diff:2,zh:3,hot:2},
   {n:"OpenTV",why:"210+短剧模板，Agent编排整条出片线",c:"AI短剧",m:["视频"],d:"1.9k★ 的 Apache-2.0 开源短剧/漫剧工作台（OpenDesign 出品，12 月 14 日建仓）：无限画布加 Electron 桌面端（macOS/Windows 安装包现成），内置 210+ 套短剧、漫剧、数字人口型广告模板，换角色换画风换音色一键复刻；49 个无头 MCP 工具让 Claude Code、Codex、DeepSeek 等 Agent 直接编排分镜、生图生视频、配音口型与 FFmpeg 成片，同一套分镜切英日韩西语配音字幕。可免登录 BYOK 接 631+ 模型，也可订 OpenDesign Go。⚠️ 生成要自备模型 API Key，源码运行需 Node 22.19+ 与 FFmpeg",u:"https://github.com/nexu-io/opentv",r:3,re:"Apache·短剧工作台",f:1,q:"开源免费(自备API Key)",g:"https://github.com/nexu-io/opentv",diff:3,zh:1,hot:2},
   {n:"Caramel-2",why:"Mac离线跑，笑声停顿都能演出来",c:"音频生成",m:["音频"],d:"800★ 的 Apache-2.0 开源语音合成模型（1.1B 参数，12 月 16 日建仓）：在 Apple 芯片 Mac 上离线跑，敲一句台词它就像真人开口——女声男声两个音色、六种语气（正常/思考/开心/兴奋/严肃/喊），会笑、会迟疑结巴，用 <p:200> 这类标记控制停顿；输出 48kHz WAV，Python 流式播放（M3 Pro 约 0.2 秒出声），自带本地网页试听，同一句换 --seed 出多版挑最干净的。模型约 2.4GB，需 4GB 空闲磁盘。⚠️ 目前只有英文，非 Mac 硬件未测试",u:"https://github.com/naklecha/caramel-2",r:3,re:"Apache·本地拟人TTS",f:1,q:"开源免费",g:"https://github.com/naklecha/caramel-2",diff:2,zh:3,hot:2},
-  {n:"Blender-Anything",why:"手机拍段视频，重建真尺寸Blender场景",c:"3D创作",m:["3D","Agent"],d:"1.8k★ 的 MIT 开源 Agent 技能（12 月 16 日建仓）：给 Claude Code 等能读 SKILL.md 的 Agent 一段手机拍的房间视频，它解算相机轨迹、按地砖/砖块/门高换算真实尺寸、在 Blender 5 里重建可编辑场景并匹配原片光线与曝光，最后列出哪些是量出来的、哪些是估的、哪些是猜的（附厘米误差）。/plugin marketplace add TiElixir/blender-anything 安装，脚本都在本地跑。⚠️ 需 Blender 5、ffmpeg、Python 3.10+，看的帧会发给你的模型供应商",u:"https://github.com/TiElixir/blender-anything",r:3,re:"MIT·视频重建场景",f:1,q:"开源免费",g:"https://github.com/TiElixir/blender-anything",diff:3,zh:3,hot:2}
+  {n:"Blender-Anything",why:"手机拍段视频，重建真尺寸Blender场景",c:"3D创作",m:["3D","Agent"],d:"1.8k★ 的 MIT 开源 Agent 技能（12 月 16 日建仓）：给 Claude Code 等能读 SKILL.md 的 Agent 一段手机拍的房间视频，它解算相机轨迹、按地砖/砖块/门高换算真实尺寸、在 Blender 5 里重建可编辑场景并匹配原片光线与曝光，最后列出哪些是量出来的、哪些是估的、哪些是猜的（附厘米误差）。/plugin marketplace add TiElixir/blender-anything 安装，脚本都在本地跑。⚠️ 需 Blender 5、ffmpeg、Python 3.10+，看的帧会发给你的模型供应商",u:"https://github.com/TiElixir/blender-anything",r:3,re:"MIT·视频重建场景",f:1,q:"开源免费",g:"https://github.com/TiElixir/blender-anything",diff:3,zh:3,hot:2},
+  {n:"Origami Studio",why:"Meta开源，macOS拖拽做可交互原型",c:"设计工具",m:["图像"],d:"647★ 的 Apache-2.0 开源交互原型工具（Meta 12 月 16 日把用了十余年的 Origami Studio 开源）：在 macOS 上把界面图层和手势、逻辑、动画节点连成一张图，引擎逐帧求值实时渲染，原型直接在屏幕或 iPhone/iPad 上试手感、当场改；支持从 Figma 粘贴矢量图层、录制导出原型视频、调用相机胶卷/音频/触感/GPS/陀螺仪等原生 API，Origami Viewer 能把 Studio 里的原型实时镜像到手机。官网可免费下载现成安装包，也能 nix run 或源码构建。⚠️ 需 Apple 芯片 Mac 与最新 Xcode，界面无中文",u:"https://origami.design",r:4,re:"Apache·原型设计",f:1,q:"永久免费(开源Apache-2.0)",g:"https://github.com/facebookincubator/origami-oss",diff:2,zh:3,hot:2},
+  {n:"PaperDraw",why:"Agent画论文配图，4版并排挑一张",c:"AI写作",m:["写作","办公"],d:"1.0k★ 的 Apache-2.0 开源论文图表 harness（12 月 16 日建仓）：给 Claude Code、Codex 等 Agent 用，覆盖 LaTeX 论文首图、实验图、实验表和附录图表——首图由四个画手（可来自不同模型家族）独立画，人并排挑一张，再做配色/层次/细节打磨、双模型加脚本校对，最后把图、图注和重画命令装回 LaTeX 源文件；图表用网页、Python 脚本或 LaTeX 表格绘制，输出嵌入字体的矢量 PDF，内置可改的审美偏好说明。⚠️ Python 3.10+，需按 INSTALL.md 装依赖，只面向 LaTeX 论文",u:"https://github.com/xzx34/PaperDraw",r:4,re:"Apache·论文配图",f:1,q:"开源免费(自备模型)",g:"https://github.com/xzx34/PaperDraw",diff:3,zh:1,hot:2},
+  {n:"Baku",why:"给Agent的无头Blender，带MCP回滚",c:"3D创作",m:["3D","Agent"],d:"1.3k★ 的 GPL-3.0 开源无头 Blender（12 月 8 日建仓）：Blender 5.3 常驻后台当 warm daemon，Agent 用受限的 Psychoscript 语言写场景脚本（不写 Python、不装插件），每次改动都能精确回滚并留快照；提供 ba 命令行和 MCP server，支持多会话隔离、按需起 GPU 渲染 worker 跑 EEVEE/Cycles 与贴图烘焙，可流式查看场景变化与预览。一条 curl 装好 CLI、把 skill 拷进 Agent 技能目录即可接上。⚠️ 需 Blender 5.3，GPL-3.0 传染性许可，要先学 Psychoscript 语法",u:"https://github.com/anomalyco/baku",r:4,re:"GPL·无头Blender",f:1,q:"开源免费",g:"https://github.com/anomalyco/baku",diff:3,zh:3,hot:2},
+  {n:"AnyDive",why:"京东开源，语音实时操控电脑和手机",c:"Agent框架",m:["Agent"],d:"693★ 的 Apache-2.0 开源 Anything-Use Agent 框架（京东 Joy Future Academy 出品，12 月 17 日建仓）：把 CUA（操作电脑）和 RUA（操作机器人）放进同一套框架，用语音下指令、随时插话纠正或续跑——流式执行动作、本地检测到你在说话就先暂缓下一次键鼠、被打断时记下已输入字符数、暂停后可只读追问再接着干。有 macOS（Apple 芯片）与 Windows 11 预览版安装包、Android 13+ 真机预览，另带 LIBERO/RoboDojo 机械臂仿真与轨迹评测。⚠️ 要自备支持图片与工具调用的视觉模型 API Key，屏幕截图和语音会发给模型商",u:"https://github.com/jd-opensource/AnyDive",r:4,re:"Apache·语音操控",f:1,q:"开源免费(自备API Key)",g:"https://github.com/jd-opensource/AnyDive",diff:2,zh:1,hot:2}
 ];
 
 // ===== 已停服工具归档 =====
@@ -1208,7 +1212,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 505 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 509 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.5/可灵</a> — 国内直连，45 秒长镜头一次出完 <span class="nb-cat">视频生成</span></li>
@@ -1716,6 +1720,10 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://github.com/nexu-io/opentv" target="_blank" rel="noopener">OpenTV</a> — 210+短剧模板，Agent编排整条出片线 <span class="nb-cat">AI短剧</span></li>
       <li><a href="https://github.com/naklecha/caramel-2" target="_blank" rel="noopener">Caramel-2</a> — Mac离线跑，笑声停顿都能演出来 <span class="nb-cat">音频生成</span></li>
       <li><a href="https://github.com/TiElixir/blender-anything" target="_blank" rel="noopener">Blender-Anything</a> — 手机拍段视频，重建真尺寸Blender场景 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://origami.design" target="_blank" rel="noopener">Origami Studio</a> — Meta开源，macOS拖拽做可交互原型 <span class="nb-cat">设计工具</span></li>
+      <li><a href="https://github.com/xzx34/PaperDraw" target="_blank" rel="noopener">PaperDraw</a> — Agent画论文配图，4版并排挑一张 <span class="nb-cat">AI写作</span></li>
+      <li><a href="https://github.com/anomalyco/baku" target="_blank" rel="noopener">Baku</a> — 给Agent的无头Blender，带MCP回滚 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://github.com/jd-opensource/AnyDive" target="_blank" rel="noopener">AnyDive</a> — 京东开源，语音实时操控电脑和手机 <span class="nb-cat">Agent框架</span></li>
     </ul>
   </section>
 </noscript>
@@ -1725,7 +1733,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 505,
+ "numberOfItems": 509,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4756,6 +4764,30 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 505,
    "name": "Blender-Anything",
    "url": "https://github.com/TiElixir/blender-anything"
+  },
+  {
+   "@type": "ListItem",
+   "position": 506,
+   "name": "Origami Studio",
+   "url": "https://origami.design"
+  },
+  {
+   "@type": "ListItem",
+   "position": 507,
+   "name": "PaperDraw",
+   "url": "https://github.com/xzx34/PaperDraw"
+  },
+  {
+   "@type": "ListItem",
+   "position": 508,
+   "name": "Baku",
+   "url": "https://github.com/anomalyco/baku"
+  },
+  {
+   "@type": "ListItem",
+   "position": 509,
+   "name": "AnyDive",
+   "url": "https://github.com/jd-opensource/AnyDive"
   }
  ]
 }
