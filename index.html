@@ -943,8 +943,12 @@ const TOOLS=[
   {n:"Origami Studio",why:"Meta开源，macOS拖拽做可交互原型",c:"设计工具",m:["图像"],d:"647★ 的 Apache-2.0 开源交互原型工具（Meta 12 月 16 日把用了十余年的 Origami Studio 开源）：在 macOS 上把界面图层和手势、逻辑、动画节点连成一张图，引擎逐帧求值实时渲染，原型直接在屏幕或 iPhone/iPad 上试手感、当场改；支持从 Figma 粘贴矢量图层、录制导出原型视频、调用相机胶卷/音频/触感/GPS/陀螺仪等原生 API，Origami Viewer 能把 Studio 里的原型实时镜像到手机。官网可免费下载现成安装包，也能 nix run 或源码构建。⚠️ 需 Apple 芯片 Mac 与最新 Xcode，界面无中文",u:"https://origami.design",r:4,re:"Apache·原型设计",f:1,q:"永久免费(开源Apache-2.0)",g:"https://github.com/facebookincubator/origami-oss",diff:2,zh:3,hot:2},
   {n:"PaperDraw",why:"Agent画论文配图，4版并排挑一张",c:"AI写作",m:["写作","办公"],d:"1.0k★ 的 Apache-2.0 开源论文图表 harness（12 月 16 日建仓）：给 Claude Code、Codex 等 Agent 用，覆盖 LaTeX 论文首图、实验图、实验表和附录图表——首图由四个画手（可来自不同模型家族）独立画，人并排挑一张，再做配色/层次/细节打磨、双模型加脚本校对，最后把图、图注和重画命令装回 LaTeX 源文件；图表用网页、Python 脚本或 LaTeX 表格绘制，输出嵌入字体的矢量 PDF，内置可改的审美偏好说明。⚠️ Python 3.10+，需按 INSTALL.md 装依赖，只面向 LaTeX 论文",u:"https://github.com/xzx34/PaperDraw",r:4,re:"Apache·论文配图",f:1,q:"开源免费(自备模型)",g:"https://github.com/xzx34/PaperDraw",diff:3,zh:1,hot:2},
   {n:"Baku",why:"给Agent的无头Blender，带MCP回滚",c:"3D创作",m:["3D","Agent"],d:"1.3k★ 的 GPL-3.0 开源无头 Blender（12 月 8 日建仓）：Blender 5.3 常驻后台当 warm daemon，Agent 用受限的 Psychoscript 语言写场景脚本（不写 Python、不装插件），每次改动都能精确回滚并留快照；提供 ba 命令行和 MCP server，支持多会话隔离、按需起 GPU 渲染 worker 跑 EEVEE/Cycles 与贴图烘焙，可流式查看场景变化与预览。一条 curl 装好 CLI、把 skill 拷进 Agent 技能目录即可接上。⚠️ 需 Blender 5.3，GPL-3.0 传染性许可，要先学 Psychoscript 语法",u:"https://github.com/anomalyco/baku",r:4,re:"GPL·无头Blender",f:1,q:"开源免费",g:"https://github.com/anomalyco/baku",diff:3,zh:3,hot:2},
-  {n:"AnyDive",why:"京东开源，语音实时操控电脑和手机",c:"Agent框架",m:["Agent"],d:"693★ 的 Apache-2.0 开源 Anything-Use Agent 框架（京东 Joy Future Academy 出品，12 月 17 日建仓）：把 CUA（操作电脑）和 RUA（操作机器人）放进同一套框架，用语音下指令、随时插话纠正或续跑——流式执行动作、本地检测到你在说话就先暂缓下一次键鼠、被打断时记下已输入字符数、暂停后可只读追问再接着干。有 macOS（Apple 芯片）与 Windows 11 预览版安装包、Android 13+ 真机预览，另带 LIBERO/RoboDojo 机械臂仿真与轨迹评测。⚠️ 要自备支持图片与工具调用的视觉模型 API Key，屏幕截图和语音会发给模型商",u:"https://github.com/jd-opensource/AnyDive",r:4,re:"Apache·语音操控",f:1,q:"开源免费(自备API Key)",g:"https://github.com/jd-opensource/AnyDive",diff:2,zh:1,hot:2}
-];
+  {n:"AnyDive",why:"京东开源，语音实时操控电脑和手机",c:"Agent框架",m:["Agent"],d:"693★ 的 Apache-2.0 开源 Anything-Use Agent 框架（京东 Joy Future Academy 出品，12 月 17 日建仓）：把 CUA（操作电脑）和 RUA（操作机器人）放进同一套框架，用语音下指令、随时插话纠正或续跑——流式执行动作、本地检测到你在说话就先暂缓下一次键鼠、被打断时记下已输入字符数、暂停后可只读追问再接着干。有 macOS（Apple 芯片）与 Windows 11 预览版安装包、Android 13+ 真机预览，另带 LIBERO/RoboDojo 机械臂仿真与轨迹评测。⚠️ 要自备支持图片与工具调用的视觉模型 API Key，屏幕截图和语音会发给模型商",u:"https://github.com/jd-opensource/AnyDive",r:4,re:"Apache·语音操控",f:1,q:"开源免费(自备API Key)",g:"https://github.com/jd-opensource/AnyDive",diff:2,zh:1,hot:2},
+  {n:"HachiMic 哈基麦",c:"音频生成",m:["音频"],d:"193★ 的 Apache-2.0 本地声音工作室（12 月 20 日建仓，全中文）：底子是 Qwen3-TTS，在网页里录或导入 3–20 秒自己的声音就能复刻音色，逐句配音时每句可出两版 A/B 对比挑读法、单句重配并插两秒留白，导出整段 WAV、分句音频、SRT 字幕和脚本；也能让 Agent 走命令行批量生成语音、接成实时语音对话。Mac 走 MLX 1.7B（M5 16GB 实测），Windows 走 CPU/CUDA 0.6B（RTX 3060 6GB 实测），模型与声纹都留在本机。⚠️ 暂不支持 Intel Mac 与 Windows ARM，内置哈基米音色只许个人作品，卖音色包或代配要授权",u:"https://github.com/Hajimi0721owo/HachiMic",r:4,re:"Apache·本地配音",why:"本机复刻音色，逐句配音出字幕",f:1,q:"开源免费",g:"https://github.com/Hajimi0721owo/HachiMic",diff:2,zh:1,hot:2},
+  {n:"HD-2D 地图工坊",c:"3D创作",m:["3D","Agent"],d:"267★ 的 MIT Agent 技能（12 月 20 日建仓，全中文）：跟 AI 编程助手说一句想法，先出几种路线差别大的布局方案，选定后生成能在浏览器里离线试走的 3D 白模，自带离线 Three.js 组件和七套 Godot 灯光；再用六阶段提示词做精模与像素贴图，还能从画面返修排查已有场景。装法是把 skills 里的文件夹拷进 Agent 技能目录，试走白模需 Node.js 18+。⚠️ 要配能读技能的编程 Agent（Codex 等），精修阶段要自己动 Blender/Godot",u:"https://github.com/Return7-T/hd2d-world-builder",r:4,re:"一句话出地图白模",why:"一句话出能走的 HD-2D 白模",f:1,q:"开源免费",g:"https://github.com/Return7-T/hd2d-world-builder",diff:2,zh:1,hot:2},
+  {n:"Mazat",c:"3D创作",m:["3D"],d:"169★ 的 MIT 浏览器 Q 版/动漫 3D 角色编辑器（12 月 17 日建仓）：从模板起步或新建，换发型、服装和配色，对比卡通着色与游戏机位下的观感；存成可继续编辑的 .avatar.json，导出带骨骼的 VRM 1.0 直接进 Unity/Unreal/Godot/Three.js/Blender，也能把角色丢进示例场景试走；Windows/macOS 有桌面包，还能把一个角色连同一串改动交给 AI agent 批量出 NPC 变体。⚠️ 界面只有英文",u:"https://mazat.maravilla.fun/",r:4,re:"浏览器捏动漫角色",why:"浏览器捏 Q 版角色，导出带骨 VRM",f:1,q:"开源免费",g:"https://github.com/maravillalabs/mazat",diff:2,zh:3,hot:2},
+  {n:"html-canvas",c:"设计工具",m:["图像"],d:"272★ 的 MIT 本地 HTML 原型对比板（12 月 19 日建仓）：把文件夹里每个 HTML 版本平铺到一块画布上，双击并排对比多个方案，直接在画布上钉粉色批注，批注再喂给正在用的编程 Agent 改下一版；查看器是简体中文、无构建依赖，npx --yes github:tt-a1i/html-canvas ./prototypes 就开，也能当 Agent 技能装进 Codex/Claude Code。⚠️ 需 Node.js 22+，批注要自己交给 Agent 才会改",u:"https://github.com/tt-a1i/html-canvas",r:4,re:"MIT·原型对比板",why:"HTML 原型并排比，批注喂回 Agent",f:1,q:"开源免费",g:"https://github.com/tt-a1i/html-canvas",diff:2,zh:2,hot:2},
+  {n:"Mureka V9.6",c:"音频生成",m:["音频"],d:"昆仑万维 12 月 22 日发布的旗舰 AI 音乐模型：Artificial Analysis 盲测人声歌曲榜 Elo 一次涨 67 分重回全球第一、器乐榜第二；官网可直接一句话出一首歌，也支持写词、AI 歌手与 MIDI 人声、Remix。免费档每天约 50 积分额度，用完可自行订阅。⚠️ 创作页模型下拉目前仍显示 V9.5，V9.6 以官方发布为准",u:"https://www.mureka.ai/",r:4,re:"国产音乐榜一",why:"AA 人声榜第一，一句话出整首歌",f:1,q:"每天约50积分",diff:1,zh:1,hot:3}];
 
 // ===== 已停服工具归档 =====
 const ARCHIVED=[
@@ -1188,7 +1192,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 509 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 514 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.5/可灵</a> — 国内直连，45 秒长镜头一次出完 <span class="nb-cat">视频生成</span></li>
@@ -1700,6 +1704,11 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://github.com/xzx34/PaperDraw" target="_blank" rel="noopener">PaperDraw</a> — Agent画论文配图，4版并排挑一张 <span class="nb-cat">AI写作</span></li>
       <li><a href="https://github.com/anomalyco/baku" target="_blank" rel="noopener">Baku</a> — 给Agent的无头Blender，带MCP回滚 <span class="nb-cat">3D创作</span></li>
       <li><a href="https://github.com/jd-opensource/AnyDive" target="_blank" rel="noopener">AnyDive</a> — 京东开源，语音实时操控电脑和手机 <span class="nb-cat">Agent框架</span></li>
+      <li><a href="https://github.com/Hajimi0721owo/HachiMic" target="_blank" rel="noopener">HachiMic 哈基麦</a> — 本机复刻音色，逐句配音出字幕 <span class="nb-cat">音频生成</span></li>
+      <li><a href="https://github.com/Return7-T/hd2d-world-builder" target="_blank" rel="noopener">HD-2D 地图工坊</a> — 一句话出能走的 HD-2D 白模 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://mazat.maravilla.fun/" target="_blank" rel="noopener">Mazat</a> — 浏览器捏 Q 版角色，导出带骨 VRM <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://github.com/tt-a1i/html-canvas" target="_blank" rel="noopener">html-canvas</a> — HTML 原型并排比，批注喂回 Agent <span class="nb-cat">设计工具</span></li>
+      <li><a href="https://www.mureka.ai/" target="_blank" rel="noopener">Mureka V9.6</a> — AA 人声榜第一，一句话出整首歌 <span class="nb-cat">音频生成</span></li>
     </ul>
   </section>
 </noscript>
@@ -1709,7 +1718,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 509,
+ "numberOfItems": 514,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4764,6 +4773,36 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 509,
    "name": "AnyDive",
    "url": "https://github.com/jd-opensource/AnyDive"
+  },
+  {
+   "@type": "ListItem",
+   "position": 510,
+   "name": "HachiMic 哈基麦",
+   "url": "https://github.com/Hajimi0721owo/HachiMic"
+  },
+  {
+   "@type": "ListItem",
+   "position": 511,
+   "name": "HD-2D 地图工坊",
+   "url": "https://github.com/Return7-T/hd2d-world-builder"
+  },
+  {
+   "@type": "ListItem",
+   "position": 512,
+   "name": "Mazat",
+   "url": "https://mazat.maravilla.fun/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 513,
+   "name": "html-canvas",
+   "url": "https://github.com/tt-a1i/html-canvas"
+  },
+  {
+   "@type": "ListItem",
+   "position": 514,
+   "name": "Mureka V9.6",
+   "url": "https://www.mureka.ai/"
   }
  ]
 }
