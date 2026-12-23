@@ -956,7 +956,12 @@ const TOOLS=[
   {n:"HD-2D 地图工坊",c:"3D创作",m:["3D","Agent"],d:"267★ 的 MIT Agent 技能（12 月 20 日建仓，全中文）：跟 AI 编程助手说一句想法，先出几种路线差别大的布局方案，选定后生成能在浏览器里离线试走的 3D 白模，自带离线 Three.js 组件和七套 Godot 灯光；再用六阶段提示词做精模与像素贴图，还能从画面返修排查已有场景。装法是把 skills 里的文件夹拷进 Agent 技能目录，试走白模需 Node.js 18+。⚠️ 要配能读技能的编程 Agent（Codex 等），精修阶段要自己动 Blender/Godot",u:"https://github.com/Return7-T/hd2d-world-builder",r:4,re:"一句话出地图白模",why:"一句话出能走的 HD-2D 白模",f:1,q:"开源免费",g:"https://github.com/Return7-T/hd2d-world-builder",diff:2,zh:1,hot:2},
   {n:"Mazat",c:"3D创作",m:["3D"],d:"169★ 的 MIT 浏览器 Q 版/动漫 3D 角色编辑器（12 月 17 日建仓）：从模板起步或新建，换发型、服装和配色，对比卡通着色与游戏机位下的观感；存成可继续编辑的 .avatar.json，导出带骨骼的 VRM 1.0 直接进 Unity/Unreal/Godot/Three.js/Blender，也能把角色丢进示例场景试走；Windows/macOS 有桌面包，还能把一个角色连同一串改动交给 AI agent 批量出 NPC 变体。⚠️ 界面只有英文",u:"https://mazat.maravilla.fun/",r:4,re:"浏览器捏动漫角色",why:"浏览器捏 Q 版角色，导出带骨 VRM",f:1,q:"开源免费",g:"https://github.com/maravillalabs/mazat",diff:2,zh:3,hot:2},
   {n:"html-canvas",c:"设计工具",m:["图像"],d:"272★ 的 MIT 本地 HTML 原型对比板（12 月 19 日建仓）：把文件夹里每个 HTML 版本平铺到一块画布上，双击并排对比多个方案，直接在画布上钉粉色批注，批注再喂给正在用的编程 Agent 改下一版；查看器是简体中文、无构建依赖，npx --yes github:tt-a1i/html-canvas ./prototypes 就开，也能当 Agent 技能装进 Codex/Claude Code。⚠️ 需 Node.js 22+，批注要自己交给 Agent 才会改",u:"https://github.com/tt-a1i/html-canvas",r:4,re:"MIT·原型对比板",why:"HTML 原型并排比，批注喂回 Agent",f:1,q:"开源免费",g:"https://github.com/tt-a1i/html-canvas",diff:2,zh:2,hot:2},
-  {n:"Mureka V9.6",c:"音频生成",m:["音频"],d:"昆仑万维 12 月 22 日发布的旗舰 AI 音乐模型：Artificial Analysis 盲测人声歌曲榜 Elo 一次涨 67 分重回全球第一、器乐榜第二；官网可直接一句话出一首歌，也支持写词、AI 歌手与 MIDI 人声、Remix。免费档每天约 50 积分额度，用完可自行订阅。⚠️ 创作页模型下拉目前仍显示 V9.5，V9.6 以官方发布为准",u:"https://www.mureka.ai/",r:4,re:"国产音乐榜一",why:"AA 人声榜第一，一句话出整首歌",f:1,q:"每天约50积分",diff:1,zh:1,hot:3}];
+  {n:"Mureka V9.6",c:"音频生成",m:["音频"],d:"昆仑万维 12 月 22 日发布的旗舰 AI 音乐模型：Artificial Analysis 盲测人声歌曲榜 Elo 一次涨 67 分重回全球第一、器乐榜第二；官网可直接一句话出一首歌，也支持写词、AI 歌手与 MIDI 人声、Remix。免费档每天约 50 积分额度，用完可自行订阅。⚠️ 创作页模型下拉目前仍显示 V9.5，V9.6 以官方发布为准",u:"https://www.mureka.ai/",r:4,re:"国产音乐榜一",why:"AA 人声榜第一，一句话出整首歌",f:1,q:"每天约50积分",diff:1,zh:1,hot:3},
+  {n:"Cinetic Studio",why:"Agent 写脚本出片，自带配乐音效",c:"视频编辑",m:["视频","Agent"],d:"11.2k★ 的 MIT 开源发布片技能（v3.0.0，12 月 16 日发版，当天挤进 GitHub 趋势日榜前 20）：给 Claude Code / Codex 一段 brief（产品发布、功能演示、更新预告、解释片），它先写脚本并按拍子排练台词，再逐镜画画面、自己配乐配音效，最后在本机渲染成片；附带 Studio 导演指南（8 种合成特效、字距基线测量、节奏复盘）和 Cinetic 2 的 Remotion 套件，npx skills add 或插件市场即可装。⚠️ 画面全是代码画的、出不了实拍；要 Python 3.10+ 与带 libx264 的 FFmpeg，还要自备能读技能的编程 Agent",u:"https://github.com/Leonxlnx/cinetic",r:4,re:"MIT·发布片技能",f:1,q:"开源免费(自备Agent)",g:"https://github.com/Leonxlnx/cinetic",diff:3,zh:3,hot:2},
+  {n:"givemotion",why:"改一处只重渲一两秒，盲评赢 Remotion",c:"视频编辑",m:["视频"],d:"MIT 开源的 Agent 视频引擎（0.1.9，2026 年 11 月建仓，605★）：Agent 把片子写成一个 HTML/CSS/JS 页面，引擎在无头 Chrome 里按虚拟时钟逐帧录制、再用 ffmpeg 拼成 MP4；每 1–2 秒一段带指纹，改一处只重渲受影响的片段、结果逐字节可复现；自带 check 查文字被裁/重叠/节奏，snapshot 抽帧让 Agent 自查；剪纸、合成波、轴测、3D 图表、像素风等 12 种风格各附样片与完整 prompt。作者公开的盲评第 8 轮均分 7.61，高于 Remotion 6.94 与 HyperFrames 6.75，写的代码约为对手三分之一。⚠️ 要 Node 20+ 与 ffmpeg；不做实拍，只出设计感动效",u:"https://givemotion.org",r:4,re:"MIT·逐帧可复现",f:1,q:"开源免费",g:"https://github.com/givemotion/givemotion",diff:2,zh:3,hot:1},
+  {n:"anarlog",why:"不进会议室也能记笔记，数据留本机",c:"办公效率",m:["办公"],d:"13.5k★ 的 MIT 开源 AI 会议笔记（macOS/Windows/Linux，前身 Hyprnote）：不派机器人加入会议，直接录设备音频、可本机转写，笔记与录音默认存本地 SQLite；免费档就能用本地模型或自带 STT/AI Key，另带本地 API、CLI、MCP 与 webhooks 接自己的 Agent；Pro（14 美元/人/月）才加云端转写、系统级听写、同步与协作。⚠️ 界面只有英文，免费档不含云端转写与听写，录音前须先征得与会者同意",u:"https://anarlog.so",r:4,re:"MIT·本地会议笔记",f:1,q:"免费本地版(BYOK)",g:"https://github.com/fastrepl/anarlog",diff:1,zh:3,hot:2},
+  {n:"Luna 同传",why:"会议语音实时出双语字幕和译文语音",c:"音频处理",m:["音频"],d:"8.7k★ 的 Apache-2.0 开源实时同传（VUI Labs，v0.3.4）：边听边出原文转写、译文字幕与译文语音，支持语音克隆与热词；Web / iOS / macOS（可抓系统音频、悬浮双语字幕）/ Android 四个客户端，接 Zoom、腾讯会议、网课直播都行；官方 App 装上就能用，也可 Docker 自部署，BYOK 支持 Luna API / OpenAI Realtime / Gemini Live / Qwen LiveTranslate。⚠️ 注册约送 10 分钟同传额度，之后走订阅或自备 Key；自部署无需 GPU 但要自己配 Key",u:"https://simultrans.lunalabs.cn/welcome/?lang=zh-CN",r:4,re:"Apache·实时同传",f:1,q:"注册送约10分钟额度",g:"https://github.com/VUILabsAI/Luna-Translator",diff:1,zh:1,hot:2}
+];
 
 // ===== 已停服工具归档 =====
 const ARCHIVED=[
@@ -1200,7 +1205,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 514 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 518 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.5/可灵</a> — 国内直连，45 秒长镜头一次出完 <span class="nb-cat">视频生成</span></li>
@@ -1717,6 +1722,10 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://mazat.maravilla.fun/" target="_blank" rel="noopener">Mazat</a> — 浏览器捏 Q 版角色，导出带骨 VRM <span class="nb-cat">3D创作</span></li>
       <li><a href="https://github.com/tt-a1i/html-canvas" target="_blank" rel="noopener">html-canvas</a> — HTML 原型并排比，批注喂回 Agent <span class="nb-cat">设计工具</span></li>
       <li><a href="https://www.mureka.ai/" target="_blank" rel="noopener">Mureka V9.6</a> — AA 人声榜第一，一句话出整首歌 <span class="nb-cat">音频生成</span></li>
+      <li><a href="https://github.com/Leonxlnx/cinetic" target="_blank" rel="noopener">Cinetic Studio</a> — Agent 写脚本出片，自带配乐音效 <span class="nb-cat">视频编辑</span></li>
+      <li><a href="https://givemotion.org" target="_blank" rel="noopener">givemotion</a> — 改一处只重渲一两秒，盲评赢 Remotion <span class="nb-cat">视频编辑</span></li>
+      <li><a href="https://anarlog.so" target="_blank" rel="noopener">anarlog</a> — 不进会议室也能记笔记，数据留本机 <span class="nb-cat">办公效率</span></li>
+      <li><a href="https://simultrans.lunalabs.cn/welcome/?lang=zh-CN" target="_blank" rel="noopener">Luna 同传</a> — 会议语音实时出双语字幕和译文语音 <span class="nb-cat">音频处理</span></li>
     </ul>
   </section>
 </noscript>
@@ -1726,7 +1735,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 514,
+ "numberOfItems": 518,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4811,6 +4820,30 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 514,
    "name": "Mureka V9.6",
    "url": "https://www.mureka.ai/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 515,
+   "name": "Cinetic Studio",
+   "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+   "@type": "ListItem",
+   "position": 516,
+   "name": "givemotion",
+   "url": "https://givemotion.org"
+  },
+  {
+   "@type": "ListItem",
+   "position": 517,
+   "name": "anarlog",
+   "url": "https://anarlog.so"
+  },
+  {
+   "@type": "ListItem",
+   "position": 518,
+   "name": "Luna 同传",
+   "url": "https://simultrans.lunalabs.cn/welcome/?lang=zh-CN"
   }
  ]
 }
