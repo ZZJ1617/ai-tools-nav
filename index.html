@@ -976,7 +976,11 @@ const TOOLS=[
   {n:"Cinetic Studio",why:"Agent 写脚本出片，自带配乐音效",c:"视频编辑",m:["视频","Agent"],d:"11.2k★ 的 MIT 开源发布片技能（v3.0.0，12 月 16 日发版，当天挤进 GitHub 趋势日榜前 20）：给 Claude Code / Codex 一段 brief（产品发布、功能演示、更新预告、解释片），它先写脚本并按拍子排练台词，再逐镜画画面、自己配乐配音效，最后在本机渲染成片；附带 Studio 导演指南（8 种合成特效、字距基线测量、节奏复盘）和 Cinetic 2 的 Remotion 套件，npx skills add 或插件市场即可装。⚠️ 画面全是代码画的、出不了实拍；要 Python 3.10+ 与带 libx264 的 FFmpeg，还要自备能读技能的编程 Agent",u:"https://github.com/Leonxlnx/cinetic",r:4,re:"MIT·发布片技能",f:1,q:"开源免费(自备Agent)",g:"https://github.com/Leonxlnx/cinetic",diff:3,zh:3,hot:2},
   {n:"givemotion",why:"改一处只重渲一两秒，盲评赢 Remotion",c:"视频编辑",m:["视频"],d:"MIT 开源的 Agent 视频引擎（0.1.9，2026 年 11 月建仓，605★）：Agent 把片子写成一个 HTML/CSS/JS 页面，引擎在无头 Chrome 里按虚拟时钟逐帧录制、再用 ffmpeg 拼成 MP4；每 1–2 秒一段带指纹，改一处只重渲受影响的片段、结果逐字节可复现；自带 check 查文字被裁/重叠/节奏，snapshot 抽帧让 Agent 自查；剪纸、合成波、轴测、3D 图表、像素风等 12 种风格各附样片与完整 prompt。作者公开的盲评第 8 轮均分 7.61，高于 Remotion 6.94 与 HyperFrames 6.75，写的代码约为对手三分之一。⚠️ 要 Node 20+ 与 ffmpeg；不做实拍，只出设计感动效",u:"https://givemotion.org",r:4,re:"MIT·逐帧可复现",f:1,q:"开源免费",g:"https://github.com/givemotion/givemotion",diff:2,zh:3,hot:1},
   {n:"anarlog",why:"不进会议室也能记笔记，数据留本机",c:"办公效率",m:["办公"],d:"13.5k★ 的 MIT 开源 AI 会议笔记（macOS/Windows/Linux，前身 Hyprnote）：不派机器人加入会议，直接录设备音频、可本机转写，笔记与录音默认存本地 SQLite；免费档就能用本地模型或自带 STT/AI Key，另带本地 API、CLI、MCP 与 webhooks 接自己的 Agent；Pro（14 美元/人/月）才加云端转写、系统级听写、同步与协作。⚠️ 界面只有英文，免费档不含云端转写与听写，录音前须先征得与会者同意",u:"https://anarlog.so",r:4,re:"MIT·本地会议笔记",f:1,q:"免费本地版(BYOK)",g:"https://github.com/fastrepl/anarlog",diff:1,zh:3,hot:2},
-  {n:"Luna 同传",why:"会议语音实时出双语字幕和译文语音",c:"音频处理",m:["音频"],d:"8.7k★ 的 Apache-2.0 开源实时同传（VUI Labs，v0.3.4）：边听边出原文转写、译文字幕与译文语音，支持语音克隆与热词；Web / iOS / macOS（可抓系统音频、悬浮双语字幕）/ Android 四个客户端，接 Zoom、腾讯会议、网课直播都行；官方 App 装上就能用，也可 Docker 自部署，BYOK 支持 Luna API / OpenAI Realtime / Gemini Live / Qwen LiveTranslate。⚠️ 注册约送 10 分钟同传额度，之后走订阅或自备 Key；自部署无需 GPU 但要自己配 Key",u:"https://simultrans.lunalabs.cn/welcome/?lang=zh-CN",r:4,re:"Apache·实时同传",f:1,q:"注册送约10分钟额度",g:"https://github.com/VUILabsAI/Luna-Translator",diff:1,zh:1,hot:2}
+  {n:"Luna 同传",why:"会议语音实时出双语字幕和译文语音",c:"音频处理",m:["音频"],d:"8.7k★ 的 Apache-2.0 开源实时同传（VUI Labs，v0.3.4）：边听边出原文转写、译文字幕与译文语音，支持语音克隆与热词；Web / iOS / macOS（可抓系统音频、悬浮双语字幕）/ Android 四个客户端，接 Zoom、腾讯会议、网课直播都行；官方 App 装上就能用，也可 Docker 自部署，BYOK 支持 Luna API / OpenAI Realtime / Gemini Live / Qwen LiveTranslate。⚠️ 注册约送 10 分钟同传额度，之后走订阅或自备 Key；自部署无需 GPU 但要自己配 Key",u:"https://simultrans.lunalabs.cn/welcome/?lang=zh-CN",r:4,re:"Apache·实时同传",f:1,q:"注册送约10分钟额度",g:"https://github.com/VUILabsAI/Luna-Translator",diff:1,zh:1,hot:2},
+  {n:"C++ 3D Styles",why:"630种C++3D风格，Agent照抄出片",c:"视频生成",m:["视频"],d:"2.9k★ 的 MIT 开源代码出片风格库（12 月 11 日建仓）：630 个六秒短片加 16 部完整影片，每款都附「这个质感怎么来」的配方和能直接编译的 C++ 代码——雨夜湿街、电车倒影、水波纹、玻璃与粒子都在内；配套 Code to Video (C++) 技能装进 Codex/Claude Code 后，你说一段故事，Agent 先推荐 2-3 款风格，再照那款的 C++ 改场景，渲染预览、自查画面与声音，最后交 MP4 和能继续改的代码。⚠️ 出的是代码渲染的 3D 画面，不是实拍；渲染要 C++20 编译器(clang++)与带 libx264 的 FFmpeg；风格浏览页挂在 chatgpt.site 子域，打不开就用仓库里的离线库(1.1GB)",u:"https://cpp-3d-styles.petergostev.chatgpt.site/",r:4,re:"MIT·630风格库",f:1,q:"开源免费(自备Agent)",g:"https://github.com/petergpt/cpp-3d-styles",diff:3,zh:3,hot:2},
+  {n:"Spellcast3d",why:"本地批量出游戏级低模加PBR贴图",c:"3D创作",m:["3D"],d:"534★ 的 AGPL-3.0 本地 3D 资产流水线（Windows/Linux，浏览器里操作）：把多张角色或道具图按阶段批量推进——图生高模(Pixal3D)、可选精修(Direct3D-V3/Hi3D)、八向重绘贴图、自动拓扑(TriFlow/LATO.2/Instant Meshes)、再烘焙回低模，每个资产同时给低模与高模的 GLB/FBX/OBJ 和 PBR 贴图；内置 Qwen-Image 2.1 Turbo 出图与可平铺贴图，模型每阶段只加载一次，同时做多个资产越省时间。⚠️ 要 NVIDIA 8GB 显存(10 系以上)、16GB 内存、约 103GB 磁盘，首次下载模型 30-90 分钟；各部分许可不同，商用前先看仓库的许可清单",u:"https://spellcast3d.com",r:4,re:"AGPL·本地3D流水线",f:1,q:"开源免费",g:"https://github.com/IgorAherne/Spellcast3d",diff:3,zh:3,hot:2},
+  {n:"Inkworks",why:"工程图风3D原理演示页，能拖能播",c:"3D创作",m:["3D","Agent"],d:"1.2k★ 的 MIT Agent 技能（11 月 25 日建仓）：让 Claude Code / Codex / Cursor 等把「汽车发动机怎么工作」「打气筒怎么打气」这类问题做成一页可交互的 3D 原理演示——浅灰零件配墨线描边、带编号标注和工程图纸边框，读者能暂停、单步走完一个冲程、拖周期图表、调油门并旋转视角；零件全是 three.js 图元拼的、运动由同一个驱动角算出，没有模型文件也没有视频，所以单步、慢放和拖动永远精确。npx skills add Moh4696/inkworks-skill 一行装，另附 smoke 自检与 60fps 走查录制、按逐帧状态合成音轨的工具。⚠️ 要 Node 22.20+ 或跑安装脚本，需自备能读技能的编程 Agent；只适合有循环周期的机械结构，不适合人物与风景",u:"https://github.com/Moh4696/inkworks-skill",r:4,re:"MIT·工程图演示",f:1,q:"开源免费(自备Agent)",g:"https://github.com/Moh4696/inkworks-skill",diff:2,zh:3,hot:2},
+  {n:"FLiTo",why:"单图一步出3D，Mac 上 3.2 秒",c:"3D创作",m:["3D"],d:"Apple 开源的图像生 3D 模型（544★，ICLR 2027 论文，12 月 15 日放代码）：一步就把单张图变成 3D——B200 上 0.2 秒、MacBook M5 Max 上 3.2 秒，输出带视角相关外观的 3D 高斯点并可解码成网格；仓库给交互式 demo、蒸馏训练配方，以及它依赖的 LiTo 分词器与生成器代码，Hugging Face 上有 apple/FLiTo 权重。⚠️ demo 只支持 macOS 14+ Apple 芯片或 Linux 加 NVIDIA 显卡，训练环境按 A100/H100/B200 写；许可证是 Apple 示例代码许可（个人非独占），偏研究性质，离商用管线还有距离",u:"https://apple-aiml-research.github.io/ml-flito/",r:3,re:"Apple·一步图生3D",f:1,q:"开源免费",g:"https://github.com/apple-aiml-research/ml-flito",diff:3,zh:3,hot:2}
 ];
 
 // ===== 已停服工具归档 =====
@@ -1221,7 +1225,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 518 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 522 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.5/可灵</a> — 国内直连，45 秒长镜头一次出完 <span class="nb-cat">视频生成</span></li>
@@ -1742,6 +1746,10 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://givemotion.org" target="_blank" rel="noopener">givemotion</a> — 改一处只重渲一两秒，盲评赢 Remotion <span class="nb-cat">视频编辑</span></li>
       <li><a href="https://anarlog.so" target="_blank" rel="noopener">anarlog</a> — 不进会议室也能记笔记，数据留本机 <span class="nb-cat">办公效率</span></li>
       <li><a href="https://simultrans.lunalabs.cn/welcome/?lang=zh-CN" target="_blank" rel="noopener">Luna 同传</a> — 会议语音实时出双语字幕和译文语音 <span class="nb-cat">音频处理</span></li>
+      <li><a href="https://cpp-3d-styles.petergostev.chatgpt.site/" target="_blank" rel="noopener">C++ 3D Styles</a> — 630种C++3D风格，Agent照抄出片 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://spellcast3d.com" target="_blank" rel="noopener">Spellcast3d</a> — 本地批量出游戏级低模加PBR贴图 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://github.com/Moh4696/inkworks-skill" target="_blank" rel="noopener">Inkworks</a> — 工程图风3D原理演示页，能拖能播 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://apple-aiml-research.github.io/ml-flito/" target="_blank" rel="noopener">FLiTo</a> — 单图一步出3D，Mac 上 3.2 秒 <span class="nb-cat">3D创作</span></li>
     </ul>
   </section>
 </noscript>
@@ -1751,7 +1759,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 518,
+ "numberOfItems": 522,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4860,6 +4868,30 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 518,
    "name": "Luna 同传",
    "url": "https://simultrans.lunalabs.cn/welcome/?lang=zh-CN"
+  },
+  {
+   "@type": "ListItem",
+   "position": 519,
+   "name": "C++ 3D Styles",
+   "url": "https://cpp-3d-styles.petergostev.chatgpt.site/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 520,
+   "name": "Spellcast3d",
+   "url": "https://spellcast3d.com"
+  },
+  {
+   "@type": "ListItem",
+   "position": 521,
+   "name": "Inkworks",
+   "url": "https://github.com/Moh4696/inkworks-skill"
+  },
+  {
+   "@type": "ListItem",
+   "position": 522,
+   "name": "FLiTo",
+   "url": "https://apple-aiml-research.github.io/ml-flito/"
   }
  ]
 }
