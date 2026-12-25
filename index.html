@@ -364,32 +364,8 @@ function toggleTheme(){
 
 // ===== 热点（结构化） =====
 const HOTSPOT={
-  "date": "12月24日 19:05更新",
+  "date": "12月25日 08:20更新",
   "items": [
-    {
-      "t": "🌏",
-      "h": "腾讯混元 Hy World 3：一图生成可编辑3D世界",
-      "d": "腾讯混元 12 月 22 日在官方渠道发布世界模型 Hy World 3：输入一段文字、一张或多张参考图，或一幅全景图，就能生成可漫游、可编辑的三维世界，官方已公布在线体验入口。技术路线上先生成一张 8K 分辨率全景图，再合成不同视角的画面，靠基于相机索引的旋转位置编码（Camera-indexed RoPE）认出此前出现过的视角，相隔数百帧也能对齐，减少多视角之间的一致性问题；初始 3D 高斯场景只需一次前向传播，再用修复后的全景图做优化，压低模糊和重影。物体级编辑靠把物体与背景分离后交给混元 3D 生成模型 Hy3D 生成带纹理的网格，再由编程智能体结合多个视角微调摆放位置——例如直接在 Blender 里挪动一把椅子，不必重建整个房间。还支持用 Agent 辅助拆分场景组件、替换 3D 资产。上一代 Hy World 2.0 是 4 月发布并开源的版本，本次未提及开源。适合游戏/影视场景搭建、3D 资产复用和需要可编辑空间的创作流程。",
-      "params": "12月22日发布 · 文字/单图/多图/全景图→可漫游可编辑3D世界 · 8K全景+相机索引RoPE · 一次前向出3D高斯场景 · 物体单独编辑（Blender） · Agent拆组件换资产 · 已公布在线体验入口",
-      "scene": "3D世界生成 · 场景漫游 · 游戏场景 · 3D编辑",
-      "link": "https://www.ithome.com/1/045/892.htm"
-    },
-    {
-      "t": "🧊",
-      "h": "Claude 3D Builds：一句话生成可打印3D模型",
-      "d": "Anthropic 12 月 22 日（当地时间 21 日）随 Claude Opus 5.6、Sonnet 5.6 推出「3D Builds」交互式内容类型：像此前生成表格、幻灯片那样，用一句话描述想要的物件，Claude 就生成可交互、可编辑的 3D 模型，能分享，也能导出到独立 CAD 软件继续处理，还可导出 STL、3MF、STEP 直接进家用 3D 打印机。模型能做应力测试，估算零件会在哪里弯折或断裂；官方示例提示词是「设计一只有翅膀的独角兽，推动时能迈步、能扇翅膀，齿轮露在外面，不用电机，并确保家用 3D 打印机打得出来」。Unity 用 Opus 5.6 预发布版给蒙特利尔办公室做了一个可实时渲染的 3D 场景。配套的 Opus 5.6 在 FrontierCode 2.0 拿 57.6%、Terminal-Bench 4.1 拿 73%、Artificial Analysis 智能指数 65 登顶，价格与 5.5 持平（每百万 token $4/$20）；Sonnet 5.6 成为免费版默认模型。3D Builds 面向 Pro、Max、Ultra 套餐，网页、桌面端和 iOS/Android 都能用。适合 3D 打印、玩具零件设计与前期建模。",
-      "params": "12月22日发布 · 描述/照片/草图/CAD→可交互3D模型 · 应力测试 · 导出STL/3MF/STEP · Pro/Max/Ultra · Opus 5.6 $4/$20 同价",
-      "scene": "3D建模 · 3D打印 · 工业设计",
-      "link": "https://tech.ifeng.com/c/8z3THjnZYLa"
-    },
-    {
-      "t": "🧰",
-      "h": "Luma Build：一句话造出自己的创作小工具",
-      "d": "Luma Labs 12 月 22 日凌晨上线 Luma Build 测试版：在 Luma 画布上描述你想要的创作工具，Luma 的智能体直接把它做出来，不用写代码、不用等，做好的应用能装进画布、分享、被别人 remix，也能和别的应用串起来。官方市场已有几款能直接用的：Blockout Buddy（3D 预演：在画布上搭景、给相机和演员做动画、切镜头并生成视频）、Timeline Editor（多轨剪辑：把画布上的视频/图片/音频拖进时间线，裁剪、拆分、加转场字幕标题并导出）、Motion Studio（让图片动起来）、Image Editor（分层修图，AI 填充、去物、扩图、抠图、放大，导出分层 PSD/PNG/JPEG/SVG/PDF）。支持多人实时协作，默认开放、不锁定。适合想把重复流程做成一键工具的短视频、设计和广告团队。",
-      "params": "12月22日凌晨 beta · 一句话生成创作应用 · 画布内串联 · 社区市场可 remix · 多人实时协作",
-      "scene": "创作工具 · 视频剪辑 · 3D预演 · 图像编辑",
-      "link": "https://lumalabs.ai/build"
-    },
     {
       "t": "🎮",
       "h": "Perplexity 上线游戏开发环境",
@@ -413,6 +389,14 @@ const HOTSPOT={
       "params": "12月24日发布 · 1B DiT 零样本歌声+乐器合成 · 短参考音色克隆 · MIDI/F0 双控制 · 蒸馏版 30 秒音频约 290ms · Mureka Studio 的 AI Singer 已用上",
       "scene": "歌声合成 · 音乐创作 · 音色克隆 · 乐器渲染",
       "link": "https://36kr.com/p/4125840865202697"
+    },
+    {
+      "t": "🧱",
+      "h": "OpenRouter 上线 3D 生成 API：文图直接出 GLB",
+      "d": "OpenRouter 12 月 25 日 00:21（北京时间）官宣 3D Generation API 进入 Alpha：一个接口就能把文字描述或参考图异步生成 3D 资产。流程是先 POST 提交任务、轮询状态、再从短期签名链接下载 .glb 模型。首发模型是腾讯混元 Hunyuan3D 3.6（tencent/hy-3d-3.6，模型本身 11 月 27 日已发布），支持文生 3D（提示词最长 1024 字符）与图生 3D（PNG/JPEG，单图 4MB 以内、边长 128-5000 像素），还能额外传 back/left/right 三个视角的参考图；enable_pbr 可生成 PBR 材质，face_count 可在 3000 到 150 万面之间调节，输出默认 GLB。官方同时开了 3D Playground，不写代码也能在网页里试。Alpha 阶段端点、参数、定价和限流都可能变动，且只在 Global 区域可用；官方说更多 3D 模型即将上线。适合游戏资产、3D 打印、电商建模和短视频道具的三维素材生产。",
+      "params": "12月25日 00:21发布 · 3D Generation API（Alpha）· 文/图→GLB 异步生成 · 首发腾讯混元 HY 3D 3.6 · PBR材质 · 3000-150万面 · 多视角参考 · 3D Playground 可网页直接试",
+      "scene": "3D生成 · 游戏资产 · 3D打印 · 电商建模",
+      "link": "https://openrouter.ai/docs/guides/overview/multimodal/3d-generation"
     }
   ]
 };
