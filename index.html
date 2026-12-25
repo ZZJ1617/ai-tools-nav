@@ -980,7 +980,11 @@ const TOOLS=[
   {n:"C++ 3D Styles",why:"630种C++3D风格，Agent照抄出片",c:"视频生成",m:["视频"],d:"2.9k★ 的 MIT 开源代码出片风格库（12 月 11 日建仓）：630 个六秒短片加 16 部完整影片，每款都附「这个质感怎么来」的配方和能直接编译的 C++ 代码——雨夜湿街、电车倒影、水波纹、玻璃与粒子都在内；配套 Code to Video (C++) 技能装进 Codex/Claude Code 后，你说一段故事，Agent 先推荐 2-3 款风格，再照那款的 C++ 改场景，渲染预览、自查画面与声音，最后交 MP4 和能继续改的代码。⚠️ 出的是代码渲染的 3D 画面，不是实拍；渲染要 C++20 编译器(clang++)与带 libx264 的 FFmpeg；风格浏览页挂在 chatgpt.site 子域，打不开就用仓库里的离线库(1.1GB)",u:"https://cpp-3d-styles.petergostev.chatgpt.site/",r:4,re:"MIT·630风格库",f:1,q:"开源免费(自备Agent)",g:"https://github.com/petergpt/cpp-3d-styles",diff:3,zh:3,hot:2},
   {n:"Spellcast3d",why:"本地批量出游戏级低模加PBR贴图",c:"3D创作",m:["3D"],d:"534★ 的 AGPL-3.0 本地 3D 资产流水线（Windows/Linux，浏览器里操作）：把多张角色或道具图按阶段批量推进——图生高模(Pixal3D)、可选精修(Direct3D-V3/Hi3D)、八向重绘贴图、自动拓扑(TriFlow/LATO.2/Instant Meshes)、再烘焙回低模，每个资产同时给低模与高模的 GLB/FBX/OBJ 和 PBR 贴图；内置 Qwen-Image 2.1 Turbo 出图与可平铺贴图，模型每阶段只加载一次，同时做多个资产越省时间。⚠️ 要 NVIDIA 8GB 显存(10 系以上)、16GB 内存、约 103GB 磁盘，首次下载模型 30-90 分钟；各部分许可不同，商用前先看仓库的许可清单",u:"https://spellcast3d.com",r:4,re:"AGPL·本地3D流水线",f:1,q:"开源免费",g:"https://github.com/IgorAherne/Spellcast3d",diff:3,zh:3,hot:2},
   {n:"Inkworks",why:"工程图风3D原理演示页，能拖能播",c:"3D创作",m:["3D","Agent"],d:"1.2k★ 的 MIT Agent 技能（11 月 25 日建仓）：让 Claude Code / Codex / Cursor 等把「汽车发动机怎么工作」「打气筒怎么打气」这类问题做成一页可交互的 3D 原理演示——浅灰零件配墨线描边、带编号标注和工程图纸边框，读者能暂停、单步走完一个冲程、拖周期图表、调油门并旋转视角；零件全是 three.js 图元拼的、运动由同一个驱动角算出，没有模型文件也没有视频，所以单步、慢放和拖动永远精确。npx skills add Moh4696/inkworks-skill 一行装，另附 smoke 自检与 60fps 走查录制、按逐帧状态合成音轨的工具。⚠️ 要 Node 22.20+ 或跑安装脚本，需自备能读技能的编程 Agent；只适合有循环周期的机械结构，不适合人物与风景",u:"https://github.com/Moh4696/inkworks-skill",r:4,re:"MIT·工程图演示",f:1,q:"开源免费(自备Agent)",g:"https://github.com/Moh4696/inkworks-skill",diff:2,zh:3,hot:2},
-  {n:"FLiTo",why:"单图一步出3D，Mac 上 3.2 秒",c:"3D创作",m:["3D"],d:"Apple 开源的图像生 3D 模型（544★，ICLR 2027 论文，12 月 15 日放代码）：一步就把单张图变成 3D——B200 上 0.2 秒、MacBook M5 Max 上 3.2 秒，输出带视角相关外观的 3D 高斯点并可解码成网格；仓库给交互式 demo、蒸馏训练配方，以及它依赖的 LiTo 分词器与生成器代码，Hugging Face 上有 apple/FLiTo 权重。⚠️ demo 只支持 macOS 14+ Apple 芯片或 Linux 加 NVIDIA 显卡，训练环境按 A100/H100/B200 写；许可证是 Apple 示例代码许可（个人非独占），偏研究性质，离商用管线还有距离",u:"https://apple-aiml-research.github.io/ml-flito/",r:3,re:"Apple·一步图生3D",f:1,q:"开源免费",g:"https://github.com/apple-aiml-research/ml-flito",diff:3,zh:3,hot:2}
+  {n:"FLiTo",why:"单图一步出3D，Mac 上 3.2 秒",c:"3D创作",m:["3D"],d:"Apple 开源的图像生 3D 模型（544★，ICLR 2027 论文，12 月 15 日放代码）：一步就把单张图变成 3D——B200 上 0.2 秒、MacBook M5 Max 上 3.2 秒，输出带视角相关外观的 3D 高斯点并可解码成网格；仓库给交互式 demo、蒸馏训练配方，以及它依赖的 LiTo 分词器与生成器代码，Hugging Face 上有 apple/FLiTo 权重。⚠️ demo 只支持 macOS 14+ Apple 芯片或 Linux 加 NVIDIA 显卡，训练环境按 A100/H100/B200 写；许可证是 Apple 示例代码许可（个人非独占），偏研究性质，离商用管线还有距离",u:"https://apple-aiml-research.github.io/ml-flito/",r:3,re:"Apple·一步图生3D",f:1,q:"开源免费",g:"https://github.com/apple-aiml-research/ml-flito",diff:3,zh:3,hot:2},
+{n:"Kition",why:"16个开源编辑器，Agent用同一套命令改",c:"设计工具",m:["办公","图像","视频","3D"],d:"947★ 的 Apache-2.0 桌面套件（12 月 16 日正式亮相）：一个应用里装 16 个专业编辑器——笔记、表格、白板、文档、电子表格、幻灯片、PDF、网页、照片、矢量、版式、界面设计、视频剪辑、动效、2D CAD、3D 场景，全部开源，macOS/Windows/Linux 免费下载、免账号、不收集使用数据；每个 kit 都是一个 MCP 服务器，Claude Code/Codex/Cursor 装上一条命令就能读写文档本身（不是截图），改前先校验、失败自动回滚、可先出草稿等你合并，也能无头跑脚本出图出片。界面有中文，示例全是命令回放；团队版 10 并发免费，只有托管 AI 才按月收费。⚠️ Linux 版为实验性 AppImage，各编辑器深浅不一（PDF/幻灯片属实用级），别当 Figma 或 PR 的替代品",u:"https://kition.ai/zh-CN",r:4,re:"16合1开源套件",f:1,q:"桌面应用免费+SDK开源",g:"https://github.com/KitionAI/kition",diff:2,zh:1,hot:2},
+{n:"ContentSkills",why:"本机出竖屏短片，浏览器批注再渲染",c:"视频生成",m:["视频","写作"],d:"MIT 的本地短视频流水线（blotato 出品，1.1k★）：Agent 写好分镜就把链接发给你，浏览器打开 localhost:3000 看实时预览、留批注、点通过，成片在这台机器上渲出来；仓库带主题、片段、特效、转场、音效库（同一段素材能套 100 种 look，含字幕、文字、3D、图表、App 界面），不露脸视频用内置免费声音配音，另配写稿技能（品牌简报、文案、钩子、改写、排期），全程不上传、免登录。官方支持 Claude Code / ChatGPT / Codex / Cursor / Gemini CLI / Copilot，对 Agent 说一句 setup 加仓库地址就自动装好。⚠️ 要 Node 22+、FFmpeg、uv，完整安装约 2.5GB（lite 约 1GB，不含自己素材与声音）；模板流水线，不是剪映级逐帧手剪",u:"https://github.com/blotato/contentskills",r:3,re:"MIT·本地出短片",f:1,q:"开源免费",g:"https://github.com/blotato/contentskills",diff:3,zh:3,hot:2},
+{n:"GPT代码生成视频技能包",why:"拆参考片反推提示词，再用代码复刻",c:"视频生成",m:["视频","Agent"],d:"1.5k★ 的 MIT 中文技能包（主技能 video-code-studio）：给它一条参考视频，只用 python3 加 ffmpeg 就能逐镜剖开——切镜点、重复帧率、主导色板、音轨波形与 BPM、逐镜首中尾三联图和全片故事板，产出四层 VIDEO.md 拆片包（timeline/rhythm/sound/cast/packaging/remake/shots）与一份能导 PDF 的离线网页报告，并把你人工看片的判断并回报告；内置 11 类画面判定与实拍/AI 二创鉴别，能直接反推文生图、图生视频、首尾帧提示词，再照拆片结论用代码复刻出片。另附 662 个开源视频技能索引、16 项端到端实测基准与纯代码出片 SOP，README 称适配 GPT/Claude/Gemini/Muse/豆包工作/千问/MiniMax/Kimi 与 Cursor/Windsurf。⚠️ 拆片给的是证据与方案，真成片仍要靠你选的模型或代码渲染；文件多，先读 SKILL.md 的分层再装",u:"https://github.com/zhenbai123/GPT-code-video-skills",r:3,re:"MIT·视频拆片引擎",f:1,q:"开源免费",g:"https://github.com/zhenbai123/GPT-code-video-skills",diff:2,zh:1,hot:2},
+{n:"Shorts Studio Skills",why:"代码渲竖屏短片，自带Minecraft引擎",c:"视频生成",m:["视频","Agent"],d:"1.1k★ 的 MIT 技能组（4 个技能，给 Claude Code / Codex / Gemini CLI）：在自己电脑上做 9:16 竖屏短片——3D 动画故事短片、逐词对齐字幕、Minecraft 短剧脚本与代码驱动成片，不调任何视频生成模型，画面全靠 three.js 在 Remotion 里逐帧渲染，仓库自带那套 Minecraft 渲染引擎；作者放的示例里有 180 万与 110 万播放的方块短片。⚠️ 要自己装 Node 与 Remotion 环境，渲染吃 CPU 时间；风格强但只覆盖动画与方块风，写实和真人题材不合适",u:"https://github.com/fahniazz/shorts-studio-skills",r:3,re:"MIT·竖屏代码短片",f:1,q:"开源免费",g:"https://github.com/fahniazz/shorts-studio-skills",diff:3,zh:3,hot:2}
 ];
 
 // ===== 已停服工具归档 =====
@@ -1225,7 +1229,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 522 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 526 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.5/可灵</a> — 国内直连，45 秒长镜头一次出完 <span class="nb-cat">视频生成</span></li>
@@ -1750,6 +1754,10 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://spellcast3d.com" target="_blank" rel="noopener">Spellcast3d</a> — 本地批量出游戏级低模加PBR贴图 <span class="nb-cat">3D创作</span></li>
       <li><a href="https://github.com/Moh4696/inkworks-skill" target="_blank" rel="noopener">Inkworks</a> — 工程图风3D原理演示页，能拖能播 <span class="nb-cat">3D创作</span></li>
       <li><a href="https://apple-aiml-research.github.io/ml-flito/" target="_blank" rel="noopener">FLiTo</a> — 单图一步出3D，Mac 上 3.2 秒 <span class="nb-cat">3D创作</span></li>
+      <li><a href="https://kition.ai/zh-CN" target="_blank" rel="noopener">Kition</a> — 16个开源编辑器，Agent用同一套命令改 <span class="nb-cat">设计工具</span></li>
+      <li><a href="https://github.com/blotato/contentskills" target="_blank" rel="noopener">ContentSkills</a> — 本机出竖屏短片，浏览器批注再渲染 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://github.com/zhenbai123/GPT-code-video-skills" target="_blank" rel="noopener">GPT代码生成视频技能包</a> — 拆参考片反推提示词，再用代码复刻 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://github.com/fahniazz/shorts-studio-skills" target="_blank" rel="noopener">Shorts Studio Skills</a> — 代码渲竖屏短片，自带Minecraft引擎 <span class="nb-cat">视频生成</span></li>
     </ul>
   </section>
 </noscript>
@@ -1759,7 +1767,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 522,
+ "numberOfItems": 526,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4892,6 +4900,30 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 522,
    "name": "FLiTo",
    "url": "https://apple-aiml-research.github.io/ml-flito/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 523,
+   "name": "Kition",
+   "url": "https://kition.ai/zh-CN"
+  },
+  {
+   "@type": "ListItem",
+   "position": 524,
+   "name": "ContentSkills",
+   "url": "https://github.com/blotato/contentskills"
+  },
+  {
+   "@type": "ListItem",
+   "position": 525,
+   "name": "GPT代码生成视频技能包",
+   "url": "https://github.com/zhenbai123/GPT-code-video-skills"
+  },
+  {
+   "@type": "ListItem",
+   "position": 526,
+   "name": "Shorts Studio Skills",
+   "url": "https://github.com/fahniazz/shorts-studio-skills"
   }
  ]
 }
