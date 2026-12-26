@@ -961,6 +961,12 @@ const TOOLS=[
 {n:"ContentSkills",why:"本机出竖屏短片，浏览器批注再渲染",c:"视频生成",m:["视频","写作"],d:"MIT 的本地短视频流水线（blotato 出品，1.1k★）：Agent 写好分镜就把链接发给你，浏览器打开 localhost:3000 看实时预览、留批注、点通过，成片在这台机器上渲出来；仓库带主题、片段、特效、转场、音效库（同一段素材能套 100 种 look，含字幕、文字、3D、图表、App 界面），不露脸视频用内置免费声音配音，另配写稿技能（品牌简报、文案、钩子、改写、排期），全程不上传、免登录。官方支持 Claude Code / ChatGPT / Codex / Cursor / Gemini CLI / Copilot，对 Agent 说一句 setup 加仓库地址就自动装好。⚠️ 要 Node 22+、FFmpeg、uv，完整安装约 2.5GB（lite 约 1GB，不含自己素材与声音）；模板流水线，不是剪映级逐帧手剪",u:"https://github.com/blotato/contentskills",r:3,re:"MIT·本地出短片",f:1,q:"开源免费",g:"https://github.com/blotato/contentskills",diff:3,zh:3,hot:2},
 {n:"GPT代码生成视频技能包",why:"拆参考片反推提示词，再用代码复刻",c:"视频生成",m:["视频","Agent"],d:"1.5k★ 的 MIT 中文技能包（主技能 video-code-studio）：给它一条参考视频，只用 python3 加 ffmpeg 就能逐镜剖开——切镜点、重复帧率、主导色板、音轨波形与 BPM、逐镜首中尾三联图和全片故事板，产出四层 VIDEO.md 拆片包（timeline/rhythm/sound/cast/packaging/remake/shots）与一份能导 PDF 的离线网页报告，并把你人工看片的判断并回报告；内置 11 类画面判定与实拍/AI 二创鉴别，能直接反推文生图、图生视频、首尾帧提示词，再照拆片结论用代码复刻出片。另附 662 个开源视频技能索引、16 项端到端实测基准与纯代码出片 SOP，README 称适配 GPT/Claude/Gemini/Muse/豆包工作/千问/MiniMax/Kimi 与 Cursor/Windsurf。⚠️ 拆片给的是证据与方案，真成片仍要靠你选的模型或代码渲染；文件多，先读 SKILL.md 的分层再装",u:"https://github.com/zhenbai123/GPT-code-video-skills",r:3,re:"MIT·视频拆片引擎",f:1,q:"开源免费",g:"https://github.com/zhenbai123/GPT-code-video-skills",diff:2,zh:1,hot:2},
 {n:"Shorts Studio Skills",why:"代码渲竖屏短片，自带Minecraft引擎",c:"视频生成",m:["视频","Agent"],d:"1.1k★ 的 MIT 技能组（4 个技能，给 Claude Code / Codex / Gemini CLI）：在自己电脑上做 9:16 竖屏短片——3D 动画故事短片、逐词对齐字幕、Minecraft 短剧脚本与代码驱动成片，不调任何视频生成模型，画面全靠 three.js 在 Remotion 里逐帧渲染，仓库自带那套 Minecraft 渲染引擎；作者放的示例里有 180 万与 110 万播放的方块短片。⚠️ 要自己装 Node 与 Remotion 环境，渲染吃 CPU 时间；风格强但只覆盖动画与方块风，写实和真人题材不合适",u:"https://github.com/fahniazz/shorts-studio-skills",r:3,re:"MIT·竖屏代码短片",f:1,q:"开源免费",g:"https://github.com/fahniazz/shorts-studio-skills",diff:3,zh:3,hot:2}
+,
+{n:"小球坠落通用版",why:"一首歌一条命令，出竖屏卡点MV",c:"视频生成",m:["视频","Agent"],d:"205★ 的 MIT 中文技能包（12 月 2 日建仓）：把一首歌丢给 Agent，一条命令做出「小球沿墙一路弹跳下落」的竖屏卡点 MV——有人声的地方每个字碰一次，没人声的地方踩拍点，歌词自动从酷狗/网易云/lrclib 搜来一句句写上墙，道具、墙色、雨雪氛围和贴纸按歌词关键词自动搭配，空拍处墙上写「记得点赞」，首尾帧一致可无缝循环；1080×1920 60fps 自动配原曲。自带 36 种 3D 道具、64 个立牌、11 种氛围、20 套贴纸，浏览器里还有拖波形微调单字卡点的工作台。不用语音识别或图片模型，只要 Python、ffmpeg、Node 和 Chrome/Edge，4 分钟的歌 M3 Max 约 2–3 分钟、普通电脑 5–8 分钟。⚠️ 只出这一种玩法，换风格得手改 plan.json",u:"https://github.com/GordenSun/marble-drop-mv",r:3,re:"MIT·一条命令卡点MV",f:1,q:"开源免费",g:"https://github.com/GordenSun/marble-drop-mv",diff:2,zh:1,hot:2},
+{n:"Alma",why:"手机上看管 Claude Code/Codex",c:"工作流Agent",m:["Agent"],d:"5.9k★ 的 MIT 开源 Agent 客户端（12 月 24 日建仓）：既是 herdr 的图形界面，自己也是一套完整 harness——Claude Code、Codex、pi 的每个会话都读成聊天（步骤折叠、代码上色、子 Agent 一点直达），等权限或提问的排最前并推到手机；iPhone（TestFlight 公测）和安卓 APK 能连回电脑，端到端加密中继或同 Wi-Fi 直连，还能远程看电脑屏幕并操作。自带 Agent 接 OpenAI/Anthropic/Gemini/DeepSeek/OpenRouter 与任意兼容 API，带技能、MCP、内置浏览器和本地记忆。macOS/Windows/Linux 都有现成安装包，界面含中文。⚠️ 手机端还是公测",u:"https://alma.now",r:4,re:"MIT·5.9k★ Agent客户端",f:1,q:"开源免费(MIT)",g:"https://github.com/yetone/alma",diff:2,zh:1,hot:2},
+{n:"Omega",why:"Agent 团队跑几天，崩了能接着跑",c:"Agent框架",m:["Agent"],d:"6.2k★ 的 Apache-2.0 开源 TypeScript 框架（12 月 10 日建仓）：给 Agent 团队一个目标，它们自己排期、按定时器和实时事件主动干活、崩溃后从断点接着跑、跨会话记着之前做过什么，并按可验证的结果自我改进；带团队分工、预算引擎、记忆层和 Studio 面板，另配 Python 客户端。npm i -g @future-agi/omega（要 Node 22.18+）或 docker compose 起服务，也能 npx 直接试。⚠️ 官方主测 macOS/Linux，Windows 只跑了部分测试；做长时任务合适，单轮问答用不上它",u:"https://github.com/future-agi/omega",r:3,re:"Apache-2.0·6.2k★",f:1,q:"开源免费",g:"https://github.com/future-agi/omega",diff:3,zh:3,hot:2},
+{n:"HarmoChrono",why:"浏览器里实时提人声、锁住一个人",c:"音频处理",m:["音频"],d:"792★ 的 Apache-2.0 开源音频模型（12 月 7 日建仓）：三件事——Voice Clean 降噪提纯人声（会议、口播、转录用），Music Splitter 拆人声与伴奏（两边音量可调，做卡拉 OK），Voice Lock 给一小段声音样本，之后多人重叠说话时只保留或只静音那一个人；Chrome 扩展能处理正在播放的任意标签页，网页 Demo 与 Python SDK（pip install harmochrono，不依赖 PyTorch）都能跑，最长 10 分钟文件、可导出 WAV。CPU 上每 10ms 一帧约 5.7ms，浏览器 WebGPU 实时率 0.651，音频不出本机。⚠️ 模型权重是 CC-BY-NC-SA（限非商用），只有代码是 Apache-2.0",u:"https://github.com/vovanphuc/HarmoChrono",r:3,re:"Apache-2.0·实时人声分离",f:1,q:"开源免费(权重限非商用)",g:"https://github.com/vovanphuc/HarmoChrono",diff:2,zh:3,hot:2},
+{n:"splat-walkthrough",why:"高斯扫描变手机实拍走路视频",c:"视频生成",m:["视频","3D"],d:"198★ 的 Apache-2.0 技能包（12 月 3 日建仓）：把一份高斯泼溅扫描（.ply）交给 Claude Code 这类编码 Agent，它按你的口述渲成「有人举着手机走进去」的手持视频——模拟手机对焦/景深/曝光与颗粒，能安排白天转夜、招牌亮灯、建筑化成灰再重组、在扫描里贴海报和指路字；渲染引擎可走 Remotion、HyperFrames 或 PlayCanvas，先出无声预览让你提意见，定稿再出 1080p/4K。⚠️ 得先有扫描文件（没有就用仓库样例，或用导航页的 OOOSplat 自己拍一圈），要一块像样的显卡（作者在 Windows+NVIDIA 上测，16GB 苹果芯片过了 640×360 测试），全程由 Agent 一步步问着装",u:"https://github.com/michaelrubloff/splat-walkthrough",r:3,re:"Apache-2.0·高斯走拍视频",f:1,q:"开源免费",g:"https://github.com/michaelrubloff/splat-walkthrough",diff:3,zh:3,hot:2}
 ];
 
 // ===== 已停服工具归档 =====
@@ -1205,7 +1211,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 526 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 531 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.5/可灵</a> — 国内直连，45 秒长镜头一次出完 <span class="nb-cat">视频生成</span></li>
@@ -1734,6 +1740,11 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://github.com/blotato/contentskills" target="_blank" rel="noopener">ContentSkills</a> — 本机出竖屏短片，浏览器批注再渲染 <span class="nb-cat">视频生成</span></li>
       <li><a href="https://github.com/zhenbai123/GPT-code-video-skills" target="_blank" rel="noopener">GPT代码生成视频技能包</a> — 拆参考片反推提示词，再用代码复刻 <span class="nb-cat">视频生成</span></li>
       <li><a href="https://github.com/fahniazz/shorts-studio-skills" target="_blank" rel="noopener">Shorts Studio Skills</a> — 代码渲竖屏短片，自带Minecraft引擎 <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://github.com/GordenSun/marble-drop-mv" target="_blank" rel="noopener">小球坠落通用版</a> — 一首歌一条命令，出竖屏卡点MV <span class="nb-cat">视频生成</span></li>
+      <li><a href="https://alma.now" target="_blank" rel="noopener">Alma</a> — 手机上看管 Claude Code/Codex <span class="nb-cat">工作流Agent</span></li>
+      <li><a href="https://github.com/future-agi/omega" target="_blank" rel="noopener">Omega</a> — Agent 团队跑几天，崩了能接着跑 <span class="nb-cat">Agent框架</span></li>
+      <li><a href="https://github.com/vovanphuc/HarmoChrono" target="_blank" rel="noopener">HarmoChrono</a> — 浏览器里实时提人声、锁住一个人 <span class="nb-cat">音频处理</span></li>
+      <li><a href="https://github.com/michaelrubloff/splat-walkthrough" target="_blank" rel="noopener">splat-walkthrough</a> — 高斯扫描变手机实拍走路视频 <span class="nb-cat">视频生成</span></li>
     </ul>
   </section>
 </noscript>
@@ -1743,7 +1754,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 526,
+ "numberOfItems": 531,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4900,6 +4911,36 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 526,
    "name": "Shorts Studio Skills",
    "url": "https://github.com/fahniazz/shorts-studio-skills"
+  },
+  {
+   "@type": "ListItem",
+   "position": 527,
+   "name": "小球坠落通用版",
+   "url": "https://github.com/GordenSun/marble-drop-mv"
+  },
+  {
+   "@type": "ListItem",
+   "position": 528,
+   "name": "Alma",
+   "url": "https://alma.now"
+  },
+  {
+   "@type": "ListItem",
+   "position": 529,
+   "name": "Omega",
+   "url": "https://github.com/future-agi/omega"
+  },
+  {
+   "@type": "ListItem",
+   "position": 530,
+   "name": "HarmoChrono",
+   "url": "https://github.com/vovanphuc/HarmoChrono"
+  },
+  {
+   "@type": "ListItem",
+   "position": 531,
+   "name": "splat-walkthrough",
+   "url": "https://github.com/michaelrubloff/splat-walkthrough"
   }
  ]
 }
