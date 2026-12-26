@@ -215,11 +215,10 @@ const DEALS=[
    how:"sophnet.com 注册 → 2000 Credits 自动进体验额度池 → 生成 stkp- 开头的 API Key → Base URL 填 Sophnet 网关，OpenAI 与 Anthropic 双协议都能接，Claude Code / Codex / Cursor 填 Key 即用；付费套餐近期已暂停新订阅，但白嫖额度不受影响",
    until:"注册后 14 天内（每日登录或调用可叠加）",url:"https://www.sophnet.com/coding-plan-intro",
    src:"Sophnet 官方 Coding Plan 介绍页（2026-11-20 亲验：注册送 2000 Credits + 200/天，明确写「无需付费」）",checked:"2026-11-20"},
-{n:"腾讯混元 Hy4 flash（WorkBuddy 限免）",cat:"限时活动",what:"Hy4 flash（224B 总参 / 12B 激活，多模态 + 100 万上下文）在 WorkBuddy 国内版与国际版限免延期到 12-31；国际版另加一段：12-01 至 12-14 调用 DeepSeek V4.1 Flash 也不扣额度。注意每日免费额度按人分配，订阅用户更高，触顶后要么用积分续、要么排队",
-   how:"下载 WorkBuddy（workbuddy.cn，国区/国际版都行）→ 登录后在模型里选 Hy4 flash 直接用；做文本/视觉理解不扣费，让它生图生视频会切到别的多模态模型并正常扣积分。国际版（workbuddy.ai）另在模型选择器里切到 DeepSeek V4.1 Flash，12-14 前调用不扣额度，到期不自动转付费；国内直连国际版不稳，需自备网络环境",
-   until:"2026-12-31 23:59（Hy4 flash）；DeepSeek V4.1 Flash 国际版免到 2026-12-14",
-   url:"https://hunyuan.tencent.com/research/hy4-flash",
-   src:"腾讯混元 2026-11-30 官宣延期（凤凰网科技 11-30 16:58 稿）；腾讯 AI 官方 X @TencentAI_News 2026-12-01 公告国际版 DeepSeek V4.1 Flash 12-01–12-14 限免（香港经济日报 2026-12-03 报道）",checked:"2026-12-03"},
+{n:"腾讯混元 Hy4 / Hy4.1 flash（WorkBuddy 限免）",cat:"限时活动",what:"Hy4 flash（224B 总参 / 12B 激活，多模态 + 100 万上下文）在 WorkBuddy 国内版与国际版限免到 12-31；12-24 发布的接棒款 Hy4.1 flash（已开源，PPT/Word/表格与电脑操作更强）同步限免到 2027-01-31。注意每日免费额度按人分配，订阅用户更高，触顶后要么用积分续、要么排队",
+   how:"下载 WorkBuddy（workbuddy.cn，国区/国际版都行）→ 登录后在模型列表里选 Hy4 flash 或 Hy4.1 flash 直接用（Hy4.1 flash 要更新到最新客户端）；做文本/视觉理解不扣费，让它生图生视频会切到别的多模态模型并正常扣积分。选中后看倍率是否显示 0x/0.00x 才是走限免额度。API 不免费：Hy4.1 flash 按输入 0.5 元、输出 2 元每百万 Token 计费",
+   until:"2027-01-31（Hy4.1 flash 限免；Hy4 flash 免至 2026-12-31）",url:"https://hunyuan.tencent.com/research/hy4-flash",
+   src:"Hy4 flash 延期：腾讯混元 2026-11-30 官宣（凤凰网科技 11-30 稿）；Hy4.1 flash 12-24 发布并公告「WorkBuddy 已首发接入，限免至 2027-01-31」（腾讯混元官微口径，财闻网/腾讯新闻 12-24 转述，尚未见官方页面原文）；WorkBuddy 官方模型文档 12-27 curl 复核已列 Hy4.1 flash 为内置模型",checked:"2026-12-27"},
 {n:"Google Gemini API 免费层",cat:"长期免费",what:"部分 Gemini 模型输入输出免费：2.5 Flash 约 10 次/分、250 次/日；2.5 Pro 约 5 次/分、100 次/日；上下文 100 万",
    how:"Google AI Studio 建 API Key 直接用；⚠️ EEA/瑞士/英国用户只能用付费服务；免费层的内容会被用于改进 Google 产品",until:"长期",url:"https://ai.google.dev/",
    src:"Google AI Studio 官方限速文档",checked:"2026-11-25"},
@@ -337,7 +336,10 @@ const DEALS=[
    src:"官网首页原文「新用户注册即领 3亿 Tokens，畅享 3 个月 Pro 权益，基础版永久免费使用」（2026-12-26 curl 核实）",checked:"2026-12-26"},
   {n:"支付宝 AI福利社（智谱 7 天体验卡等）",cat:"限时活动",what:"支付宝搜「AI福利社」领品牌体验权益：智谱新客免费体验卡 2,000 体验积分（至多 6,000 万 Tokens），千问AI 新注册阿里云用户 100 万 Tokens",
    how:"支付宝搜「AI福利社」或开 aipay.alipay.com/ai-benefits → 选品牌点领取 → 支付宝账号授权后到品牌官网兑换；智谱卡仅限从未订阅过 GLM Coding Plan 的用户、限领 1 次，领取日起 7 个自然日 24 时失效",until:"2026-12-28（媒体口径 12-22 至 12-28，官方页未标截止日）",url:"https://aipay.alipay.com/ai-benefits",
-   src:"支付宝 AI 付官方活动页原文「新客免费体验卡 2,000体验积分，至多6,000万Tokens，仅限未订阅用户，领取日起7个自然日有效」（2026-12-26 核实）",checked:"2026-12-26"}
+   src:"支付宝 AI 付官方活动页原文「新客免费体验卡 2,000体验积分，至多6,000万Tokens，仅限未订阅用户，领取日起7个自然日有效」（2026-12-26 核实）",checked:"2026-12-26"},
+  {n:"知乎数据开放平台 搜索 API 免费额度",cat:"API额度",what:"全网搜索与知乎搜索 API 每日各 5,000 次免费调用（合计 1 万次/天），按北京时间 00:00 重置、不结转；官方文档写明该免费额度属限时优惠、可能调整，部分服务共用同一额度组",
+   how:"到 developer.zhihu.com 注册 → 个人中心取 Access Secret → 请求头带 Authorization: Bearer <secret> 与 X-Request-Timestamp（秒级时间戳），调 /api/v1/content/zhihu_search 或 global_search；剩余免费次数看「个人中心 - 用量统计 - 各接口限免额度」。实名后才有 5000 次档，未实名额度很低（第三方实测每接口约 10 次/天，官方页未写）",until:"长期（官方《服务价格》文档：每日免费额度属限时优惠，可能随活动调整）",url:"https://developer.zhihu.com",
+   src:"官方首页横幅「注册免费获取5000次/天调用」＋官方《服务价格》文档（2026-12-27 浏览器渲染实读：每日额度按北京时间 00:00 重置、不结转、限时优惠；免费额度用完付费价为全网搜索 5 元/千次、知乎搜索 20 元/千次）",checked:"2026-12-27"}
 
 ];
 
