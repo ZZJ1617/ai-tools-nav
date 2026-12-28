@@ -970,7 +970,10 @@ const TOOLS=[
 ,
 {n:"StarDive",why:"中文语音控屏，Windows 也能用",c:"工作流Agent",m:["Agent"],d:"1.1k★ 的开源中文语音桌面 Agent（12 月 16 日建仓，源自 Freefall，对标 OpenAI Skydive）：按一下快捷键说句中文，它看着屏幕替你点按钮、填表单、翻页面，中文语音识别和屏幕理解专门调过，底层用字节 Seed 与通义千问。后台静默（鼠标还归你）和前台真键鼠两种模式，说「只看 / 框出 / 等我确认」就硬拦着不动手，连按两次 Esc 随时接管，每一步留痕可查。macOS 14+ 苹果芯片、Windows 10/11 x64 都有安装包；开源自编译版免登录，自备 key（火山方舟、千问、DeepSeek、OpenAI 等）或接 Ollama 本地模型零费用，语音可走本机 Qwen3-ASR / SenseVoice / Whisper。⚠️ 源码为 PolyForm 非商用 + MIT 双许可，官方发行版要登锐识账号按积分计费",u:"https://github.com/starixs/StarDive",r:3,re:"中文语音控屏·Mac/Win",f:1,q:"开源版免登录(自备key或本地模型)",g:"https://github.com/starixs/StarDive",diff:2,zh:1,hot:2},
 {n:"Ajian Motion",why:"写一句动作，导出能重定向的 BVH",c:"3D创作",m:["3D"],d:"367★ 的 MIT 开源人体动作引擎（12 月 24 日建仓，界面有中文）：不生成视频，生成能接着改的动作数据——定个步幅、给挥手掐个时间，或从几个姿势反推一个手势，先在浏览器里的离线预览器（Start.html，拖一下换视角、可 0.5× 慢放）看过，满意再导出 JSON 或 BVH；51 个关节，能重定向到任何兼容人形骨骼的角色（包括你自己捏的），VRM 转移还是实验性。附一个 Codex 技能：把「四秒打招呼，重心右移，右手挥两下」这种话直接写成动作出预览。命令行要 Python 3.10/3.11 + NumPy/SciPy，姿势反推再装个 Node。⚠️ 引擎是 MIT，随包角色 Ajian AC02 另有限非商用条款；视频捕捉、口型与面部表演不在范围内",u:"https://github.com/Ajian-Motion/ajian-motion",r:3,re:"MIT·程序化人体动作",f:1,q:"开源免费(自带角色限非商用)",g:"https://github.com/Ajian-Motion/ajian-motion",diff:2,zh:1,hot:2},
-{n:"Transitions.dev",why:"51 套免费界面过渡，Agent 直接套用",c:"设计工具",m:["图像"],d:"8.3k★ 的前端动效库（站 transitions.dev）：66 套做好的界面过渡——卡片变形、数字翻滚、弹窗开合、菜单下拉、成功打勾、头像组悬停……每套都是自带运动 token 的 CSS / React 片段，带 prefers-reduced-motion 降级，复制就能用；命令行 npx transitions-dev add card-resize 单拿一套，或 npx skills add Jakubantalik/transitions.dev 把它教给 Claude Code、Cursor、Codex、Copilot、Gemini CLI。另有免费的 Motion Agent：扫本地代码给动效打 0–100 分，把每条问题对到能修的配方，改不改都要你点头。⚠️ 51 套免费、15 套 Pro 要订阅；许可是自定的「个人和商业项目随便用，但不能把库本身重新打包去卖」",u:"https://transitions.dev/",r:3,re:"8.3k★·51套免费动效",f:1,q:"51 套免费过渡(15 套 Pro)",g:"https://github.com/Jakubantalik/transitions.dev",diff:2,zh:3,hot:2}];
+{n:"Transitions.dev",why:"51 套免费界面过渡，Agent 直接套用",c:"设计工具",m:["图像"],d:"8.3k★ 的前端动效库（站 transitions.dev）：66 套做好的界面过渡——卡片变形、数字翻滚、弹窗开合、菜单下拉、成功打勾、头像组悬停……每套都是自带运动 token 的 CSS / React 片段，带 prefers-reduced-motion 降级，复制就能用；命令行 npx transitions-dev add card-resize 单拿一套，或 npx skills add Jakubantalik/transitions.dev 把它教给 Claude Code、Cursor、Codex、Copilot、Gemini CLI。另有免费的 Motion Agent：扫本地代码给动效打 0–100 分，把每条问题对到能修的配方，改不改都要你点头。⚠️ 51 套免费、15 套 Pro 要订阅；许可是自定的「个人和商业项目随便用，但不能把库本身重新打包去卖」",u:"https://transitions.dev/",r:3,re:"8.3k★·51套免费动效",f:1,q:"51 套免费过渡(15 套 Pro)",g:"https://github.com/Jakubantalik/transitions.dev",diff:2,zh:3,hot:2},
+{n:"Excalideo",why:"浏览器本地剪片，导出无水印",c:"视频编辑",m:["视频"],d:"12 月初上线的本地优先 AI 剪辑器（excalideo.com，Product Hunt 有页）：浏览器里一条 60fps 时间线，Chrome / Safari / Firefox 都行，素材不出本机、不加水印、不限时长；文字式剪辑（删掉字幕里一个词，对应的画面就剪掉）、按说话人自动重构竖屏、设备端自动字幕、录屏、模板与素材库、面部追踪，也能把时间线交给 Claude、ChatGPT、Grok 通过 MCP 自己动手改（免费档每天 100 次连接器操作）。免费档 $0 永久：1080p 无水印导出、内置 AI 每周约 3 次完整编辑、AI 配音、本机字幕、Chrome 扩展；Pro $20/月才给 4K/60fps、无限 AI 与云字幕。⚠️ 界面只有英文和法语，AI 额度按周算，重活还是要 Pro",u:"https://excalideo.com",r:4,re:"浏览器本地剪辑",f:1,q:"永久免费(1080p无水印+每周约3次AI编辑)",diff:1,zh:3,hot:2},
+{n:"Editroom",why:"7.5MB的Mac剪辑器，4K不转码",c:"视频编辑",m:["视频"],d:"3.6k★ 的 MIT 开源 Mac 剪辑器（11 月 16 日建仓，官网 robbietilton.com/editroom）：7.5MB 的 app 实时播 4K、不用代理转码，能开 iPhone / 佳能 / 索尼 / 尼康 / 富士素材，也能开 macOS 自己打不开的 MXF、MKV、WebM；调色（自带 LUT、波形 / RGB 视示 / 矢量示波器）、变速坡道、转场、多轨混音与响度标准（-14 LUFS）、人声分离、按音乐节拍自动切点、透明通道叠加、任意画幅导出。Magic 让 Claude / ChatGPT 通过 MCP 直接改时间线（不用配 API key），本机选项要 Apple Intelligence。⚠️ 仅 macOS 14+ 且 Apple 芯片，界面英文，自己编译要 Xcode 26",u:"https://robbietilton.com/editroom",r:4,re:"Mac原生4K剪辑",f:1,q:"开源免费",g:"https://github.com/robbietilton/Editroom",diff:2,zh:3,hot:2},
+{n:"UI UX Pro Max",why:"17万星设计规则库，先出设计系统",c:"设计工具",m:["图像"],d:"17.4万★ 的 MIT 开源设计技能（官网 uupm.cc）：给编程 Agent 装一套设计判断——194 条推理规则、80 种可搜索 UI 风格（51 种活跃）、194 套按行业分的配色、74 组字体搭配、141 条 UX 准则、34 种落地页结构；说一句「做个水疗馆官网」，它先出一套设计系统（版式、风格、主色 / 辅色 / CTA 色、字体、关键动效），再照这套写页面。安装：npm i -g ui-ux-pro-max-cli 后 uipro init --ai claude（也支持 cursor、codex 等），或在 Claude Code 里 /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill。⚠️ 规则与界面是英文，带简体中文 README；风格表里 9 种已弃用",u:"https://uupm.cc",r:4,re:"17万星设计规则库",f:1,q:"开源免费",g:"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",diff:2,zh:2,hot:3}];
 
 // ===== 已停服工具归档 =====
 const ARCHIVED=[
@@ -1214,7 +1217,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
 <!-- SEO:STATIC:BEGIN（由 build_seo.py 生成，请勿手改）-->
 <noscript>
   <section class="nojs" aria-label="全部工具（无脚本版）">
-    <h2>全部 AI 创作工具（共 534 个 · 无脚本版）</h2>
+    <h2>全部 AI 创作工具（共 537 个 · 无脚本版）</h2>
     <p>本页默认由 JavaScript 渲染；下面是全部工具的静态清单（含官网链接），供无脚本浏览器与搜索引擎读取。</p>
     <ul>
       <li><a href="https://klingai.com" target="_blank" rel="noopener">Kling 4.5/可灵</a> — 国内直连，45 秒长镜头一次出完 <span class="nb-cat">视频生成</span></li>
@@ -1751,6 +1754,9 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
       <li><a href="https://github.com/starixs/StarDive" target="_blank" rel="noopener">StarDive</a> — 中文语音控屏，Windows 也能用 <span class="nb-cat">工作流Agent</span></li>
       <li><a href="https://github.com/Ajian-Motion/ajian-motion" target="_blank" rel="noopener">Ajian Motion</a> — 写一句动作，导出能重定向的 BVH <span class="nb-cat">3D创作</span></li>
       <li><a href="https://transitions.dev/" target="_blank" rel="noopener">Transitions.dev</a> — 51 套免费界面过渡，Agent 直接套用 <span class="nb-cat">设计工具</span></li>
+      <li><a href="https://excalideo.com" target="_blank" rel="noopener">Excalideo</a> — 浏览器本地剪片，导出无水印 <span class="nb-cat">视频编辑</span></li>
+      <li><a href="https://robbietilton.com/editroom" target="_blank" rel="noopener">Editroom</a> — 7.5MB的Mac剪辑器，4K不转码 <span class="nb-cat">视频编辑</span></li>
+      <li><a href="https://uupm.cc" target="_blank" rel="noopener">UI UX Pro Max</a> — 17万星设计规则库，先出设计系统 <span class="nb-cat">设计工具</span></li>
     </ul>
   </section>
 </noscript>
@@ -1760,7 +1766,7 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
  "@type": "ItemList",
  "name": "AI 创作工具导航 · 赛博上片指南",
  "description": "收录免费/开源 AI 创作工具，视频生成、图像、Agent、办公、音频、写作、3D 一站式导航，每日更新",
- "numberOfItems": 534,
+ "numberOfItems": 537,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -4965,6 +4971,24 @@ window.addEventListener('scroll',()=>{if(window.scrollY>500){backToTop.classList
    "position": 534,
    "name": "Transitions.dev",
    "url": "https://transitions.dev/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 535,
+   "name": "Excalideo",
+   "url": "https://excalideo.com"
+  },
+  {
+   "@type": "ListItem",
+   "position": 536,
+   "name": "Editroom",
+   "url": "https://robbietilton.com/editroom"
+  },
+  {
+   "@type": "ListItem",
+   "position": 537,
+   "name": "UI UX Pro Max",
+   "url": "https://uupm.cc"
   }
  ]
 }
