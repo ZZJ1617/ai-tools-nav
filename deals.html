@@ -345,7 +345,10 @@ const DEALS=[
    src:"UCloud 官网活动页原文「新客 25 元算力金补贴计划｜注册 + 实名，即可领取，每人限领限兑一张」（2026-12-28 核实）；UCloud 站内另文称现行补贴为 50 元星力卡，两处并存，以领取页显示为准；旧的「注册送 50 万 tokens」已于 2026-07-03 停止发放",checked:"2026-12-28"},
   {n:"小米 MiMo 开放平台 TTS 限时免费",cat:"API额度",what:"三条语音合成模型 mimo-v2.5-tts、mimo-v2.5-tts-voiceclone（克隆音色）、mimo-v2.5-tts-voicedesign（文字设计音色）在官方按量计费页标「限时免费」，调用 0 元；同页 ASR 语音识别照常按小时计费（¥0.5/小时），Prompt Cache 缓存写入也标限时免费",
    how:"到 mimo.mi.com 开放平台注册 → 控制台创建 API Key → 按 OpenAI 兼容接口填 mimo-v2.5-tts 等三个模型名即可；Studio 里能先试听再动手；⚠️ 官方只写「限时免费」没给结束日，恢复计费后会按当期价扣账户余额，调用前先看控制台计费提示",until:"官方未公布（定价页 2026-12-29 仍标「限时免费」）",url:"https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
-   src:"小米 MiMo 官方按量计费定价页原文「TTS 系列 限时免费：mimo-v2.5-tts、mimo-v2.5-tts-voiceclone、mimo-v2.5-tts-voicedesign」（2026-12-29 curl 原文核实）",checked:"2026-12-29"}
+   src:"小米 MiMo 官方按量计费定价页原文「TTS 系列 限时免费：mimo-v2.5-tts、mimo-v2.5-tts-voiceclone、mimo-v2.5-tts-voicedesign」（2026-12-29 curl 原文核实）",checked:"2026-12-29"},
+  {n:"Gitee AI 模力方舟 MoArk 每日 100 次免费调用",cat:"长期免费",what:"用 Gitee 账号登录模力方舟，每账号每天 100 次免费模型调用（模型广场 100+ 开源模型共用这 100 次，按调用次数算、不按 Token 算）",
+   how:"打开 moark.ai 点右上角登录→用 Gitee 账号授权进入控制台；控制台默认自带一枚「免费体验访问令牌」，拿它调 OpenAI 兼容接口 https://api.moark.ai/v1 即可，不要自建令牌（自建令牌走付费资源包计费）",until:"长期（每天 100 次，每日重置；官方未公布结束日）",url:"https://moark.ai/docs/getting-started",
+   src:"官方文档 Getting Started 原文：Each account can make up to 100 free model calls per day；Access Tokens 文档确认系统默认创建「Free Trial Access Token」、不可编辑删除、调用不产生费用",checked:"2026-12-30"}
 
 ];
 
