@@ -364,7 +364,7 @@ function toggleTheme(){
 
 // ===== 热点（结构化） =====
 const HOTSPOT={
-  "date": "12月29日 08:15更新",
+  "date": "12月29日 19:05更新",
   "items": [
     {
       "t": "🎵",
@@ -397,6 +397,22 @@ const HOTSPOT={
       "params": "12月29日0点开源 · 482B总参/27B激活 MoE · 权重+推理代码 GitHub/HF · T2V/R2V/I2V · 音视频同步540p/720p · 16步免CFG · Video Arena第4 · MAGI-2.5仅Higgsfield",
       "scene": "视频生成 · 开源模型 · 自部署 · 音视频同步",
       "link": "https://www.163.com/dy/article/LF9E2IDI0511D2LM.html"
+    },
+    {
+      "t": "🎬",
+      "h": "Flova 上线桌面 AI 剪辑台 Koda",
+      "d": "Flova 12 月 28 日面向全球推出桌面端 AI 视频剪辑工作台 Koda（macOS 需 M1 及以上、Windows 64 位，客户端直接下载）。核心不是「AI 一键成片」，而是像助理一样陪剪：说一句话就能按画面或台词定位素材（「风掀起红色衣摆」直接跳到那一秒），按声音自动对齐多机位，口播视频自动剪掉停顿、口误和「嗯」「那个」（官方示例 19.7 秒剪到 10.9 秒）再配空镜、字幕和音乐；画面上圈出要改的地方写一句怎么改（「瓶盖换成金色」），只改圈选区、其他不动，按住 V 键随时对比上一版。片头能照着拖进来的海报字体排版或参考视频的动效做，还能调色、套 LUT、去背景、防抖、做动态图形，并调用本机安装的 After Effects / Blender / Cinema 4D / Houdini 出高级特效。模型侧可选 Seedance 2.6、可灵 4.5、MiniMax、通义万相、Vidu 生成视频，Suno 做配乐，Claude Opus 5.6 / GPT-6.3 Astra 做对话；可连 Claude Code、Codex、Antigravity、WorkBuddy 等本机 Agent，支持定时任务和多画幅版本并定时发到 YouTube/TikTok/X。工程可导出剪映草稿、FCPXML、OTIO 给 Final Cut Pro / 达芬奇继续剪（不兼容的组件会渲染成视频）。定价按年付 $17/月起，首发活动积分最高 365 天全额返还。",
+      "params": "12月28日发布 · macOS(M1+)/Windows桌面端 · 对话式剪辑 · 多机位声纹对齐 · 圈选局部精修 · 导出剪映/FCPXML/OTIO · 可接Claude Code/Codex · $17/月起",
+      "scene": "AI剪辑 · 视频后期 · 动效包装 · 多机位",
+      "link": "https://koda.flova.ai/zh-CN/"
+    },
+    {
+      "t": "🎧",
+      "h": "Meta 开源音乐分轨模型 Stem Fission",
+      "d": "Meta（Facebook Research）开源音乐分轨模型 Stem Fission，把一首歌拆成人声、鼓、贝斯、其他乐器四轨，另带一个去混响模型（dereverb-v1-Large）专门清理分离出来的人声。官方称发布时达到 SOTA，人类听众打分平均与原始真值分轨持平。权重在 Hugging Face（facebook/stem-fission），推理代码在 GitHub（facebookresearch/stem-fission），代码与权重均 MIT 许可可商用。三档规格：v1-Large 10.34 亿参数、bf16 下约 7GB 显存；v1-Small 4.44 亿参数、4GB 显存，速度快 40 倍；去混响 9.09 亿参数。装好直接命令行跑「stem-fission song.wav」即可，权重首次运行自动下载。对做翻唱伴奏提取、混音、短视频配乐的人来说，等于把以前要装一堆 GUI 的活变成一条命令，家用显卡就能跑（同类的 UVR / Demucs 是社区常用替代）。",
+      "params": "12月26日权重上架 · MIT 可商用 · 四轨(人声/鼓/贝斯/其他) · v1-Large 1034M/7GB显存 · v1-Small 444M/快40倍 · 附去混响模型 · 命令行 stem-fission song.wav",
+      "scene": "音乐分轨 · 伴奏提取 · 混音 · 音频后期",
+      "link": "https://huggingface.co/facebook/stem-fission"
     }
   ]
 };
