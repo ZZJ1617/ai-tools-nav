@@ -364,7 +364,7 @@ function toggleTheme(){
 
 // ===== 热点（结构化） =====
 const HOTSPOT={
-  "date": "1月1日 08:05更新",
+  "date": "1月1日 19:05更新",
   "items": [
     {
       "t": "🌍",
@@ -429,6 +429,14 @@ const HOTSPOT={
       "params": "12月30日上线 · 创作入口 · 电商/营销/品牌视觉模板 · 零提示词批量出图 · 主图/白底图/卖点图/场景图/模特穿搭 · 按平台配置 · 可选模型/比例/张数/时长 · 达人带货视频 · 作品库复用",
       "scene": "电商套图 · 营销素材 · 品牌视觉 · 批量出图",
       "link": "https://www.doubao.com/work"
+    },
+    {
+      "t": "🎬",
+      "h": "Blender 新渲染引擎 Tambora 开源提速58倍",
+      "d": "独立开发者 ZDisket 12 月 29 日发布 Blender 渲染引擎 Tambora 0.1.0（GitHub 开源，GPL-3.0，免费）。思路是把现代游戏的光追搬进 Blender：每像素最多 32 个采样、像素之间共享光源、几次弹射后直接复用别处已经找到的光，最后交给 Intel Open Image Denoise 3 做时域 AI 降噪（用前一帧信息重建当前帧），低采样也能出干净画面；Cycles 的材质和灯光直接可用，多数场景打开就能渲。官方在 RTX 5090 上测：静态图最快是 Cycles 的 5.6 倍（Barbershop 2.8 秒 vs 15.5 秒）、光追视口 36fps、624 帧全高清动画预览 33 秒、一分钟 Barbershop 动画从 12.4 小时降到 13 分钟（约 58 倍，画质不等同）；打开 Blender 的「持久数据」后静态图优势缩到 3.5 倍，7 个测试场景里 Cycles 赢 2 个——它走的是「看起来对」的捷径，长时间跑 Cycles 仍更接近真实物理。纯 Vulkan 光追（NVIDIA/AMD/Intel 支持光追的卡都行），不需要 CUDA 或 OptiX，但作者只测过 NVIDIA 卡。安装：下载 zip 不要解压，Blender 5.3 里 编辑 > 偏好设置 > 获取扩展 > 右上角箭头 > 从磁盘安装，再到渲染属性选 Tambora；目前只有 Windows 10/11 与 Ubuntu 24.04+。",
+      "params": "12月29日v0.1.0 · GPL-3.0 免费开源 · Blender 5.3 扩展 · 纯Vulkan光追 · OIDN3时域AI降噪 · 静态图最快5.6×Cycles · 光追视口36fps · 624帧FHD预览33秒 · 一分钟动画12.4h→13分钟 · 仅测NVIDIA",
+      "scene": "3D渲染 · 动画渲染 · Blender · 光追视口",
+      "link": "https://github.com/ZDisket/Tambora"
     }
   ]
 };
